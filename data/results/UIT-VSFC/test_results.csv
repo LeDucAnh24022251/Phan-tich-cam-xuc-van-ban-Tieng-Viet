@@ -1,0 +1,3 @@
+﻿text_column,best_C,use_bigrams,class_weight,test_accuracy,test_macro_f1,n_test,model_path
+sentence,5,1,balanced,0.881238155401137,0.7269763622090143,3166,D:\Projects\Emotion-analysis\data\models\tfidf_lr_UIT-VSFC.joblib
+sentence,5,2,balanced,0.881238155401137,0.7269763622090143,3166,D:\Projects\Emotion-analysis\data\models\tfidf_lr_UIT-VSFC.joblib

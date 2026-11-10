@@ -1,0 +1,2 @@
+﻿text_column,best_C,test_exact_match_accuracy,test_macro_f1,test_micro_f1,test_hamming_loss,n_test,model_path
+comment,5,0.22313671696387746,0.5444822868897516,0.7247779302375966,0.05808565767413504,2187,D:\Projects\Emotion-analysis\data\models\tfidf_lr_UIT-ViSFD.joblib
