@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import pandas as pd
+from pyvi import ViTokenizer
 
 
 def root():
@@ -51,6 +52,13 @@ def safe_read_csv(path):
         return pd.DataFrame()
 
     return pd.read_csv(path)
+
+
+def viet_tokenizer(text):
+    if not isinstance(text, str):
+        return []
+
+    return ViTokenizer.tokenize(text).split()
 
 
 VSFC_raw_data = {

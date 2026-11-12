@@ -1,10 +1,12 @@
 ﻿sentence,sentiment,topic,predicted_label
+"giáo viên không giảng dạy kiến thức, hướng dẫn thực hành trong quá trình học.",0,0,2
 tính điểm thi đua các nhóm.,2,1,1
 trong trường macbook thầy số hai thì không có máy nào số một.,2,3,0
 cách mà cô tiếp cận với sinh viên.,1,0,2
 "phòng học thoáng mát, trang thiết bị đầy đủ.",2,2,0
+giữa lý thuyết từ vựng với trò chơi để dễ tiếp thu.,0,1,2
 môn học này giúp chúng em hiểu ra những vấn đề cơ bản.,1,1,2
-phần lớn chỉ là lý thuyết và bài tập.,2,1,1
+phần lớn chỉ là lý thuyết và bài tập.,2,1,0
 như vậy tụi em sẽ định hướng tốt hơn và tập trung vào những thứ cần thiết.,1,1,0
 "ấn tượng nhất doubledot dạy không cần máy chiếu hay laptop, nhưng lượng bài giảng có thể nói là "" khủng "", nhìn thầy ghi bài giảng lên bảng mà bất ngờ.",2,0,0
 đưa nhiều bài tập khó mà có lời giải cho sinh viên về nhà nghiên cứu.,2,0,0
@@ -12,15 +14,12 @@ rất thực tế không dài dòng.,2,3,0
 "cô dạy hay, em không có ý kiến.",2,0,1
 "thêm hoạt động của sinh viên, giúp sinh viên chủ động hơn.",0,1,2
 tính thực tế cũng cao so với việc thi lý thuyết lấy điểm.,2,1,1
-giảng bài xúc tích.,2,0,1
 có up bài cho sinh viên làm thêm bài tập.,2,0,0
-"thầy dạy đường lối mà em cứ ngỡ như em đang trở về thời đó, cách kể chuyện lịch sử qua tuyệt vời, có thể nói nếu tất cả các môn chính trị nào cũng có thầy dạy thì chắc em lên trình chính trị nhiều lắm ạ.",2,0,0
+"thầy dạy đường lối mà em cứ ngỡ như em đang trở về thời đó, cách kể chuyện lịch sử qua tuyệt vời, có thể nói nếu tất cả các môn chính trị nào cũng có thầy dạy thì chắc em lên trình chính trị nhiều lắm ạ.",2,0,1
 cách dạy đổi mới.,2,0,1
 "ví dụ phù hợp với nội dung kiến thức, hướng dẫn chi tiết.",1,1,2
 cần có nhiều giảng viên như cô dạy hơn.,2,0,0
-đề cương thực hành chi tiết.,2,1,0
-"chia nhỏ điểm ra, mỗi buổi 1 bài lab, nộp bài lab để lấy điểm.",0,1,1
-rất hài lòng nên không có gì không hài lòng.,2,3,1
+rất hài lòng nên không có gì không hài lòng.,2,3,0
 "gây mê, hay mắng và rất dễ hờn coloncontemn.",0,0,2
 "có ba buổi học, chỉ những người tham gia buổi đầu mới biết các buổi tiếp theo.",0,1,2
 tâm lý.,1,3,2
@@ -28,27 +27,24 @@ cô hoàng toàn không dùng courses hay các phương tiện liên lạc thôn
 thời gian học.,1,1,0
 giảng viên giàu kinh nghiệm sư phạm.,2,0,0
 giúp đỡ học sinh các bài khó.,2,0,0
+"cần tăng những kỹ năng nghe, nói, đọc, viết, tạo môi trường để giao tiếp anh văn hiệu quả.",0,1,2
 "hay giải theo cách của mình, chưa giải thích được nhiều thắc mắc của sinh viên.",2,0,0
-bài tập thực hành sát với lý thuyết.,2,1,0
-"không có, giáo viên dạy rất ổn!",2,0,1
 cảm ơn thầy giúp cho em hiểu rõ hơn về công việc của một tester.,2,0,1
+""" các bạn có hiểu ý thầy wzjwz287 không ạ "" ( đáp lại thầy là sự im lặng ).",0,0,2
 "tôi không đồng ý với cách giảng dạy của giáo viên, một bài mà giảng lúc tiếng anh, lúc tiếng việt khoe khả năng của mình và tôi nhận thấy kiến thức trong bài giảng đó tôi không thể nắm bắt được trên 50%.",0,0,1
+"dạy miên man, ép buộc sinh viên.",0,0,2
 sinh viên hiểu thầy mới cho về.,2,0,0
 kỹ những chương cuối.,1,3,2
 đặt nhiều câu hỏi trong lúc dạy.,2,0,0
-"thầy không chỉ dạy cho sinh viên về mặt kiến thức, kèm vào đó thầy còn dạy cho sinh viên về đạo đức, tính nhân bản, những kinh nghiệm của thầy khi đi làm.",2,0,0
-thái độ làm việc tốt.,2,0,1
-"cho bọn em tự nghiên cứu các phần và tự lên thuyết trình về bài giảng đó, điều đó thật sự rất bổ ích cho bọn em.",2,0,1
-"môn học thực sự cần những kỹ sư, những người làm việc thực tế chia sẻ như những buổi thảo luận, góp ý.",0,1,2
-"giảng bài kỹ, có cho sinh viên làm thuyết trình để tự nghiên cứu bài trước khi đến lớp.",2,0,1
+có giờ tiếp sinh viên.,2,0,0
 cả cuộc sống sau này lẫn trong môn học.,1,3,2
 "cô cho tài liệu học tập là một trang web, lên đó tự học và làm đồ án.",0,0,1
 "học thầy từ đầu học kỳ một đến tận hết học kỳ, quả là không sai.",2,0,0
 "môn học có chương trình, chủ đề để sinh viên dễ nắm bắt và liên tưởng học tập.",2,1,0
-em hoàn toàn không hài lòng về cách giảng dạy của thầy cả.,0,0,1
 cám ơn thầy fraction cô rất nhiều.,2,0,1
 cách dạy của thầy nâng cao được khả năng nghe tiếng anh.,2,0,1
-"thầy nghiêm túc, cách làm việc và yêu cầu đúng bản chất của môn học.",2,0,1
+đáp áp cụ thể cho bài tập cũng không có.,0,1,1
+"thầy nghiêm túc, cách làm việc và yêu cầu đúng bản chất của môn học.",2,0,0
 thuyết trình thường xuyên.,0,1,1
 làm bài giảng sinh động.,0,0,2
 đã có làm đơn với phòng đào tạo.,1,3,0
@@ -61,41 +57,36 @@ các bài thực hành có liên quan tới nghiệp vụ.,2,1,0
 cám ơn cô đã dạy lớp em.,2,3,1
 ngoài ra còn nhiều kiến thức ngoài.,1,1,2
 sự kiên trì của giảng viên với lớp dù sinh viên có mặt khá ít.,2,0,0
-hướng dẫn đầy đủ.,2,0,1
 có demo trực tiếp.,1,0,2
 cụ thể doubledot về việc hướng dẫn bài tập về nội dung đó.,1,0,2
-"giảng viên cho bài tập hay, khó.",2,0,0
 cách tính điểm cộng của giáo viên có điểm quá trình.,1,0,0
 "em nghĩ thầy dạy hơi chậm so với lớp khác nhưng mà thầy dạy đảm bảo chất lượng, rèn được cho bọn em khả năng làm việc nhóm, thuyết trình, cách trả lời câu hỏi.",2,0,0
 "giọng nói của thầy truyền cảm, không gây cảm giác buồn ngủ.",2,0,0
-"mang tính chê trách sinh viên về chuyên môn, làm cho tâm lý sinh viên đi xuống, không có hứng thú trong học tập.",0,0,2
-đừng nghĩ mọi thứ tự em đã biết trước hết colonsmile.,0,3,1
+đừng nghĩ mọi thứ tự em đã biết trước hết colonsmile.,0,3,2
 em nghĩ như vậy sẽ tốt hơn vì họ sẽ biết được khả năng của sinh viên trong lớp tới đâu để cho bài thực hành được phù hợp với trình độ của sinh viên.,1,1,0
 dạy học theo chương trình.,1,0,0
 dạy kết hợp với các hoạt động liên quan đến bài học để sinh viên dễ dàng nắm và nhớ kiến thức hơn.,0,0,2
-"thầy còn hướng dẫn các kỹ năng thuyết trình, học tiếng anh chuyên ngành, làm báo cáo, slide.",2,0,0
+"thầy đăng thông báo trên facebook cá nhân, cách thầy nói chuyện dễ gây hiểu nhầm.",0,0,2
 thân thiện và dễ tiếp thu hơn.,0,0,2
 phương pháp dạy học.,1,0,2
 rất không hài lòng.,0,3,1
 tăng thời gian nghe tiếng anh.,0,1,1
-"giảng viên trẻ, nhiệt huyết nhưng thiếu kinh nghiệm, khuyến khích sinh viên thực hành trên hackerrankdotcom.",2,0,0
+vì thế không thể tốt toàn vẹn được.,0,3,2
+"lên lớp thầy không có hướng dẫn, giải thích một vài thứ mình sẽ làm ( các môn khác thì có hướng dẫn sơ lược ).",0,0,1
 dứt khoát.,2,3,1
-trời nóng.,0,3,1
 tiết học lúc nào cũng sôi nổi.,2,0,0
 hướng dẫn rõ ràng cách thực hiện.,2,0,1
 dạy được.,2,0,1
 dạy full english.,0,0,2
 tính thực tiễn của môn học.,1,1,2
 đảm bảo cho sinh viên không ngủ gật.,1,0,0
-nắng vào buổi sáng ở gần cửa sổ.,0,3,1
-cho phép sinh viên chuẩn bị bài trước tiết kiệm thời gian làm thực hành.,2,1,0
+cho phép sinh viên chuẩn bị bài trước tiết kiệm thời gian làm thực hành.,2,1,1
 em thấy thầy giảng hơi bị buồn ngủ.,2,0,0
 chúng em đã nghỉ khoảng 4 tuần như thế.,1,3,0
 có thời gian để ngủ trên lớp.,1,0,0
 làm sao có thể tìm thấy điểm không hài lòng được.,2,3,1
 học được nhiều điều mới không nằm trong sách vở.,2,3,0
-"giảng viên truyền đạt kiến thức một cách máy móc, không có hiệu quả, tạo không gian học tập áp lực, chán nản cho sinh viên.",2,0,0
-"thầy có thái độ phân biệt, chỉ quan tâm đến một vài sinh viên.",0,0,1
+"thầy có thái độ phân biệt, chỉ quan tâm đến một vài sinh viên.",0,0,2
 cho sinh viên hiểu rõ về nội dung môn học.,0,1,2
 thường xuyên điểm danh.,0,0,1
 phương pháp nộp bài của thầy là debug code quay video lấy điểm.,1,0,0
@@ -105,179 +96,176 @@ thầy không có dạy.,0,0,1
 mến cô.,2,0,1
 "thích nhất phần thuật toán dijktra, vì phần này nhờ cấu trúc rời rạc nên thầy giảng thì em biết.",2,0,0
 "không có, chỉ là do em lười học nên không tiếp thu được.",1,3,0
-chấm điểm gắt.,0,0,1
 lý thuyết.,1,1,0
-khi được đề cập thì thầy cho đó là mục tiêu cho các bạn tự tìm hiểu nhằm phát huy tốt nhất tư duy.,1,1,0
+khi được đề cập thì thầy cho đó là mục tiêu cho các bạn tự tìm hiểu nhằm phát huy tốt nhất tư duy.,1,1,2
 "giảng viên chủ động tận dụng thời gian lên lớp, sắp xếp và nêu rõ các phương pháp và cho sinh viên bài tập và tài liệu đầy đủ hơn.",0,0,2
 hệ thống loa không rõ.,0,2,1
 em xin cám ơn!,2,3,1
 cô cho nhiều bài tập.,2,0,1
 cần có nhiều giảng viên có phương pháp dạy như thầy wzjwz147.,2,0,0
 "cô quá chất, đi dạy chỉ cần cái điện thoại.",2,0,0
-cô hơi hiền.,2,0,0
+cô hơi hiền.,2,0,1
 sẽ có thông báo đi học cụ thể trên phòng máy để sửa chữa bài tập cho những ai chưa hiểu rõ cách làm.,2,2,0
-giảng dạy ngiêm túc.,2,0,1
 "phòng máy cũ, nhưng nhìn chung thì không có ảnh hưởng gì vì thầy dạy rất nhiệt tình.",1,2,0
 "giảng viên ít dạy từ mới, cấu trúc ngữ pháp vdotv.",2,0,0
-"dạy bằng tiếng anh, giao lưu vui vẻ.",2,0,1
-"thầy giảng khá chậm rãi, mạch lạc, dễ tiếp thu nên có thể giải đáp được những khúc mắc của học sinh.",2,0,0
 "nếu có môn học nào trong học kỳ tiếp theo mà thầy giảng dạy được, mong phòng đào tạo điều kiện cho thầy tiếp tục hướng dẫn lần sau.",2,0,0
 mong cô ở lâu với trường.,2,0,0
 tạo được kiến thức đầu đầy đủ cho sinh viên mới vào học bộ môn này.,2,0,0
 nói dễ nghe.,1,0,2
-cầu kỳ.,1,3,0
 hy vọng môn nào cũng như môn này thì quá tốt.,2,3,0
 tránh giảng vòng vo và phớt lờ nội dung chính của bài học.,0,0,2
 cảm ơn thầy đã sửa bài cho lớp trong những tháng qua.,2,0,1
 do khi ra trường các công ty chủ yếu đánh mạnh phần thực hành và vận dụng.,1,3,0
 giáo viên truyền đạt kinh nghiệm thực tế nhiều.,1,0,2
 "xếp nhóm ngẫu nhiên để sinh viên thích nghi với bạn mới, không lệ thuộc vào một nhóm bạn, tích cực tương tác với lớp, không quá nghiêm khắc gây áp lực cho sinh viên, hòa đồng colonlove.",2,0,0
-"tăng tiết môn học thực hành, mở rộng bài tập để ứng dụng vào thực tế.",0,1,2
 đảm bảo đủ giờ lên lớp.,2,0,1
 thêm giờ sửa bài tập các chương sau.,0,1,1
-nhanh nhẹn.,2,0,0
-giọng đọc tương đối giống bản ngữ và phát âm tiếng anh khá chuẩn.,2,0,0
+nhanh nhẹn.,2,0,1
+"đôi khi thầy hay trễ bài tập trên moodle, và một điều nữa là cả học kỳ thầy chỉ điểm danh một lần và nghe các bạn nói là thầy lấy điểm quá trình vào hôm đó.",0,0,1
+giọng đọc tương đối giống bản ngữ và phát âm tiếng anh khá chuẩn.,2,0,1
 được đăng trên website môn học.,1,0,2
 "cách dạy sinh động, không máy móc.",2,0,0
 các bài tập thực hành và hoạt động giảng dạy của thầy đáp ứng đủ yêu cầu cơ bản của môn học.,2,1,0
 giảng viên chưa đi sâu vào vấn đề bài học.,2,0,0
 sự tận tình.,1,0,2
-"qua hai học kỳ được học các môn học do thầy wzjwz110 giảng dạy, thầy dạy rất được.",2,0,1
 hài lòng với chất lượng giảng dạy của giảng viên này.,2,0,0
+bọn em không thể nghe rõ.,0,3,1
 tổ chức nhiều hoạt động nhóm.,2,1,1
+không làm bài thuyết trình nhưng vẫn được nộp báo cáo.,1,0,0
 thầy dạy đủ nội dung bài học.,1,0,2
 có thể nhiều bạn thích nhưng bản thân mình thấy thầy nói một vấn đề hơi dài dòng.,1,0,0
 he fixes our tasks thoroughly.,2,0,1
 lên lớp đều.,1,0,2
-một số lúc.,1,3,0
-mong thầy fraction cô dạy bài tập rồi đưa lý thuyết nhẹ vào!,0,0,1
-có thể làm demo trực tiếp người ở dưới làm theo.,0,0,1
-"bài tập làm không chắc chắn, không biết đúng hay sai.",0,1,1
+không vận dụng thời gian hợp lý.,0,0,2
+"thầy nhiệt tình, nhưng dạy khó hiểu.",0,0,2
 "đối với cô wzjwz32, cô rất tận tình, giải đáp thắc mắc và hướng đến sinh viên cùng trao đổi đối với y, hoàn toàn tách biệt với sinh viên, không có hướng trao đổi mà là hướng tra khảo kiến thức sinh viên.",1,0,2
-tạm thời chưa có.,1,3,0
 nếu yêu cầu bài tập thì có thể nộp giấy riêng cho cô.,1,1,0
 cô cho bài tập về nhà và có hình thức ghi tên chép phạt nếu không làm.,0,0,1
 thầy dạy hơi khó hiểu nhưng rất kỹ.,2,0,0
 thầy là idol của em.,2,0,0
 lớp buồn không có ý kiến nhiều.,0,3,1
 giáo trình mới.,1,3,0
+không khí căng thẳng.,0,0,2
 "mới đầu tiên em nghĩ thầy khó tính gây áp lực cho em, thầy cho làm deadline quá trời mà những lớp khác không có, nhưng đến bây giờ em mới hiểu nhờ thầy em biết được nhiều dạng bài tập hơn, thầy thích hợp dạy môn kiến trúc máy tính, nhưng mà thầy dạy phần cứng hay hơn ấy ạ.",2,0,0
-thầy wzjwz186 không dạy lớp này.,0,0,1
+tôi cảm nhận được tâm huyết của thầy.,2,0,1
+không ạ.,1,3,0
 thầy nên cho nhiều ví dụ hơn.,2,0,0
 còn nghỉ giữa buổi khá nhiều và làm tốn thời gian vô ích.,2,0,0
 "thầy dạy hay, truyền đạt tốt, mong phòng công tác sinh viên liên hệ thầy để có phương pháp chiến lược dạy số kiến thức đó nhưng với thời gian ít hơn, chứ nếu một bài dạy trong một năm thì sinh viên thế nào chẳng giỏi.",2,0,0
-cô có nhiều hoạt động trong lớp học khiến cho môn học dễ tiếp thu hơn.,2,0,0
+tồi tệ.,0,3,1
+rất ít khi thấy giảng viên đến phòng thực hành.,0,0,1
 "nói hơi nhanh, cho bài tập thêm hơi khó.",2,0,0
 slide bài giảng chưa được đưa lên.,2,1,0
+tâm lý học sinh!,2,0,1
 dạy tương đối đầy đủ chương trình.,1,1,2
 có giáo trình cho môn học.,2,1,0
-thực hành trên lớp.,1,1,0
-"có mở rộng vấn đề, liên hệ thực tế.",2,0,1
 tài liệu và slide cập nhật kịp thời.,2,1,0
-với lại đặc thù sinh viên trường em nó khác cô ạ.,1,3,0
-thầy dạy ổn ạ.,1,0,2
+với lại đặc thù sinh viên trường em nó khác cô ạ.,1,3,2
 quá nhiều kiến thức cần nắm nhưng thời gian có hạn.,1,1,0
 thầy dạy khá ổn.,1,0,2
 thêm nhiều bài tập hay.,1,1,2
 thuyết trình trước lớp bằng tiếng anh theo chủ đề.,2,1,1
-cách thầy giảng dạy không phù hợp với em.,0,0,1
 không song song với kiến thức được học ở lớp lý thuyết.,2,1,0
 có sử dụng website môn học để trao đổi tài liệu.,2,0,0
 thường xuyên đăng slide bài giảng lên hệ thống moodle.,2,0,0
 thầy không up slide bài giảng lên website môn học.,2,0,0
 nhiều bài tập về nhà.,0,1,1
 thầy dạy tạm ổn.,1,0,2
-em kiến nghị thầy điểm thuyết trình và báo cáo phải riêng.,0,0,1
 không có điều gì không hài lòng.,2,3,1
 cho các nhóm lên trình bày để tránh việc các bạn copy bài trên mạng và không hiểu bài.,2,0,0
+tận tình giải bài tập trên lớp.,2,0,1
+tiết học của thầy rất nhàm chán.,0,0,2
+em chỉ đăng ký học để chuyển điểm nên em không biết.,1,1,0
+môn này em học tệ nên không có ý kiến.,0,3,1
 "nghiêm khắc trong khi dạy, kiến thức chuyên ngành cao.",0,0,2
+"em không định hướng được mình sẽ học gì, khi học thì em không biết ứng dụng vào thực tế ra sao.",0,3,1
+thiếu hướng dẫn chi tiết.,0,1,2
 có nhiều ví dụ và giải thích rõ hơn.,0,0,2
 "thầy dạy có tâm, nhiệt tình nhưng mà nói hơi nhanh chút xíu.",1,0,0
-có sự phối hợp chặt chẽ giữa giáo viên lý thuyết và thực hành.,2,0,1
+"thầy dạy dễ hiểu, những phần khó hiểu thầy hay viết outline.",2,0,0
+có sự phối hợp chặt chẽ giữa giáo viên lý thuyết và thực hành.,2,0,0
 "tận tình, không có thời gian chết.",2,0,0
-bộ kit thực hành hầu như tất cả đã hỏng.,0,2,1
-"dạy nhanh, dễ hiểu, nhấn mạnh những phần quan trọng.",2,0,0
-khả năng truyền đạt kiến thức cao.,2,0,1
+các bài thực hành nên bám sát thực tế và có ứng dụng thực tiễn.,0,1,2
+"lý thuyết có lẽ thầy rất hay song về bài tập có lẽ hơi mập mờ về kiến thức, rất thường nhầm lẫn.",0,0,2
+khả năng truyền đạt kiến thức cao.,2,0,0
 giờ là 2014 rồi!,1,3,0
-"nhiệt tình, khá dễ tính trong việc báo cáo các lab, có thể để nhiều lab đến cuối kỳ báo cáo một lần.",2,0,0
+tương đối hài lòng.,2,3,1
 giáo viên tạo nhiều cơ hội cho sinh viên được luyện nói tiếng anh trên lớp.,1,0,2
-"có khả năng truyền đạt, chú trọng đến kiến thức hơn điểm số.",2,0,0
-tổ chức tham quan doanh nghiệp.,2,1,0
+"phương pháp dạy thực hành của thầy rất hay, chỉ cho mục tiêu để thực hiện, chứ không đưa code, từ đó các sinh viên có cơ hội tìm hiểu chuyên sâu về các bài thực hành.",2,0,0
 chất lượng tốt không cần cải tiến.,2,3,0
 thầy cho bài tập ví dụ làm ngay trên giờ học lý thuyết nên dễ nhớ hơn và nếu có chưa hiểu chỗ nào ngay trên ví dụ cũng được thầy giải đáp ngay.,2,0,0
 mong thầy giảng dạy ở những môn tiếp theo.,2,0,0
 phần thực hành này học 3 buổi.,1,1,0
+cập nhật nguồn tài liệu cho sinh viên.,0,1,2
 omg.,0,3,1
+giảng viên vừa dạy vừa vui tính làm cho buổi học không buồn tẻ.,2,0,0
 "có mở rộng nội dung giới thiệu về một số nền tẳng mới như doubledot blackbery, tizen nền tảng đa ứng dụng doubledot phonegap, titanium, zun.",2,1,0
+nhiều seminar.,0,1,2
 nên hướng dẫn cụ thể và có ví dụ dễ hiểu cho từng nội dung môn học.,0,0,2
-thầy chấm điểm gắt.,0,0,1
-giao bài tập về nhà để sinh viên hoàn thành và giờ sau lên bảng giải lấy điểm cộng.,2,0,1
+giao bài tập về nhà để sinh viên hoàn thành và giờ sau lên bảng giải lấy điểm cộng.,2,0,0
 được trải nghiệm thực tế sẽ giúp cho môn học thêm phần thú vị và sự thú vị đó sẽ tạp động lực cho sinh viên tự tìm hiểu sau này.,0,1,2
 các bài tập về nhà và bài tập kiểm tra tại lớp giúp tụi em chú tâm vào học tập hơn.,2,1,0
-tương tác với sinh viên.,1,0,0
 giữ nguyên hình thức cũ!,1,3,0
-điểm danh vấn đề đi học thông qua việc lên sửa bài tập hơi gắt chút.,0,1,1
 có nhiều thời gian hơn để gặp giáo viên và thực hành trên lớp.,1,1,0
+"giải thích tất cả nội dung mới, nói sơ lược về nội dung cũ.",2,0,0
 em nghĩ việc lớn lao nhất của giáo viên làm đó là truyền cảm hứng và truyền đạt kiến thức cho sinh viên của mình!,2,0,1
 nên nhiều vấn đề thầy giảng còn hơi mông lung khó hiểu.,2,0,0
+"giảng viên tận tình, không khí giờ học không áp lực.",2,0,0
+"sẵn sàng giảng lại nếu một bạn nào đó không hiểu, nhiều lần cho đến khi bạn hiểu rõ vấn đề.",2,0,0
 "viết bài nhiều, học ngoài giờ nhiều.",2,0,0
 "hơi nghiêm quá, nhưng không vấn đề, rất ok.",2,0,0
+thầy không hay đưa bài tập làm.,0,0,1
 làm đồ án phải báo cáo mỗi 2 tuần.,2,0,1
-không giao bài tập.,0,0,1
 được nói cặp.,2,0,0
 đưa ra lịch thự hành các môn trước khi đăng ký môn học.,0,1,1
-nói chung là không có vấn đề tiêu cực với phương pháp của cô.,1,0,0
 vì thời gian trong lớp tập trung hơn.,1,3,0
-"có nhiều hoạt động thiết thực, cách nói hấp dẫn.",2,0,1
 lớp có 2 giảng viên hướng dẫn là cô wzjwz90 và thầy wzjwz91.,1,3,2
 "kiến thức thu được là con số 0, ngao ngán với bài tập cách giảng dạy của giảng viên.",0,0,1
 "em không học thầy này mà sao lại có khảo sát, em không rõ cho lắm.",0,3,1
+giảng viên bỏ nhiều tiết học.,0,0,2
 ví dụ của thầy cũng chưa rõ ràng.,2,0,0
 đề cương đầy đủ.,2,1,1
 dạy học nhiệt tình giải nhiều bài tập khó mà bọn em làm không ra.,2,0,0
 làm sao vớt vát được.,0,3,1
-cố chấp.,0,3,2
+cố chấp.,0,3,1
 cứ lo tụi em không hiểu mà dạy đi dạy lại tới khi hiểu rõ vấn đề mới qua phần mới.,2,0,0
 vì thầy không đến lớp giảng dạy bữa nào cả nên em không biết nhận xét.,1,0,0
 "em được biết đây là kỳ dạy cuối cùng của thầy nên em chúc thầy sức khỏe dồi dào, gia đình hạnh phúc.",1,0,0
-cho sinh viên những bài tập cơ bản để tìm hiểu về bài giảng lý thuyết.,1,0,2
+cho sinh viên những bài tập cơ bản để tìm hiểu về bài giảng lý thuyết.,1,0,0
 "thầy giảng khá hay, không buồn ngủ.",2,0,0
 mặc dù có kiến thức tốt!,1,3,2
-"giáo trình giảng dạy còn cứng nhắc, không linh hoạt với đời sống thực tế, xã hội.",0,0,1
+thầy mở rộng giảng dạy thêm nhiều ứng dụng của các kiểu cấu trúc dữ liệu.,2,0,0
 nhiều ví dụ được đưa ra để phục vụ cho bài học.,2,1,0
 "nhắc nhở sinh viên là ý tốt của thầy, nhưng thật sự tụi em thấy rất áp lực với môn học này.",0,0,2
-chúc thầy có một học kỳ khác thành công hơn với môn học hiện tại.,2,0,0
 thầy luôn tạo một vẻ bề ngoài khiến cho sinh viên căng thẳng khi học.,0,0,2
 mặc dù thầy bận công tác nhưng vẫn làm video hỗ trợ tụi em học tập.,2,0,0
 "cung cấp giáo trình đầy đủ, phiên bản có thể xem được trên máy tính pdf hoặc doc.",2,1,0
 chỉ cần cho bài tập qua web môn học sinh viên sẽ làm.,1,1,0
+mỗi ngày đi học kinh tế đại cương là một niền vui đối với em!,2,1,1
 "bài tập thầy cho cũng đòi hỏi phải đến lớp, nghe giảng và phải hiểu thật sự mới làm được.",1,1,0
-"bài giảng chung chung, không đánh thức được khả năng nhạy bén của sinh viên.",0,1,1
+rất mong được thầy dạy tiếp trong các học kỳ sau.,2,0,1
 chỉ cần khoảng 60% gần tương ứng với nội dung thi là đủ.,1,1,0
 có 3 vấn đề tôi không hài lòng và rất là bức xúc về giảng viên.,0,0,1
-"thầy thường chia sẻ rất nhiều bài viết, nghiên cứu khoa học, và các sản phẩm ứng dụng mà thầy thực hiện.",2,0,1
-truyền đạt bài học.,1,0,2
-theo chủ quan của cá nhân tôi cô wzjwz248 là người truyền đạt kiến thức tốt nhất từ trước tới giờ so với những giảng viên mà tôi từng biết.,2,0,0
+"thầy thường chia sẻ rất nhiều bài viết, nghiên cứu khoa học, và các sản phẩm ứng dụng mà thầy thực hiện.",2,0,0
+"thầy tận tâm, dạy hết tất cả mọi thứ mà thầy có.",2,0,1
 có lời cho công việc sau này của mình không.,0,3,1
 "hài lòng nhất là việc rep mail của thầy, cực nhanh trừ thứ bảy và chủ nhật thầy giải lao không rep mail.",2,0,0
 chỉ cần cho bài tập rồi làm nộp.,1,1,0
 không ổn.,0,3,1
 "sinh viên xin được vắng do các hoạt động bên đoàn, hội, chi bộ nhưng giáo viên không cho phép.",0,0,1
-"đến với lớp học của cô wzjwz216, sinh viên có thể tự nhiên cải thiện kỹ năng giao tiếp của bản thân.",2,0,0
-thỉnh thoảng nhìn thầy em còn cảm thấy sợ!,0,0,2
 cách tính điểm chi tiết.,0,0,2
 "vui tính, tận tình chỉ dạy, nhưng nhiều nội dung giảng chưa kỹ và khó hiểu.",2,0,0
-"bổ sung nhiều bài tập, hướng dẫn thảo luận tại lớp.",0,1,1
-góp ý cho thầy.,1,0,2
+đó là điều mà em ngưỡng mộ nhất.,1,0,2
+"bổ sung nhiều bài tập, hướng dẫn thảo luận tại lớp.",0,1,2
+hài lòng.,2,0,1
 em đóng góp cũng chỉ mong để sau này các lớp xử lý ngôn ngữ tự nhiên đông hơn và nhiều sinh viên chọn hơn.,2,1,0
 thầy dạy ổn.,1,0,2
 thầy có vẻ như không có trình độ sư phạm.,0,0,1
 thầy dạy có phần nhàm chán.,0,0,2
-"và thầy cứ chấm từng bạn từng bạn cho đến khi thầy bước đến chấm bài của tôi, lúc đầu tôi cứ nghĩ là thầy cũng sẽ như bao bạn khác chỉ hỏi lý thuyết và cách áp dụng vào đồ án, nhưng không thầy hỏi chính xác từng đoạn code cái này làm gì cái kia làm gì, và kết cục chắc các bạn cũng biết rồi, tôi đã tạch môn này.",0,0,1
 "giảng viên thực hành nhiều bài thực hành trực quan, giảng dễ hiểu.",0,0,2
-giảng viên nói nhiều về startup cho sinh viên.,2,0,0
+giáo viên thờ ơ dạy cho có.,0,0,1
 "cần, kiệm, liêm, chính.",2,3,0
-thầy dạy rất vui nhưng đôi khi còn rất khó tính.,1,0,0
+thầy dạy rất vui nhưng đôi khi còn rất khó tính.,1,0,2
 kiến thức chuyên môn và nội dung dạy.,1,1,2
 cho bài tập từ dễ tới khó.,1,1,0
 "thầy dạy hơi nhiều, nhưng làm bài tập tốt và sát với đề.",2,0,0
@@ -290,22 +278,21 @@ hỗ trợ sinh viên làm đồ án.,2,0,0
 giải đáp thắc mắc có vẻ sai.,0,0,1
 "bỏ phần thuyết trình giữa kỳ đi, chẳng ai để ý cái đó cả!",0,1,1
 thầy có kiến thức nhưng không được dạy đúng môn điểm mạnh.,0,0,1
+giảng viên đến lớp sớm.,2,0,0
+kiến thức tổng hợp.,1,3,2
+thầy rất nhiệt tình nên em không có ý kiến gì.,2,0,1
 chú thích những phần cần phải tập trung.,1,3,0
-"có kết hơp ví dụ, giải bài tập trên lớp, hài lòng!",2,0,1
-các hoạt động chưa vui.,0,1,1
-không biết gì sau khi học môn này.,0,1,1
 cô cho làm đồ án nhóm với lại cho bài tập theo từng tuần nên sinh viên có thời gian sắp xếp để làm bài.,1,0,0
 tập trung thực hành kiến thức trọng tâm của giờ ký thuyết.,1,0,2
 "thiếu nhiệt tình trong giảng dạy, hay có thái độ không tốt nói những điều không hay về sinh viên, tạo áp lực trong giờ học.",0,0,2
 "dạy liên hệ thực tế, giảng dễ hiểu.",0,0,2
-wzjwz217 là thầy nào?,0,3,2
-"giảng viên khiến sinh viên có khoảng cách, khó gần gũi.",0,0,2
-cứ theo tiến độ của môn học.,1,1,0
+wzjwz217 là thầy nào?,0,3,1
+"thầy nội dung dạy rất đơn giản, không đáng được xem là một môn học.",0,0,1
 "tuy em ít đến lớp nhưng có bài khó hiểu em email hỏi thầy, thầy giải đáp rất tận tình, còn có demo nữa.",2,0,0
 bài thực hành nên mang tính chất bắt buộc hoặc khuyến khích sinh viên làm để lấy điểm cộng để tạo động lực cũng như hứng thú với bài thực hành hơn.,2,3,0
-hỏi thầy những kiến thức bên ngoài có liên quan tới môn học nhiều khi thầy không trả lời.,0,0,2
 nội dung.,1,1,0
 cơ sở vật chất.,1,2,0
+"thầy dạy nhiệt tình, bài tập tương đối thoải mái nên môn học này là môn niềm vui chứ không phải là gánh nặng.",2,0,0
 tôi hài lòng.,2,3,1
 không hài lòng tất cả.,0,3,1
 chuẩn bị nội dung thực hành chu đáo.,2,0,0
@@ -313,65 +300,55 @@ nhiều ví dụ.,1,0,2
 "thầy giảng nhiệt tình, sát trọng tâm, dễ hiểu, mong thầy kỳ sau sẽ dạy môn xác xuất thống kê.",1,0,2
 đi sâu vào vấn đề khó hơn.,2,3,0
 chi tiết.,1,1,2
-đồng nhất một giáo trình giảng dạy.,0,1,2
+đồng nhất một giáo trình giảng dạy.,0,1,1
 phần ý kiến của em trong phần khảo sát thầy wzjwz7 em nói có liên quan đến thầy luôn.,1,3,2
 mỗi dạng bài thì thầy ghi ra 3 câu bài tập là ổn rồi.,1,1,0
 "một số chỗ khó hiểu, nhưng nếu chăm chỉ tự học thì sẽ khắc phục được.",1,1,0
-trao đổi trên hệ thống website môn học.,2,1,0
-"nội dung, kiến thức khá chung chung.",0,1,2
+trao đổi trên hệ thống website môn học.,2,1,1
 sinh viên học xong có thể làm bài kiểm tra tốt nhưng đa số không thể giao tiếp cơ bản bằng tiếng anh.,0,1,1
-chăm chú bài tập.,1,0,2
 cô sẵn sàng giảng lại bài cho cả lớp khi có phần khó hiểu.,2,0,0
 "chia sẻ các kỹ năng khi làm việc, chia sẻ kinh nghiệm trong ngành, thậm chí chỉ cách mua linh kiện mà không bị chặt chém giá cả.",2,0,0
 giảng viên không có cách giải quyết gì mà vẫn cho làm bài tập nộp tại chỗ như bình thường.,0,0,1
 giảng dạy thực tế.,1,0,2
+"mục đích của môn học, có liên quan gì dến những môn học trước và sau này.",0,1,2
 cần có giáo trình chi tiết về môn học cho sinh viên dễ nắm bắt.,2,1,0
 lớp của em do đa số các bạn trầm tính nên đối với bọn em cô là một người rất giỏi và giải đáp đầy đủ cho bọn em.,2,0,0
 "dạy dễ hiểu, không bị rối.",0,0,2
 giảng viên chia thành nhiều nhóm để sinh viên thảo luận có hiệu quả.,0,0,2
 "cho thảo luận, làm seminar.",2,0,1
 thay vì đưa bài ra rồi bảo các bạn nộp kết quả.,1,1,0
+hầu hết sinh viên đều ngủ gật trong lớp.,0,3,2
 nghỉ sinh em bé vui vẻ nha cô.,1,0,2
-"thầy tích cực lên lớp, không nghỉ buổi nào.",2,0,0
 chắc kiến thức cho sinh viên nếu mất nền tảng.,2,0,1
-cứ theo tiến độ của chương trình môn học.,1,1,0
 đôi lúc hơi sợ.,0,3,1
 cập nhật cái mới cho sinh viên.,2,0,1
 còn điều không thích nhất vẫn giống cái kia thôi.,0,1,1
+học để làm gì!,0,3,1
 giảng dạy đầy đủ.,2,0,1
 dạy kỹ các phần quan trọng.,1,1,2
-các thành viên khác chịu thua.,0,0,2
 "nhìn chung em hài lòng về môn học này, nên em không có ý kiến khác.",2,1,1
 có lúc em còn cảm thấy có lỗi vì công sức của cô trên lớp như vậy mà mình lại làm biếng học bài.,1,0,0
-đáng để học tập.,2,3,0
 "cho làm các bài kiểm tra cuối giờ, giúp chúng em phải tập trung nghe bài.",2,1,0
-ít bài tập để rèn luyện kỹ năng.,0,1,2
+phương pháp dạy còn hoang mang.,0,0,2
 "có tương tác với sinh viên, thường xuyên cho lên bảng làm bài.",2,0,1
 em học được nhiều thứ từ môn này ạ colonlove.,2,1,0
-dẫn đến việc tiếp thu kiến thức và làm bài tập rất khó.,0,1,2
 em chưa nhớ thầy là ai nữa.,1,0,0
 cô hãy tự chấm bài thi.,0,0,1
 cách mà thầy giảng bài khiến cho sinh viên không thấy chán trong giờ học!,2,0,0
-đáng để học hỏi!,2,3,0
+đáng để học hỏi!,2,3,1
 dựa vào một game cơ bản để sinh viên hiểu rõ hơn.,1,0,0
-đó là một động lực rất lớn để tụi em hoàn thành hết tất cả bài tập của thầy.,1,3,2
-không dặn dò các học sinh thi các phần nào.,0,0,1
+nếu mà học như vậy thì sinh viên ngồi ở nhà lên mạng làm bài cũng được.,0,1,1
+đến lớp đúng giờ!,2,1,1
 "dạ, cho em hỏi là trường mình là tạo sao không dùng ngôn ngữ c thay cho assembly.",1,1,0
-"có thể không chữa cũng được, ai thắc mắc sẽ hỏi riêng.",0,0,1
-môn học này chất lượng bình thường.,1,1,0
 môn này là môn em hài lòng nhất từ trước tới giờ.,2,1,0
 nhờ thầy wzjwz267 dạy thế nhiều sinh viên tiến bộ hơn.,2,0,0
 "tâm lý giảng dạy rất nặng nề, áp lực.",0,0,2
 cô giải thích chi tiết các phần khó hiểu.,2,0,0
 giảng viên làm mẫu một số bài thực hành cho sinh viên.,2,0,0
 giảng viên thân thiệt.,2,0,1
-nên khuyến khích kỹ năng nghe nói.,0,1,2
 "ngoài thời gian cố định như trong thời khóa biểu của nhà trường, em đều cố gắng sắp xếp đi đủ.",1,3,0
 đi học rất ít nên rất mất công người đi dậy.,1,1,0
-"trang bị thêm thiết bị quạt, đèn.",0,2,1
-giảng kỹ lý thuyết trước khi cho sinh viên bắt đầu thực hành.,2,0,0
-nhiều khi tụi em nghĩ là thầy có biết gì không đây.,0,0,1
 quá nghiêm khắc tạo áp lực.,0,0,2
-có một ít áp lực.,1,0,0
+có một ít áp lực.,1,0,2
 phân bố thời gian khoảng 3 tiết.,1,1,0
 "em có học ở một trung tâm tiếng anh ở ngoài trường, thời lượng hợp lý, không nhiều không ít khoảng 2 - 3 tiết một buổi!",1,1,0
