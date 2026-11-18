@@ -1,0 +1,2 @@
+﻿model,text_column,embed_dim,hidden_dim,dropout,lr,max_len,test_accuracy,test_macro_f1,n_test,model_path
+BiLSTM,Data,128,128,0.3,0.001,64,0.6657142857142857,0.665248052730806,1050,C:\Users\Duc Duy\Phan-tich-cam-xuc-van-ban-Tieng-Viet\data\models\bilstm_VLSP.pt
