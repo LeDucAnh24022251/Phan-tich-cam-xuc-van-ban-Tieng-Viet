@@ -1,4 +1,4 @@
-# Phân tích cảm xúc văn bản tiếng Việt (Vietnamese Emotion & Sentiment Analysis)
+# Phân tích cảm xúc văn bản tiếng Việt
 
 Dự án xây dựng, so sánh và triển khai các mô hình phân tích cảm xúc văn bản tiếng Việt cho cả bài toán **Đơn cảm xúc (Single-label)** và **Đa cảm xúc theo khía cạnh (Multi-label Aspect-Based Sentiment Analysis)**.
 
@@ -35,9 +35,7 @@ Yêu cầu **Python 3.10+** (khuyến nghị tạo môi trường ảo để tr�
 ```powershell
 # 1. Tạo và kích hoạt môi trường ảo (Windows PowerShell)
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-
-# (Nếu dùng Linux/macOS: source .venv/bin/activate)
+.\.venv\Scripts\Activate.ps1 # (Nếu dùng Linux/macOS: source .venv/bin/activate)
 
 # 2. Cài đặt các thư viện cần thiết
 pip install -r requirements.txt
@@ -75,8 +73,6 @@ data/raw/
     ├── validation.csv
     └── test.csv
 ```
-
-> Tên cột của từng dataset được cấu hình tập trung trong `COLUMN_CONFIG` tại `src/utils.py`. Nếu dữ liệu tải về có tên cột khác, bạn có thể đổi tên cột trong CSV hoặc cập nhật lại `COLUMN_CONFIG`.
 
 ---
 
@@ -144,8 +140,8 @@ Trong mỗi thư mục kết quả gồm 4 file:
 
 Sau khi đã có các file mô hình trong `data/models/`, khởi chạy giao diện tương tác bằng lệnh:
 
-```powershell
-.\.venv\Scripts\streamlit.exe run app.py
+```
+streamlit run app.py
 ```
 
 Ứng dụng gồm 3 tab chính:
