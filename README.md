@@ -52,8 +52,8 @@ Dự án sử dụng 3 bộ dữ liệu tiếng Việt chuẩn:
 | Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn tham khảo |
 | :--- | :--- | :---: | :--- | :--- |
 | **UIT-VSFC** | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` | UIT-NLP (`uit-nlp/vietnamese-students-feedback`) |
-| **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | VLSP 2016 Sentiment Analysis |
 | **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | UIT-NLP (`UIT-ViSFD`) |
+| **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | VLSP 2016 Sentiment Analysis |
 
 ### Cách bố trí file dữ liệu
 Tải các tập dữ liệu về (hoặc xuất từ Hugging Face `datasets` sang CSV) và đặt đúng cấu trúc thư mục và tên file như sau:
