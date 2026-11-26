@@ -52,7 +52,7 @@ Dự án sử dụng 3 bộ dữ liệu tiếng Việt chuẩn:
 | Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn dữ liệu (Dữ liệu đã được tinh chỉnh) |
 | :--- | :--- | :---: | :--- | :--- |
 | **UIT-VSFC** | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` | https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback |
-| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | https://github.com/LuongPhan/UIT-ViSFD |
+| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | Vô số nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | https://github.com/LuongPhan/UIT-ViSFD |
 | **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | https://huggingface.co/datasets/ura-hcmut/vlsp2016 |
 
 ### Cách bố trí file dữ liệu
