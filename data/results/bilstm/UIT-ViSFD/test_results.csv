@@ -1,2 +1,2 @@
 ﻿model,text_column,embed_dim,hidden_dim,dropout,lr,max_len,test_exact_match_accuracy,test_macro_f1,test_micro_f1,test_hamming_loss,n_test,model_path
-BiLSTM,comment,128,192,0.4,0.001,80,0.08139003200731595,0.44514392587170837,0.6347005360055931,0.09556470050297211,2187,C:\Users\Duc Duy\Phan-tich-cam-xuc-van-ban-Tieng-Viet\data\models\bilstm_UIT-ViSFD.pt
+BiLSTM,comment,128,192,0.4,0.001,80,0.07544581618655692,0.4453210333634037,0.6308020527013781,0.09759183051364122,2187,D:\Projects\Emotion-analysis\data\models\bilstm_UIT-ViSFD.pt

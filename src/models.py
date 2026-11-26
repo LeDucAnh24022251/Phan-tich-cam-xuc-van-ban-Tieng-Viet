@@ -1,7 +1,12 @@
 from collections import Counter
+
+import joblib
+import numpy as np
 import torch
-import torch.nn as nn
+from torch import nn
 from torch.utils.data import Dataset
+
+from utils import model_dir, normalize_text, viet_tokenizer
 
 
 class Vocabulary:
@@ -26,7 +31,10 @@ class Vocabulary:
                 self.idx2word[idx] = word
 
     def encode(self, tokens, max_len):
-        ids = [self.word2idx.get(t, self.word2idx[self.unk_token]) for t in tokens[:max_len]]
+        ids = [
+            self.word2idx.get(t, self.word2idx[self.unk_token])
+            for t in tokens[:max_len]
+        ]
         if len(ids) < max_len:
             ids += [self.word2idx[self.pad_token]] * (max_len - len(ids))
         return ids
@@ -101,3 +109,137 @@ class BiLSTMClassifier(nn.Module):
         feat = torch.cat([avg_pool, max_pool], dim=1)
         logits = self.fc(feat)
         return logits
+
+
+def format_aspect_label(raw_label, prob):
+    if "#" in raw_label:
+        aspect, sentiment = raw_label.split("#", 1)
+    else:
+        aspect, sentiment = raw_label, ""
+
+    return {
+        "label": raw_label,
+        "aspect": aspect,
+        "sentiment": sentiment,
+        "prob": prob,
+    }
+
+
+def load_baseline_bundle(dataset_name):
+    path = model_dir() / "tfidf_lr_{dataset_name}.joblib"
+    if not path.exists():
+        raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
+
+    return joblib.load(path)
+
+
+def predict_baseline(bundle, text, dataset_name, threshold=0.5):
+    clean_text = normalize_text(text)
+    model = bundle["model"]
+
+    if dataset_name == "UIT-ViSFD":
+        mlb = bundle["label_binarizer"]
+        probs = model.predict_proba([clean_text])[0]
+        aspects = [
+            format_aspect_label(cls_name, prob)
+            for cls_name, prob in zip(mlb.classes_, probs)
+            if prob >= threshold
+        ]
+
+        aspects.sort(key=lambda x: x["prob"], reverse=True)
+
+        return {"text": clean_text, "aspects": aspects}
+
+    probs = model.predict_proba([clean_text])[0]
+    label_names = bundle.get("label_names") or [c for c in bundle["classes"]]
+    best_idx = np.argmax(probs)
+    prob_map = {name: p for name, p in zip(label_names, probs)}
+
+    return {
+        "text": clean_text,
+        "label": label_names[best_idx],
+        "confidence": probs[best_idx],
+        "probabilities": prob_map,
+    }
+
+
+def load_bilstm_bundle(dataset_name, device=None):
+    path = model_dir() / "bilstm_{dataset_name}.pt"
+    if not path.exists():
+        raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
+
+    if device is None:
+        device = "cuda" if torch.cuda.is_available() else "cpu"
+
+    ckpt = torch.load(path, map_location=device, weights_only=False)
+    word2idx = ckpt["vocab_word2idx"]
+
+    vocab = Vocabulary()
+    vocab.word2idx = word2idx
+    vocab.idx2word = {idx: word for word, idx in word2idx.items()}
+
+    config = ckpt["config"]
+    classes = ckpt["classes"]
+    model = BiLSTMClassifier(
+        len(vocab),
+        len(classes),
+        config["embed_dim"],
+        config["hidden_dim"],
+        config["dropout"],
+    ).to(device)
+
+    model.load_state_dict(ckpt["model_state_dict"])
+    model.eval()
+
+    return {
+        "model": model,
+        "vocab": vocab,
+        "classes": classes,
+        "label_names": ckpt.get("label_names", [c for c in classes]),
+        "config": config,
+        "device": device,
+    }
+
+
+def predict_bilstm(bundle, text, dataset_name, threshold=0.5):
+    clean_text = normalize_text(text)
+    tokens = viet_tokenizer(clean_text)
+    vocab = bundle["vocab"]
+    max_length = bundle["config"]["max_len"]
+    encoded = vocab.encode(tokens, max_length)
+    unk_count = sum(1 for t in tokens[:max_length] if t not in vocab.word2idx)
+
+    x_tensor = torch.tensor([encoded], dtype=torch.long, device=bundle["device"])
+    with torch.no_grad():
+        logits = bundle["model"](x_tensor)
+
+        if dataset_name == "UIT-ViSFD":
+            probs = torch.sigmoid(logits).squeeze(0).cpu().numpy()
+            aspects = [
+                format_aspect_label(cls_name, prob)
+                for cls_name, prob in zip(bundle["classes"], probs)
+                if prob >= threshold
+            ]
+
+            aspects.sort(key=lambda x: x["prob"], reverse=True)
+
+            return {
+                "text": clean_text,
+                "tokens": tokens,
+                "unk_count": unk_count,
+                "aspects": aspects,
+            }
+
+        probs = torch.sigmoid(logits, dim=1).squeeze(0).cpu().numpy()
+        label_names = bundle.get("label_names")
+        best_idx = np.argmax(probs)
+        prob_map = {name: p for name, p in zip(label_names, probs)}
+
+        return {
+            "text": clean_text,
+            "tokens": tokens,
+            "unk_count": unk_count,
+            "label": label_names[best_idx],
+            "confidence": probs[best_idx],
+            "probabilities": prob_map,
+        }

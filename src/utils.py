@@ -1,3 +1,5 @@
+import re
+import unicodedata
 from pathlib import Path
 
 import pandas as pd
@@ -59,6 +61,29 @@ def viet_tokenizer(text):
         return []
 
     return ViTokenizer.tokenize(text).split()
+
+
+def normalize_text(text):
+    if not isinstance(text, str):
+        return ""
+
+    text = unicodedata.normalize("NFC", text)
+    text = text.strip().lower()
+
+    text = re.sub(r"[\r\n\t]+", " ", text)
+    text = re.sub(r"([!?.,])\1+", r"\1", text)
+    text = re.sub(r"\s+", " ", text)
+
+    words = text.split()
+    result = []
+
+    for word in words:
+        result.append(TEENCODE.get(word, word))
+
+    new_text = " ".join(result)
+    new_text = re.sub(r"\s+([!?.,:;])", r"\1", new_text)
+
+    return new_text
 
 
 VSFC_raw_data = {
