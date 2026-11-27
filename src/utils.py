@@ -56,7 +56,7 @@ def safe_read_csv(path):
     return pd.read_csv(path)
 
 
-def viet_tokenizer(text):
+def vietnam_tokenizer(text):
     if not isinstance(text, str):
         return []
 

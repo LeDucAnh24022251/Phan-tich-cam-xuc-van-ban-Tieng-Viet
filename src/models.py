@@ -6,7 +6,7 @@ import torch
 from torch import nn
 from torch.utils.data import Dataset
 
-from utils import model_dir, normalize_text, viet_tokenizer
+from src.utils import model_dir, normalize_text, vietnam_tokenizer
 
 
 class Vocabulary:
@@ -126,7 +126,7 @@ def format_aspect_label(raw_label, prob):
 
 
 def load_baseline_bundle(dataset_name):
-    path = model_dir() / "tfidf_lr_{dataset_name}.joblib"
+    path = model_dir() / f"tfidf_lr_{dataset_name}.joblib"
     if not path.exists():
         raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
 
@@ -164,7 +164,7 @@ def predict_baseline(bundle, text, dataset_name, threshold=0.5):
 
 
 def load_bilstm_bundle(dataset_name, device=None):
-    path = model_dir() / "bilstm_{dataset_name}.pt"
+    path = model_dir() / f"bilstm_{dataset_name}.pt"
     if not path.exists():
         raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
 
@@ -181,11 +181,11 @@ def load_bilstm_bundle(dataset_name, device=None):
     config = ckpt["config"]
     classes = ckpt["classes"]
     model = BiLSTMClassifier(
-        len(vocab),
-        len(classes),
-        config["embed_dim"],
-        config["hidden_dim"],
-        config["dropout"],
+        vocab_size=len(vocab),
+        num_classes=len(classes),
+        embed_dim=config["embed_dim"],
+        hidden_dim=config["hidden_dim"],
+        dropout=config["dropout"],
     ).to(device)
 
     model.load_state_dict(ckpt["model_state_dict"])
@@ -203,7 +203,7 @@ def load_bilstm_bundle(dataset_name, device=None):
 
 def predict_bilstm(bundle, text, dataset_name, threshold=0.5):
     clean_text = normalize_text(text)
-    tokens = viet_tokenizer(clean_text)
+    tokens = vietnam_tokenizer(clean_text)
     vocab = bundle["vocab"]
     max_length = bundle["config"]["max_len"]
     encoded = vocab.encode(tokens, max_length)
@@ -230,7 +230,7 @@ def predict_bilstm(bundle, text, dataset_name, threshold=0.5):
                 "aspects": aspects,
             }
 
-        probs = torch.sigmoid(logits, dim=1).squeeze(0).cpu().numpy()
+        probs = torch.softmax(logits, dim=1).squeeze(0).cpu().numpy()
         label_names = bundle.get("label_names")
         best_idx = np.argmax(probs)
         prob_map = {name: p for name, p in zip(label_names, probs)}
