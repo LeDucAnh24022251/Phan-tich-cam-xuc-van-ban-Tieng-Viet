@@ -1,4 +1,4 @@
-# Phân tích cảm xúc văn bản tiếng Việt (Vietnamese Emotion & Sentiment Analysis)
+# Phân tích cảm xúc văn bản tiếng Việt
 
 Dự án xây dựng, so sánh và triển khai các mô hình phân tích cảm xúc văn bản tiếng Việt cho cả bài toán **Đơn cảm xúc (Single-label)** và **Đa cảm xúc theo khía cạnh (Multi-label Aspect-Based Sentiment Analysis)**.
 
@@ -35,9 +35,7 @@ Yêu cầu **Python 3.10+** (khuyến nghị tạo môi trường ảo để tr�
 ```powershell
 # 1. Tạo và kích hoạt môi trường ảo (Windows PowerShell)
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-
-# (Nếu dùng Linux/macOS: source .venv/bin/activate)
+.\.venv\Scripts\Activate.ps1 # (Nếu dùng Linux/macOS: source .venv/bin/activate)
 
 # 2. Cài đặt các thư viện cần thiết
 pip install -r requirements.txt
@@ -51,11 +49,11 @@ pip install -r requirements.txt
 
 Dự án sử dụng 3 bộ dữ liệu tiếng Việt chuẩn:
 
-| Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn tham khảo |
+| Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn dữ liệu (Dữ liệu đã được tinh chỉnh) |
 | :--- | :--- | :---: | :--- | :--- |
-| **UIT-VSFC** | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` | UIT-NLP (`uit-nlp/vietnamese-students-feedback`) |
-| **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | VLSP 2016 Sentiment Analysis |
-| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | UIT-NLP (`UIT-ViSFD`) |
+| **UIT-VSFC** | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` | https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback |
+| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | Vô số nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | https://github.com/LuongPhan/UIT-ViSFD |
+| **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | https://huggingface.co/datasets/ura-hcmut/vlsp2016 |
 
 ### Cách bố trí file dữ liệu
 Tải các tập dữ liệu về (hoặc xuất từ Hugging Face `datasets` sang CSV) và đặt đúng cấu trúc thư mục và tên file như sau:
@@ -75,8 +73,6 @@ data/raw/
     ├── validation.csv
     └── test.csv
 ```
-
-> Tên cột của từng dataset được cấu hình tập trung trong `COLUMN_CONFIG` tại `src/utils.py`. Nếu dữ liệu tải về có tên cột khác, bạn có thể đổi tên cột trong CSV hoặc cập nhật lại `COLUMN_CONFIG`.
 
 ---
 
@@ -144,8 +140,8 @@ Trong mỗi thư mục kết quả gồm 4 file:
 
 Sau khi đã có các file mô hình trong `data/models/`, khởi chạy giao diện tương tác bằng lệnh:
 
-```powershell
-.\.venv\Scripts\streamlit.exe run app.py
+```
+streamlit run app.py
 ```
 
 Ứng dụng gồm 3 tab chính:
