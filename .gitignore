@@ -12,6 +12,7 @@ venv/
 *.joblib
 *.npy
 *.vec
+data/models/phobert/
 .cache/
 .streamlit/secrets.toml
 .vscode/

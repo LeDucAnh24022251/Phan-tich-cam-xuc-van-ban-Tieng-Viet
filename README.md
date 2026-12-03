@@ -19,11 +19,13 @@ Emotion-analysis/
 │   ├── 01_eda_preprocessing.ipynb      # Khám phá dữ liệu & tiền xử lý văn bản
 │   ├── 02_baseline_tfidf_lr.ipynb      # Huấn luyện & đánh giá Baseline (TF-IDF + LR)
 │   ├── 03_bilstm.ipynb                 # Huấn luyện & đánh giá BiLSTM (PyTorch)
-│   ├── 04_phobert.ipynb                # Mô hình Transformer: PhoBERT (Đang phát triển)
-│   └── 05_error_analysis.ipynb         # Tổng hợp & phân tích lỗi (Đang phát triển)
+│   ├── 04_phobert.ipynb                # Fine-tune và đánh giá PhoBERT
+│   └── 05_error_analysis.ipynb         # Tổng hợp & phân tích lỗi
 └── src/
     ├── utils.py                        # Đọc/lưu CSV, chuẩn hóa văn bản, tách từ PyVi
-    └── models.py                       # Kiến trúc BiLSTM, hàm nạp mô hình & dự đoán cho app
+    ├── models.py                       # Kiến trúc BiLSTM, hàm nạp mô hình & dự đoán
+    ├── phobert_inference.py            # Nạp checkpoint PhoBERT và suy luận cho app
+    └── train_phobert.py                # Huấn luyện, chọn checkpoint và đánh giá PhoBERT
 ```
 
 ---
@@ -41,7 +43,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-> **Lưu ý về PyTorch:** Mặc định `pip install -r requirements.txt` cài bản PyTorch chuẩn. Nếu máy có GPU NVIDIA và muốn huấn luyện BiLSTM / PhoBERT nhanh hơn, hãy cài PyTorch kèm CUDA tương ứng từ [pytorch.org](https://pytorch.org/get-started/locally/) trước khi cài các gói còn lại.
+> **Lưu ý về PyTorch/GPU:** Với GPU NVIDIA, cài bản PyTorch CUDA phù hợp trước khi cài requirements. Ví dụ cho CUDA 12.8 trên Windows (giữ Torch và TorchVision cùng phiên bản tương thích):
+> `python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128`
+> Kiểm tra GPU bằng `python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"`; máy không có CUDA vẫn có thể chạy với `--device cpu`, nhưng sẽ chậm hơn.
 
 ---
 
@@ -97,9 +101,15 @@ Chạy lần lượt các notebook trong thư mục `notebooks/` theo đúng th�
 * Tinh chỉnh các cấu hình `(embed_dim, hidden_dim, dropout, lr, max_len)` trên tập `validation` với Early Stopping.
 * **Đầu ra:** Lưu 3 checkpoint tốt nhất vào `data/models/bilstm_{UIT-VSFC,VLSP,UIT-ViSFD}.pt`.
 
-### Bước 4: PhoBERT & Phân tích lỗi *(Đang phát triển)*
-* `notebooks/04_phobert.ipynb`: Fine-tuning mô hình `vinai/phobert-base-v2`.
-* `notebooks/05_error_analysis.ipynb`: So sánh toàn diện và phân tích lỗi chuyên sâu giữa 3 hướng tiếp cận.
+### Bước 4: PhoBERT & Phân tích lỗi
+* `notebooks/04_phobert.ipynb` fine-tune `vinai/phobert-base-v2` cho hai bài toán đơn nhãn `UIT-VSFC`, `VLSP` và bài toán đa nhãn theo khía cạnh `UIT-ViSFD`. Văn bản được tách từ bằng PyVi trước khi đưa vào tokenizer PhoBERT.
+* Có thể chạy trực tiếp từ thư mục gốc repo:
+  `python -m src.train_phobert --dataset UIT-VSFC --require-cuda`
+* Mặc định dùng batch size 4, gradient accumulation 4 bước, FP16 trên CUDA, tối đa 3 epoch và chọn checkpoint theo Macro-F1 trên validation. Nếu hết VRAM, thử `--batch-size 2` trước; có thể giảm tiếp `--max-length 96`.
+* Với UIT-ViSFD, dùng BCE-with-logits có `pos_weight` giới hạn tối đa 10; ngưỡng đa nhãn được chọn trên validation để tối đa hóa Macro-F1. Báo cáo Exact Match, Macro/Micro-F1 và Hamming Loss.
+* Kết quả được lưu tại `data/results/phobert/<TÊN_DATASET>/` gồm `validation_results.csv`, `test_results.csv`, `confusion.csv`, `errors.csv`. Với ViSFD, confusion là TP/FP/FN/TN theo nhãn, còn errors lưu nhãn khía cạnh đúng/sai và xác suất. Checkpoint nằm trong `data/models/phobert/<TÊN_DATASET>/` và không được commit lên Git.
+* Dùng `--dataset VLSP` hoặc `--dataset UIT-ViSFD` để chạy dataset tương ứng. Tập test chỉ được đánh giá sau khi đã chọn epoch/ngưỡng bằng validation.
+* `notebooks/05_error_analysis.ipynb` dùng các file kết quả trên để so sánh PhoBERT với baseline và BiLSTM, xem các nhãn khía cạnh bị dự đoán thừa/thiếu và xuất worksheet để nhóm gán loại lỗi thủ công.
 
 ---
 
@@ -124,8 +134,10 @@ Trong mỗi thư mục kết quả gồm 4 file:
 | :--- | :--- | :---: | :---: |
 | **UIT-VSFC** | TF-IDF + Logistic Regression | **0.8885** | 0.7491 |
 | **UIT-VSFC** | BiLSTM (AvgPool + MaxPool) | 0.8800 | **0.7562** |
+| **UIT-VSFC** | PhoBERT (`vinai/phobert-base-v2`) | **0.9416** | **0.8337** |
 | **VLSP** | TF-IDF + Logistic Regression | **0.7057** | **0.7055** |
 | **VLSP** | BiLSTM (AvgPool + MaxPool) | 0.6667 | 0.6662 |
+| **VLSP** | PhoBERT (`vinai/phobert-base-v2`) | **0.7838** | **0.7829** |
 
 #### Bài toán Đa cảm xúc theo khía cạnh (`UIT-ViSFD`)
 
@@ -133,6 +145,7 @@ Trong mỗi thư mục kết quả gồm 4 file:
 | :--- | :---: | :---: | :---: | :---: |
 | **TF-IDF + OneVsRest LR** | **0.2364** | **0.5254** | **0.7185** | **0.0573** |
 | **BiLSTM (AvgPool + MaxPool)** | 0.0754 | 0.4453 | 0.6308 | 0.0976 |
+| **PhoBERT (`vinai/phobert-base-v2`)** | 0.0645 | 0.4693 | 0.6322 | 0.0989 |
 
 ---
 

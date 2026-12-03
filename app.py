@@ -1,9 +1,9 @@
+import json
 import time
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
-from networkx import config
 
 from src.models import (
     load_baseline_bundle,
@@ -11,6 +11,7 @@ from src.models import (
     predict_baseline,
     predict_bilstm,
 )
+from src.phobert_inference import load_phobert_bundle, predict_phobert
 from src.utils import model_dir, normalize_text, result_dir, vietnam_tokenizer
 
 st.set_page_config(
@@ -49,6 +50,11 @@ def get_baseline(dataset_name):
 @st.cache_resource
 def get_bilstm(dataset_name, device=None):
     return load_bilstm_bundle(dataset_name, device)
+
+
+@st.cache_resource
+def get_phobert(dataset_name, device=None):
+    return load_phobert_bundle(dataset_name, device)
 
 
 def load_csv(path):
@@ -95,7 +101,7 @@ def render_multi_label_result(result, elapsed_ms):
         ],
         columns=["Khía cạnh", "Cảm xúc", "Độ tin cậy"],
     )
-    st.dataframe(df, use_container_width=True, hide_index=True)
+    st.dataframe(df, width="stretch", hide_index=True)
 
 
 st.sidebar.title("Cấu hình")
@@ -109,13 +115,18 @@ st.sidebar.caption(DATASET_INFO[dataset_name]["type"])
 baseline_exist = (model_dir() / f"tfidf_lr_{dataset_name}.joblib").exists()
 bilstm_exist = (model_dir() / f"bilstm_{dataset_name}.pt").exists()
 
-threshold = st.sidebar.slider(
-    "Ngưỡng xác suất",
-    min_value=0.1,
-    max_value=0.9,
-    value=0.5,
-    step=0.05,
-)
+threshold = 0.5
+if dataset_name == "UIT-ViSFD":
+    threshold = st.sidebar.slider(
+        "Ngưỡng xác suất (Baseline / BiLSTM)",
+        min_value=0.1,
+        max_value=0.9,
+        value=0.5,
+        step=0.05,
+    )
+    st.sidebar.caption(
+        "PhoBERT dùng ngưỡng đã chọn trên validation, không dùng thanh trượt này."
+    )
 
 st.title("Phân tích Cảm xúc Văn bản Tiếng Việt")
 user_text = st.text_area(
@@ -168,7 +179,7 @@ with tab1:
     with st.expander("Kết quả đánh giá Baseline trên tập Test"):
         test_df = load_csv(result_dir() / dataset_name / "test_results.csv")
         if not test_df.empty:
-            st.dataframe(test_df, use_container_width=True, hide_index=True)
+            st.dataframe(test_df, width="stretch", hide_index=True)
         else:
             st.info("Chưa có file kết quả test cho Baseline.")
 
@@ -177,7 +188,7 @@ with tab2:
     if not bilstm_exist:
         st.warning("Chưa tìm thấy checkpoint `.pt` cho tập dữ liệu này.")
     else:
-        bundle = load_bilstm_bundle(dataset_name)
+        bundle = get_bilstm(dataset_name)
         config = bundle["config"]
 
         st.caption(
@@ -207,6 +218,104 @@ with tab2:
     with st.expander("Kết quả đánh giá BiLSTM trên tập Test"):
         test_df = load_csv(result_dir() / "bilstm" / dataset_name / "test_results.csv")
         if not test_df.empty:
-            st.dataframe(test_df, use_container_width=True, hide_index=True)
+            st.dataframe(test_df, width="stretch", hide_index=True)
         else:
             st.info("Chưa có file kết quả test cho BiLSTM.")
+
+with tab3:
+    st.subheader("Dự đoán bằng PhoBERT")
+    phobert_dir = model_dir() / "phobert" / dataset_name
+    phobert_exists = (phobert_dir / "metadata.json").is_file()
+
+    if not phobert_exists:
+        st.warning("Chưa tìm thấy checkpoint PhoBERT. Chạy notebook 04 để huấn luyện trước.")
+    else:
+        metadata = json.loads(
+            (phobert_dir / "metadata.json").read_text(encoding="utf-8")
+        )
+        threshold_caption = (
+            f" | Ngưỡng đa nhãn: `{metadata['threshold']:.2f}`"
+            if metadata.get("multilabel")
+            else ""
+        )
+        training_device = metadata.get("gpu_name") or metadata.get("device", "không rõ")
+        st.caption(
+            f"Mô hình: `{metadata['model_name']}` | "
+            f"Epoch được chọn: `{metadata['selected_epoch']}` | "
+            f"Thiết bị huấn luyện: `{training_device}`{threshold_caption}"
+        )
+
+        if st.button("Chạy dự đoán PhoBERT", type="primary", key="btn_phobert"):
+            if not user_text.strip():
+                st.warning("Vui lòng nhập nội dung văn bản.")
+            else:
+                with st.spinner("Đang nạp checkpoint PhoBERT..."):
+                    bundle = get_phobert(dataset_name)
+                t0 = time.perf_counter()
+                result = predict_phobert(bundle, user_text)
+                elapsed_ms = (time.perf_counter() - t0) * 1000
+                if dataset_name == "UIT-ViSFD":
+                    render_multi_label_result(result, elapsed_ms)
+                else:
+                    render_single_label_result(result, elapsed_ms)
+
+    with st.expander("Kết quả PhoBERT trên tập Test"):
+        test_df = load_csv(result_dir() / "phobert" / dataset_name / "test_results.csv")
+        if not test_df.empty:
+            st.dataframe(test_df, width="stretch", hide_index=True)
+        else:
+            st.info("Chưa có file kết quả test cho PhoBERT.")
+
+    with st.expander("Thống kê nhầm lẫn và ví dụ dự đoán sai"):
+        confusion_df = load_csv(result_dir() / "phobert" / dataset_name / "confusion.csv")
+        if not confusion_df.empty:
+            if dataset_name == "UIT-ViSFD":
+                st.markdown("**Thống kê theo nhãn (TP / FP / FN / TN)**")
+            else:
+                confusion_df = confusion_df.rename(
+                    columns={"Unnamed: 0": "Nhãn thật"}
+                )
+                st.markdown(
+                    "**Ma trận nhầm lẫn (hàng: nhãn thật; cột: nhãn dự đoán)**"
+                )
+            st.dataframe(confusion_df, width="stretch")
+
+        errors_df = load_csv(result_dir() / "phobert" / dataset_name / "errors.csv")
+        if not errors_df.empty:
+            if dataset_name == "UIT-ViSFD":
+                columns = [
+                    column
+                    for column in (
+                        "comment",
+                        "true_aspect_labels",
+                        "predicted_aspect_labels",
+                        "false_positive_labels",
+                        "false_negative_labels",
+                    )
+                    if column in errors_df.columns
+                ]
+                errors_df = errors_df.sample(
+                    min(20, len(errors_df)), random_state=42
+                )
+            else:
+                text_col, label_col = {
+                    "UIT-VSFC": ("sentence", "sentiment"),
+                    "VLSP": ("Data", "Class"),
+                }[dataset_name]
+                columns = [
+                    column
+                    for column in (text_col, label_col, "predicted_label", "predicted_confidence")
+                    if column in errors_df.columns
+                ]
+                if "predicted_confidence" in columns:
+                    errors_df = errors_df.sort_values(
+                        "predicted_confidence", ascending=False
+                    )
+            st.markdown("**Một số mẫu dự đoán sai**")
+            st.dataframe(
+                errors_df[columns].head(20),
+                width="stretch",
+                hide_index=True,
+            )
+        elif not confusion_df.empty:
+            st.success("Không có mẫu dự đoán sai trong file kết quả.")

@@ -1,0 +1,2 @@
+﻿model,dataset,model_name,best_epoch,max_length,batch_size,gradient_accumulation_steps,learning_rate,weight_decay,mixed_precision,device,gpu_name,training_seconds,n_test,model_path,threshold,test_accuracy,test_exact_match_accuracy,test_macro_f1,test_micro_f1,test_hamming_loss
+PhoBERT,UIT-ViSFD,vinai/phobert-base-v2,3,128,4,4,2e-05,0.01,True,cuda,NVIDIA GeForce RTX 4050 Laptop GPU,358.72,2187,data\models\phobert\UIT-ViSFD,0.6,0.08459076360310928,0.08459076360310928,0.47862322211280733,0.6484796468857283,0.08739521414418534
