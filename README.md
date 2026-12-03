@@ -53,10 +53,10 @@ pip install -r requirements.txt
 
 Dự án sử dụng 3 bộ dữ liệu tiếng Việt chuẩn:
 
-| Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn dữ liệu (Dữ liệu đã được tinh chỉnh) |
+| Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn dữ liệu |
 | :--- | :--- | :---: | :--- | :--- |
 | **UIT-VSFC** | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` | https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback |
-| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | Vô số nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | https://github.com/LuongPhan/UIT-ViSFD |
+| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | https://github.com/LuongPhan/UIT-ViSFD |
 | **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | https://huggingface.co/datasets/ura-hcmut/vlsp2016 |
 
 ### Cách bố trí file dữ liệu
@@ -117,14 +117,17 @@ Chạy lần lượt các notebook trong thư mục `notebooks/` theo đúng th�
 
 ### Cách xem và kiểm tra kết quả đánh giá
 Sau khi chạy xong các notebook huấn luyện, toàn bộ chỉ số đánh giá được tự động xuất ra thư mục `data/results/`:
-* **Baseline (TF-IDF + LR):** `data/results/<TÊN_DATASET>/`
+* **Baseline (TF-IDF + LR):** `data/results/baseline/<TÊN_DATASET>/`
 * **BiLSTM:** `data/results/bilstm/<TÊN_DATASET>/`
+* **PhoBERT:** `data/results/phobert/<TÊN_DATASET>/`
 
-Trong mỗi thư mục kết quả gồm 4 file:
+Trong mỗi thư mục kết quả gồm 4 file chính:
 * `validation_results.csv`: Bảng so sánh tất cả cấu hình thử nghiệm trên tập `validation`.
 * `test_results.csv`: Kết quả cuối cùng của cấu hình tốt nhất trên tập `test`.
 * `confusion.csv`: Ma trận nhầm lẫn trên tập `test` (hoặc thống kê `TP/FP/FN/TN` cho 30 khía cạnh của `UIT-ViSFD`).
 * `errors.csv`: Danh sách các mẫu bị dự đoán sai trên tập `test` phục vụ phân tích lỗi.
+
+Ngoài ra, `notebooks/05_error_analysis.ipynb` còn xuất bảng tổng hợp `data/results/<TÊN_DATASET>_model_comparison.csv` và worksheet `manual_error_review.csv` trong `data/results/phobert/<TÊN_DATASET>/`.
 
 ### Kết quả Benchmark hiện tại (Test Set)
 
@@ -132,18 +135,18 @@ Trong mỗi thư mục kết quả gồm 4 file:
 
 | Bộ dữ liệu | Mô hình | Test Accuracy | Test Macro-F1 |
 | :--- | :--- | :---: | :---: |
-| **UIT-VSFC** | TF-IDF + Logistic Regression | **0.8885** | 0.7491 |
-| **UIT-VSFC** | BiLSTM (AvgPool + MaxPool) | 0.8800 | **0.7562** |
-| **UIT-VSFC** | PhoBERT (`vinai/phobert-base-v2`) | **0.9416** | **0.8337** |
-| **VLSP** | TF-IDF + Logistic Regression | **0.7057** | **0.7055** |
+| **UIT-VSFC** | TF-IDF + Logistic Regression | 0.8885 | 0.7491 |
+| **UIT-VSFC** | BiLSTM (AvgPool + MaxPool) | 0.8787 | 0.7585 |
+| **UIT-VSFC** | PhoBERT (`vinai/phobert-base-v2`) | 0.9416 | 0.8337 |
+| **VLSP** | TF-IDF + Logistic Regression | 0.7057 | 0.7055 |
 | **VLSP** | BiLSTM (AvgPool + MaxPool) | 0.6667 | 0.6662 |
-| **VLSP** | PhoBERT (`vinai/phobert-base-v2`) | **0.7838** | **0.7829** |
+| **VLSP** | PhoBERT (`vinai/phobert-base-v2`) | 0.7838 | 0.7829 |
 
 #### Bài toán Đa cảm xúc theo khía cạnh (`UIT-ViSFD`)
 
 | Mô hình | Exact Match | Macro-F1 | Micro-F1 | Hamming Loss |
 | :--- | :---: | :---: | :---: | :---: |
-| **TF-IDF + OneVsRest LR** | **0.2364** | **0.5254** | **0.7185** | **0.0573** |
+| **TF-IDF + OneVsRest LR** | 0.2364 | 0.5254 | 0.7185 | 0.0573 |
 | **BiLSTM (AvgPool + MaxPool)** | 0.0754 | 0.4453 | 0.6308 | 0.0976 |
 | **PhoBERT (`vinai/phobert-base-v2`)** | 0.0645 | 0.4693 | 0.6322 | 0.0989 |
 
@@ -160,4 +163,4 @@ streamlit run app.py
 Ứng dụng gồm 3 tab chính:
 1. **Tiền xử lý & Baseline cổ điển:** Xem trực tiếp kết quả chuẩn hóa, tách từ PyVi và dự đoán từ mô hình TF-IDF + LR.
 2. **Mô hình BiLSTM:** Dự đoán trực tiếp bằng checkpoint PyTorch, hiển thị thống kê token và biểu đồ xác suất.
-3. **PhoBERT & Phân tích lỗi:** So sánh nhanh benchmark hiện có và duyệt các mẫu dự đoán sai từ `errors.csv`.
+3. **PhoBERT & Phân tích lỗi:** Dự đoán trực tiếp bằng checkpoint PhoBERT, xem kết quả trên tập test, ma trận nhầm lẫn / thống kê nhãn và duyệt các mẫu dự đoán sai từ `errors.csv`.

@@ -1,2 +1,0 @@
-﻿text_column,best_C,test_exact_match_accuracy,test_macro_f1,test_micro_f1,test_hamming_loss,n_test,model_path
-comment,5,0.22633744855967078,0.5338376967106805,0.7185006223003149,0.05860387136107301,2187,E:\Phan-tich-cam-xuc-van-ban-Tieng-Viet\data\models\tfidf_lr_UIT-ViSFD.joblib

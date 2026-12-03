@@ -1,2 +1,0 @@
-﻿text_column,best_C,use_bigrams,class_weight,test_accuracy,test_macro_f1,n_test,model_path
-sentence,5,1-2,balanced,0.8888186986734049,0.7475260215072642,3166,E:\Phan-tich-cam-xuc-van-ban-Tieng-Viet\data\models\tfidf_lr_UIT-VSFC.joblib
