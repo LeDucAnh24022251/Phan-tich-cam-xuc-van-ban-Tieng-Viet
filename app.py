@@ -177,7 +177,9 @@ with tab1:
                 render_single_label_result(result, elapsed_ms)
 
     with st.expander("Kết quả đánh giá Baseline trên tập Test"):
-        test_df = load_csv(result_dir() / dataset_name / "test_results.csv")
+        test_df = load_csv(
+            result_dir() / "baseline" / dataset_name / "test_results.csv"
+        )
         if not test_df.empty:
             st.dataframe(test_df, width="stretch", hide_index=True)
         else:
@@ -228,7 +230,9 @@ with tab3:
     phobert_exists = (phobert_dir / "metadata.json").is_file()
 
     if not phobert_exists:
-        st.warning("Chưa tìm thấy checkpoint PhoBERT. Chạy notebook 04 để huấn luyện trước.")
+        st.warning(
+            "Chưa tìm thấy checkpoint PhoBERT. Chạy notebook 04 để huấn luyện trước."
+        )
     else:
         metadata = json.loads(
             (phobert_dir / "metadata.json").read_text(encoding="utf-8")
@@ -267,17 +271,15 @@ with tab3:
             st.info("Chưa có file kết quả test cho PhoBERT.")
 
     with st.expander("Thống kê nhầm lẫn và ví dụ dự đoán sai"):
-        confusion_df = load_csv(result_dir() / "phobert" / dataset_name / "confusion.csv")
+        confusion_df = load_csv(
+            result_dir() / "phobert" / dataset_name / "confusion.csv"
+        )
         if not confusion_df.empty:
             if dataset_name == "UIT-ViSFD":
                 st.markdown("**Thống kê theo nhãn (TP / FP / FN / TN)**")
             else:
-                confusion_df = confusion_df.rename(
-                    columns={"Unnamed: 0": "Nhãn thật"}
-                )
-                st.markdown(
-                    "**Ma trận nhầm lẫn (hàng: nhãn thật; cột: nhãn dự đoán)**"
-                )
+                confusion_df = confusion_df.rename(columns={"Unnamed: 0": "Nhãn thật"})
+                st.markdown("**Ma trận nhầm lẫn (hàng: nhãn thật; cột: nhãn dự đoán)**")
             st.dataframe(confusion_df, width="stretch")
 
         errors_df = load_csv(result_dir() / "phobert" / dataset_name / "errors.csv")
@@ -294,9 +296,7 @@ with tab3:
                     )
                     if column in errors_df.columns
                 ]
-                errors_df = errors_df.sample(
-                    min(20, len(errors_df)), random_state=42
-                )
+                errors_df = errors_df.sample(min(20, len(errors_df)), random_state=42)
             else:
                 text_col, label_col = {
                     "UIT-VSFC": ("sentence", "sentiment"),
@@ -304,7 +304,12 @@ with tab3:
                 }[dataset_name]
                 columns = [
                     column
-                    for column in (text_col, label_col, "predicted_label", "predicted_confidence")
+                    for column in (
+                        text_col,
+                        label_col,
+                        "predicted_label",
+                        "predicted_confidence",
+                    )
                     if column in errors_df.columns
                 ]
                 if "predicted_confidence" in columns:
