@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 > **Lưu ý về PyTorch/GPU:** Với GPU NVIDIA, cài bản PyTorch CUDA phù hợp trước khi cài requirements. Ví dụ cho CUDA 12.8 trên Windows (giữ Torch và TorchVision cùng phiên bản tương thích):
 > `python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128`
-> Kiểm tra GPU bằng `python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"`; máy không có CUDA vẫn có thể chạy với `--device cpu`, nhưng sẽ chậm hơn.
+> Kiểm tra GPU bằng `python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"`.
 
 ---
 
