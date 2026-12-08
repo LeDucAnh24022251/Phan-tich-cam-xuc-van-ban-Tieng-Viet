@@ -53,11 +53,11 @@ pip install -r requirements.txt
 
 Dự án sử dụng 3 bộ dữ liệu tiếng Việt chuẩn:
 
-| Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn | Nguồn dữ liệu |
+| Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn |
 | :--- | :--- | :---: | :--- | :--- |
-| **UIT-VSFC** | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` | https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback |
-| **UIT-ViSFD** | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` | https://github.com/LuongPhan/UIT-ViSFD |
-| **VLSP** | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` | https://huggingface.co/datasets/ura-hcmut/vlsp2016 |
+| [**UIT-VSFC**](https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback) | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` |
+| [**UIT-ViSFD**](https://github.com/LuongPhan/UIT-ViSFD) | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` |
+| [**VLSP**](https://huggingface.co/datasets/ura-hcmut/vlsp2016) | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` |
 
 ### Cách bố trí file dữ liệu
 Tải các tập dữ liệu về (hoặc xuất từ Hugging Face `datasets` sang CSV) và đặt đúng cấu trúc thư mục và tên file như sau:
