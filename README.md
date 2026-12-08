@@ -53,8 +53,9 @@ pip install -r requirements.txt
 
 Dự án sử dụng 3 bộ dữ liệu tiếng Việt chuẩn:
 
+
 | Bộ dữ liệu | Bài toán | Số nhãn | Cột văn bản / nhãn |
-| :--- | :--- | :---: | :--- | :--- |
+| :--- | :--- | :---: | :--- |
 | [**UIT-VSFC**](https://huggingface.co/datasets/uitnlp/vietnamese_students_feedback) | Đơn cảm xúc (Phản hồi sinh viên) | 3 (`0`: Negative, `1`: Neutral, `2`: Positive) | `sentence` / `sentiment` |
 | [**UIT-ViSFD**](https://github.com/LuongPhan/UIT-ViSFD) | Đa cảm xúc theo khía cạnh (Điện thoại) | 30 nhãn dạng `ASPECT#SENTIMENT` | `comment` / `label` |
 | [**VLSP**](https://huggingface.co/datasets/ura-hcmut/vlsp2016) | Đơn cảm xúc (Đánh giá chung) | 3 (`negative`, `neutral`, `positive`) | `Data` / `Class` |
