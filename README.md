@@ -43,8 +43,10 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-> **Lưu ý về PyTorch/GPU:** Với GPU NVIDIA, khuyến khích cài bản PyTorch CUDA phù hợp trước khi cài requirements. Ví dụ cho CUDA 12.8 trên Windows (giữ Torch và TorchVision cùng phiên bản tương thích):
-> `python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128`
+> **Lưu ý về PyTorch/GPU:** Với GPU NVIDIA, khuyến khích cài bản PyTorch CUDA phù hợp trước khi cài `requirements.txt`. Ví dụ cho CUDA 13.0 trên Windows (giữ Torch và TorchVision cùng phiên bản tương thích):
+> ```bash
+> python -m pip install torch==2.14.1 torchvision --index-url [https://download.pytorch.org/whl/cu130](https://download.pytorch.org/whl/cu130)
+> ```
 
 ---
 
