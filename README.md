@@ -104,7 +104,7 @@ Chạy lần lượt các notebook trong thư mục `notebooks/` theo đúng th�
 * **Đầu ra:** Lưu 3 checkpoint tốt nhất vào `data/models/bilstm_{UIT-VSFC,VLSP,UIT-ViSFD}.pt`.
 
 ### Bước 4: PhoBERT & Phân tích lỗi
-* `notebooks/04_phobert.ipynb` fine-tune `vinai/phobert-base-v2` cho hai bài toán đơn nhãn `UIT-VSFC`, `VLSP` và bài toán đa nhãn theo khía cạnh `UIT-ViSFD`. Văn bản được tách từ bằng PyVi trước khi đưa vào tokenizer PhoBERT.
+* `notebooks/04_phobert.ipynb` fine-tune `vinai/phobert-base` cho hai bài toán đơn nhãn `UIT-VSFC`, `VLSP` và bài toán đa nhãn theo khía cạnh `UIT-ViSFD`. Văn bản được tách từ bằng PyVi trước khi đưa vào tokenizer PhoBERT.
 * Có thể chạy trực tiếp từ thư mục gốc repo:
   `python -m src.train_phobert --dataset UIT-VSFC --require-cuda`
 * Mặc định dùng batch size 4, gradient accumulation 4 bước, FP16 trên CUDA, tối đa 3 epoch và chọn checkpoint theo Macro-F1 trên validation. Nếu hết VRAM, thử `--batch-size 2` trước; có thể giảm tiếp `--max-length 96`.
@@ -139,10 +139,10 @@ Ngoài ra, `notebooks/05_error_analysis.ipynb` còn xuất bảng tổng hợp `
 | :--- | :--- | :---: | :---: |
 | **UIT-VSFC** | TF-IDF + Logistic Regression | 0.8885 | 0.7491 |
 | **UIT-VSFC** | BiLSTM (AvgPool + MaxPool) | 0.8787 | 0.7585 |
-| **UIT-VSFC** | PhoBERT (`vinai/phobert-base-v2`) | 0.9416 | 0.8337 |
+| **UIT-VSFC** | PhoBERT (`vinai/phobert-base`) | 0.9416 | 0.8337 |
 | **VLSP** | TF-IDF + Logistic Regression | 0.7057 | 0.7055 |
 | **VLSP** | BiLSTM (AvgPool + MaxPool) | 0.6667 | 0.6662 |
-| **VLSP** | PhoBERT (`vinai/phobert-base-v2`) | 0.7838 | 0.7829 |
+| **VLSP** | PhoBERT (`vinai/phobert-base`) | 0.7838 | 0.7829 |
 
 #### Bài toán Đa cảm xúc theo khía cạnh (`UIT-ViSFD`)
 
@@ -150,7 +150,7 @@ Ngoài ra, `notebooks/05_error_analysis.ipynb` còn xuất bảng tổng hợp `
 | :--- | :---: | :---: | :---: | :---: |
 | **TF-IDF + OneVsRest LR** | 0.2364 | 0.5254 | 0.7185 | 0.0573 |
 | **BiLSTM (AvgPool + MaxPool)** | 0.0754 | 0.4453 | 0.6308 | 0.0976 |
-| **PhoBERT (`vinai/phobert-base-v2`)** | 0.0645 | 0.4693 | 0.6322 | 0.0989 |
+| **PhoBERT (`vinai/phobert-base`)** | 0.0645 | 0.4693 | 0.6322 | 0.0989 |
 
 ---
 

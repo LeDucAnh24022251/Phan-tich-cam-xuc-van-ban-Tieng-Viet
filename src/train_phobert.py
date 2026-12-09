@@ -21,7 +21,7 @@ from torch.nn import functional as F
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_NAME = "vinai/phobert-base-v2"
+MODEL_NAME = "vinai/phobert-base"
 DATASETS = {
     "UIT-VSFC": {"text": "sentence", "label": "sentiment", "multilabel": False},
     "VLSP": {"text": "Data", "label": "Class", "multilabel": False},
