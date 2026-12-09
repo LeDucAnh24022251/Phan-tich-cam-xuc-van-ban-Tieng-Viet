@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 > **Lưu ý về PyTorch/GPU:** Với GPU NVIDIA, khuyến khích cài bản PyTorch CUDA phù hợp trước khi cài `requirements.txt`. Ví dụ cho CUDA 13.0 trên Windows (giữ Torch và TorchVision cùng phiên bản tương thích):
 > ```bash
-> python -m pip install torch==2.14.1 torchvision --index-url [https://download.pytorch.org/whl/cu130](https://download.pytorch.org/whl/cu130)
+> python -m pip install torch==2.14.1 torchvision --index-url https://download.pytorch.org/whl/cu130
 > ```
 
 ---
@@ -138,11 +138,11 @@ Ngoài ra, `notebooks/05_error_analysis.ipynb` còn xuất bảng tổng hợp `
 | Bộ dữ liệu | Mô hình | Test Accuracy | Test Macro-F1 |
 | :--- | :--- | :---: | :---: |
 | **UIT-VSFC** | TF-IDF + Logistic Regression | 0.8885 | 0.7491 |
-| **UIT-VSFC** | BiLSTM (AvgPool + MaxPool) | 0.8787 | 0.7585 |
-| **UIT-VSFC** | PhoBERT (`vinai/phobert-base`) | 0.9416 | 0.8337 |
-| **VLSP** | TF-IDF + Logistic Regression | 0.7057 | 0.7055 |
-| **VLSP** | BiLSTM (AvgPool + MaxPool) | 0.6667 | 0.6662 |
-| **VLSP** | PhoBERT (`vinai/phobert-base`) | 0.7838 | 0.7829 |
+| **UIT-VSFC** | BiLSTM (AvgPool + MaxPool) | 0.8737 | 0.7575 |
+| **UIT-VSFC** | PhoBERT (`vinai/phobert-base`) | 0.9409 | 0.8315 |
+| **VLSP** | TF-IDF + Logistic Regression | 0.6943 | 0.6953 |
+| **VLSP** | BiLSTM (AvgPool + MaxPool) | 0.6619 | 0.6625 |
+| **VLSP** | PhoBERT (`vinai/phobert-base`) | 0.7705 | 0.7704 |
 
 #### Bài toán Đa cảm xúc theo khía cạnh (`UIT-ViSFD`)
 

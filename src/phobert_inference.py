@@ -12,7 +12,7 @@ def load_phobert_bundle(dataset_name, device=None):
     if dataset_name not in {"UIT-VSFC", "VLSP", "UIT-ViSFD"}:
         raise ValueError(f"PhoBERT chưa hỗ trợ dataset {dataset_name}.")
 
-    checkpoint_dir = model_dir() / "phobert" / dataset_name
+    checkpoint_dir = model_dir("phobert") / dataset_name
     metadata_path = checkpoint_dir / "metadata.json"
     if not metadata_path.is_file():
         raise FileNotFoundError(f"Không tìm thấy checkpoint PhoBERT: {checkpoint_dir}")

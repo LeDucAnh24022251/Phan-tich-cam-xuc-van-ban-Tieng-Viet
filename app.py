@@ -112,8 +112,8 @@ dataset_name = st.sidebar.selectbox(
 )
 st.sidebar.caption(DATASET_INFO[dataset_name]["type"])
 
-baseline_exist = (model_dir() / f"tfidf_lr_{dataset_name}.joblib").exists()
-bilstm_exist = (model_dir() / f"bilstm_{dataset_name}.pt").exists()
+baseline_exist = (model_dir("baseline") / f"{dataset_name}.joblib").exists()
+bilstm_exist = (model_dir("bilstm") / f"{dataset_name}.pt").exists()
 
 threshold = 0.5
 if dataset_name == "UIT-ViSFD":
@@ -178,7 +178,7 @@ with tab1:
 
     with st.expander("Kết quả đánh giá Baseline trên tập Test"):
         test_df = load_csv(
-            result_dir() / "baseline" / dataset_name / "test_results.csv"
+            result_dir("baseline") / dataset_name / "test_results.csv"
         )
         if not test_df.empty:
             st.dataframe(test_df, width="stretch", hide_index=True)
@@ -218,7 +218,7 @@ with tab2:
                     render_single_label_result(result, elapsed_ms)
 
     with st.expander("Kết quả đánh giá BiLSTM trên tập Test"):
-        test_df = load_csv(result_dir() / "bilstm" / dataset_name / "test_results.csv")
+        test_df = load_csv(result_dir("bilstm") / dataset_name / "test_results.csv")
         if not test_df.empty:
             st.dataframe(test_df, width="stretch", hide_index=True)
         else:
@@ -226,7 +226,7 @@ with tab2:
 
 with tab3:
     st.subheader("Dự đoán bằng PhoBERT")
-    phobert_dir = model_dir() / "phobert" / dataset_name
+    phobert_dir = model_dir("phobert") / dataset_name
     phobert_exists = (phobert_dir / "metadata.json").is_file()
 
     if not phobert_exists:
@@ -264,7 +264,7 @@ with tab3:
                     render_single_label_result(result, elapsed_ms)
 
     with st.expander("Kết quả PhoBERT trên tập Test"):
-        test_df = load_csv(result_dir() / "phobert" / dataset_name / "test_results.csv")
+        test_df = load_csv(result_dir("phobert") / dataset_name / "test_results.csv")
         if not test_df.empty:
             st.dataframe(test_df, width="stretch", hide_index=True)
         else:
@@ -272,7 +272,7 @@ with tab3:
 
     with st.expander("Thống kê nhầm lẫn và ví dụ dự đoán sai"):
         confusion_df = load_csv(
-            result_dir() / "phobert" / dataset_name / "confusion.csv"
+            result_dir("phobert") / dataset_name / "confusion.csv"
         )
         if not confusion_df.empty:
             if dataset_name == "UIT-ViSFD":
@@ -282,7 +282,7 @@ with tab3:
                 st.markdown("**Ma trận nhầm lẫn (hàng: nhãn thật; cột: nhãn dự đoán)**")
             st.dataframe(confusion_df, width="stretch")
 
-        errors_df = load_csv(result_dir() / "phobert" / dataset_name / "errors.csv")
+        errors_df = load_csv(result_dir("phobert") / dataset_name / "errors.csv")
         if not errors_df.empty:
             if dataset_name == "UIT-ViSFD":
                 columns = [

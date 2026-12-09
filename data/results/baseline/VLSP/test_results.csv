@@ -1,2 +1,2 @@
 ﻿text_column,best_C,use_bigrams,class_weight,test_accuracy,test_macro_f1,n_test,model_path
-Data,5,1-2,balanced,0.7057142857142857,0.7054557615818239,1050,D:\Projects\Emotion-analysis\data\models\tfidf_lr_VLSP.joblib
+Data,0.5,1-2,balanced,0.6942857142857143,0.6952890940685578,1050,H:\Phan-tich-cam-xuc-van-ban-Tieng-Viet\data\models\baseline\VLSP.joblib

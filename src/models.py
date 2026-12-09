@@ -126,7 +126,7 @@ def format_aspect_label(raw_label, prob):
 
 
 def load_baseline_bundle(dataset_name):
-    path = model_dir() / f"tfidf_lr_{dataset_name}.joblib"
+    path = model_dir("baseline") / f"{dataset_name}.joblib"
     if not path.exists():
         raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
 
@@ -164,7 +164,7 @@ def predict_baseline(bundle, text, dataset_name, threshold=0.5):
 
 
 def load_bilstm_bundle(dataset_name, device=None):
-    path = model_dir() / f"bilstm_{dataset_name}.pt"
+    path = model_dir("bilstm") / f"{dataset_name}.pt"
     if not path.exists():
         raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
 

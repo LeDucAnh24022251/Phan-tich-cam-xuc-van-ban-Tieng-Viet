@@ -14,16 +14,20 @@ def root():
     return project_root
 
 
-def model_dir():
-    dir = root() / "data" / "models"
+def model_dir(model_type):
+    dir = root() / "data" / "models" / model_type
     if not dir.exists():
         dir.mkdir(parents=True, exist_ok=True)
 
     return dir
 
 
-def result_dir():
-    dir = root() / "data" / "results"
+def result_dir(model_type=None):
+    if model_type is None:
+        dir = root() / "data" / "results"
+    else:
+        dir = root() / "data" / "results" / model_type
+        
     if not dir.exists():
         dir.mkdir(parents=True, exist_ok=True)
 
