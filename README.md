@@ -95,13 +95,13 @@ Chạy lần lượt các notebook trong thư mục `notebooks/` theo đúng th�
 * Sử dụng `Pipeline` gồm `TfidfVectorizer` (tách từ tiếng Việt bằng `PyVi`, `ngram_range=(1, 2)`, `sublinear_tf=True`) và `LogisticRegression` (`class_weight="balanced"`).
 * Tinh chỉnh hệ số điều chuẩn `C` trên tập `validation` (`[0.5, 1, 5, 10]`) theo `Macro-F1`.
 * Với bài toán đa nhãn `UIT-ViSFD`, sử dụng `OneVsRestClassifier(LogisticRegression)`.
-* **Đầu ra:** Lưu 3 file mô hình vào `data/models/tfidf_lr_{UIT-VSFC,VLSP,UIT-ViSFD}.joblib`.
+* **Đầu ra:** Lưu 3 file mô hình vào `data/models/baseline/{TÊN_DATASET}.joblib`.
 
 ### Bước 3: Huấn luyện mô hình BiLSTM (`notebooks/03_bilstm.ipynb`)
 * Xây dựng từ điển `Vocabulary` từ tập `train`, mã hóa chuỗi tokens (tách từ bằng `PyVi`) với `max_len` cố định (`64` cho đơn nhãn, `80` cho đa nhãn).
 * Kiến trúc `BiLSTMClassifier` (PyTorch) kết hợp **Masked Average Pooling + Masked Max Pooling**.
 * Tinh chỉnh các cấu hình `(embed_dim, hidden_dim, dropout, lr, max_len)` trên tập `validation` với Early Stopping.
-* **Đầu ra:** Lưu 3 checkpoint tốt nhất vào `data/models/bilstm_{UIT-VSFC,VLSP,UIT-ViSFD}.pt`.
+* **Đầu ra:** Lưu 3 checkpoint tốt nhất vào `data/models/bilstm/{TÊN_DATASET}.pt`.
 
 ### Bước 4: PhoBERT & Phân tích lỗi
 * `notebooks/04_phobert.ipynb` fine-tune `vinai/phobert-base` cho hai bài toán đơn nhãn `UIT-VSFC`, `VLSP` và bài toán đa nhãn theo khía cạnh `UIT-ViSFD`. Văn bản được tách từ bằng PyVi trước khi đưa vào tokenizer PhoBERT.
@@ -149,8 +149,8 @@ Ngoài ra, `notebooks/05_error_analysis.ipynb` còn xuất bảng tổng hợp `
 | Mô hình | Exact Match | Macro-F1 | Micro-F1 | Hamming Loss |
 | :--- | :---: | :---: | :---: | :---: |
 | **TF-IDF + OneVsRest LR** | 0.2364 | 0.5254 | 0.7185 | 0.0573 |
-| **BiLSTM (AvgPool + MaxPool)** | 0.0754 | 0.4453 | 0.6308 | 0.0976 |
-| **PhoBERT (`vinai/phobert-base`)** | 0.0645 | 0.4693 | 0.6322 | 0.0989 |
+| **BiLSTM (AvgPool + MaxPool)** | 0.0681 | 0.4523 | 0.6300 | 0.0981 |
+| **PhoBERT (`vinai/phobert-base`)** | 0.0864 | 0.4840 | 0.6504 | 0.0874 |
 
 ---
 
