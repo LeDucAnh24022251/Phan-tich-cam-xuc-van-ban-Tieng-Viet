@@ -1,4 +1,5 @@
 from collections import Counter
+from pathlib import Path
 
 import joblib
 import numpy as np
@@ -68,11 +69,20 @@ class BiLSTMClassifier(nn.Module):
         num_layers=1,
         dropout=0.3,
         pad_idx=0,
+        pretrained_weights=None,
+        freeze_emb=True,
     ):
         super().__init__()
-        self.embedding = nn.Embedding(vocab_size, embed_dim, padding_idx=pad_idx)
+        if pretrained_weights is not None:
+            self.embedding = nn.Embedding.from_pretrained(
+                pretrained_weights,
+                freeze=freeze_emb,
+                padding_idx=pad_idx,
+            )
+            embed_dim = pretrained_weights.shape[1]
+        else:
+            self.embedding = nn.Embedding(vocab_size, embed_dim, padding_idx=pad_idx)
         self.emb_dropout = nn.Dropout(dropout)
-
         self.lstm = nn.LSTM(
             input_size=embed_dim,
             hidden_size=hidden_dim,
@@ -123,6 +133,30 @@ def format_aspect_label(raw_label, prob):
         "sentiment": sentiment,
         "prob": prob,
     }
+
+
+def load_pretrained_embeddings(vocab, vec_path, embed_dim, seed=42):
+    rng = np.random.default_rng(seed)
+    weights = rng.normal(scale=0.02, size=(len(vocab), embed_dim)).astype(np.float32)
+    weights[0] = 0.0
+
+    matched = 0
+    with open(Path(vec_path), "r", encoding="utf-8", errors="ignore") as f:
+        first = f.readline().strip().split()
+        has_header = len(first) == 2 and first[0].isdigit() and first[1].isdigit()
+        lines = f if has_header else [first] + list(f)
+
+        for line in lines:
+            parts = line if isinstance(line, list) else line.rstrip().split(" ")
+            if len(parts) - 1 != embed_dim:
+                continue
+            idx = vocab.word2idx.get(parts[0])
+            if idx is not None and idx != 0:
+                weights[idx] = np.asarray(parts[1:], dtype=np.float32)
+                matched += 1
+
+    print(f"Khớp {matched}/{len(vocab) - 2} từ vựng (dim={embed_dim})")
+    return torch.tensor(weights, dtype=torch.float32)
 
 
 def load_baseline_bundle(dataset_name):

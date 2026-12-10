@@ -1,2 +1,2 @@
 ﻿model,text_column,embed_dim,hidden_dim,dropout,lr,max_len,test_exact_match_accuracy,test_macro_f1,test_micro_f1,test_hamming_loss,n_test,model_path
-BiLSTM,comment,128,192,0.4,0.001,80,0.06812985825331504,0.45225115153513423,0.6300298919291791,0.0980948026215516,2187,data\models\bilstm\UIT-ViSFD.pt
+BiLSTM,comment,128,192,0.4,0.001,80,0.019204389574759947,0.3408662953291516,0.5340119823975399,0.1339582380734644,2187,data\models\bilstm\UIT-ViSFD.pt

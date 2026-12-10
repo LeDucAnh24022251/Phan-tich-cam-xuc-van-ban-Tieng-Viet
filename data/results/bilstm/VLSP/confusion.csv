@@ -1,4 +1,4 @@
 ﻿,pred_negative,pred_neutral,pred_positive
-true_negative,230,77,43
-true_neutral,74,228,48
-true_positive,51,62,237
+true_negative,220,71,59
+true_neutral,109,186,55
+true_positive,66,60,224

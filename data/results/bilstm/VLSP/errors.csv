@@ -1,127 +1,138 @@
 ﻿Class,Data,predicted_label
-negative,đang dùng mx1. cũng ngon nhưng chưa đầy năm mà đã 3 lần tháo ra thay 3 nút bấm rồi. may còn lột được từ máy khác mà bỏ vào!,neutral
+negative,"nói thiệt là mình thì thì chuột nào mình cũng chơi tuốt, chỉ trừ 1 hãng ra: razer. mình đang sở hữu 1 con đã black, xài được 6 tháng nó bị double click, đem sửa xong xài được them 2 tháng nữa nó bị hư nút cuộn. trong khi con Samsung sensei mình xài 3 năm mới bị double click và rít nút cuộn.",neutral
+negative,đang dùng mx1. cũng ngon nhưng chưa đầy năm mà đã 3 lần tháo ra thay 3 nút bấm rồi. may còn lột được từ máy khác mà bỏ vào!,positive
+negative,"những phần xem báo tra cứu bản đồ, dịch vụ. dùng iPhone cho lành. màn hình bé tí thế kia xem chắc nổi nóng",positive
 negative,đúng là mua ở việt nam không ứng dụng được gì nhiều. ngoài mấy cái notification ra,neutral
 negative,thế thì bạn sẽ dễ hiểu sai lắm bạn ạ. vì bọn báo chí nó giật tít lắm lúc chả phải cái nó viết. với cả. dù là xem đầu đề bài báo thì cũng là mệt với cái màn hình tí hon đó. mình đã đi coi aw rồi nên mới thấy không khả thi.,neutral
+negative,"phạm vi của bluetooth rất ngắn chưa kể nếu che chắn quá kĩ như cốp xe là nghe tiếng được tiếng mất trừ khi bác luôn kè kè cái điện thoại bên mình thì chất lượng cuộc gọi mới tốt được, đó là chưa kể đến nếu dùng điện thoại cũ hoặc sw của tàu thì bluetooth chỉ ở v3 hạn hữu có cả v2 thì chất lượng cuộc gọi còn tệ nữa, còn nếu ngoài phạm vi bình thường thì nó lại là vấn đề của 1 cái sim khác nói chung thì dù cho sw có sim hay không sim gì thì bác vẫn kè kè cái smp bên người thôi",neutral
+negative,dầy hự,positive
 negative,- chết quên. cho phát biểu lại apple watch là best. - à lại quên. lg lte 2 là con đê tiện thứ 2 khi ăn cắp thiết kế của các hãng tổng hợp nhưng ít ra nhìn nó cũng ít đê tiện hơn nhà sam.. còn muốn con nào best chịu khó tổng hợp vào. chứ ra lấy xe ở p,neutral
 negative,"rất đẹp, nhưng phù hợp với đeo cổ chân người việt hơn.",positive
-negative,"suốt ngày dùng mấy vòng đeo này thì đừng hổ sao vô sinh, ung thư, bệnh tật",neutral
+negative,"mình mới tậu được 1 e.thử chức năng tự mở khóa mà thất vọng quá (mình khoái nhất cái này).trước nó cho phép mở khóa luôn nhưng h chỉ cho duy trì trạng thái mở khóa thôi, nghĩa là vẫn phải đăng nhập bằng tay trước. đồng thời app phải cho chạy ngầm. nói thật nghi ông mi này thu thập dữ liệu người dùng lắm",neutral
 negative,nhầm rồi bạn. sw của huawei nhìn đẹp hơn nhiều,positive
 negative,ha ha bạn mua đi. Samsung cứ hết bảo hành là có bệnh:v,neutral
 negative,". hình batman của samsung xấu quá, không bằng phên bản nokia 710 baman. hình batman nokia 710 đẹp hơn. tôi đang sử dụng nè. có thể nói nokia 710 phiên bản batman chắc chỉ có 1 cái duy nhất của tôi tại vn",positive
-negative,"kiểu dáng chỉ có vậy, nhàm chán quá roài!",positive
+negative,"quá bình thường so với giá trị của nó, tính ra ss6 vẫn đep hơn.",positive
+negative,xong đời anh táo rồi. camera lg có bao đời đep. nó chỉ đẹp trên màn ảnh thôi chứ thực tế tui chưa ưng cái nào của lg. chỗ nào sáng thì đẹp. chụp trắng thì hơi ngà. chụp tối thì tối thui luôn. cầm mấy dòng máy lên chọn default hết chụp sẽ biết thôi. tệ nhất là lg thế mà.,positive
 negative,nếu bản 256g mà không tăng giá thì là quá ngon. nhưng nếu bị đội lên tầm 150$ thì em lạy apple.,neutral
-negative,hàng china lấy mác usa,neutral
-negative,đúng vậy 6gb cũng bằng 3gb của iphone,neutral
-negative,nhạt,positive
+negative,chuẩn luôn. chả có gì đặc sắc,positive
 negative,chả thấy đẹp gì cả!,positive
-negative,nếu vẫn thế này thì r.i.p apple. đây là cơ hội cho samsung có những bước ngoặt lớn,neutral
-negative,hix tu dung no bi nhu the con nay song tot ma em ngoi trong lop cung kha la kin song 3g van cang det ngta goi den với minh goi di van nghe goi bình thường nhung moi nhan tin na toan messenger not sent hien dau cham than đã reset lai may van the,positive
+negative,nếu đúng như thế thì không ai mua đâu.,neutral
+negative,cứ thế này thì apple đuối trước binh đoàn android thôi.cần có cuộc cách mạng về thiêt kế chứ không thể hi cọng mãi vào ios được.,neutral
+negative,hix tu dung no bi nhu the con nay song tot ma em ngoi trong lop cung kha la kin song 3g van cang det ngta goi den với minh goi di van nghe goi bình thường nhung moi nhan tin na toan messenger not sent hien dau cham than đã reset lai may van the,neutral
 negative,em đã sửa được lỗi không gửi được mà e thấy con này chụp ảnh không được đẹp như mây con 8 chấm khác nhỉ mà bi kiểu khi chưa chụp thì nhin khá nét nhưng chụp xong thi ảnh lại không đẹp lắm có nhiều tấm bị mờ,positive
-negative,"các bác. em gặp tình trạng con máy 102p dùng hơi đơ, thoát game thì chậm mà vào game thì lâu. nó đã up lên android 4.0 bác ạ",positive
+negative,nghe nhạc hay mà volume nhỏ xíu ah bản p05d volume còn bé hơn 102p dùng rom port nữa,neutral
 negative,"thế thì cho dù con của em có không yếu pin thì em cũng khuyên bác không nên chọn nó,thật đấy,pin yếu là điểm hạn chế cỗ hữu của dòng này rồi",neutral
 negative,"trong các dòng máy nhật bản thì panasonic có loa ngoài lớn nhất chứ không phải nhờ up lên 4.0. mình đã từng dùng rất nhiều loại máy của nhật nhưng không có ấn tượng tốt với em này do nó wá kén phần mềm (mới test thử angry birds (bản gốc) và keyboards pro) và hay báo lỗi ""calendar can not start"", cứ tưởng chỉ có 102p bị ai dè p04d cũng bị luôn, thấy rủi ro quá nên thôi, mình vừa xài vừa bán điện thoại nhật mà, lời chẳng bao nhiêu, kiếm người chơi chung cho vui vậy mà.",neutral
-negative,"mai sáng lấy điện thoại khác chụp lại là rõ à, vô trang trắng tinh là nó vàng khè luôn",positive
-negative,"3g mình bật là lúc ở trong nội thành đó, mình bật suốt mà chả lên được 3g, mạng chậm",neutral
-negative,".vấn đề mms trên i607 đến nay vẫn chưa giải quyết được,mọi cấu hình cài vào đều thất bại.có lẽ bạn dùng mail trên pc hoặc gửi qua phần mềm chát parlingo thôi.",positive
-negative,10 năm 1 thiết kế,positive
-negative,"iphone se tạm dịch là ""y phôn sẽ ế"" ạ. em dịch vậy có đúng không mấy huynh?",neutral
-negative,mua xách tay nguy hiễm lắm đủ loại hàng,neutral
-negative,1: tính năng không nhiều hơn adr 2: hdh được tối ưu hóa vậy mà vẫn phải tăng ram =)),neutral
-negative,uổng cho mình tín đồ của iphone,neutral
+negative,".vấn đề mms trên i607 đến nay vẫn chưa giải quyết được,mọi cấu hình cài vào đều thất bại.có lẽ bạn dùng mail trên pc hoặc gửi qua phần mềm chát parlingo thôi.",neutral
+negative,"ifan nên cảm ơn samsung, không có samsung thì ifan chắc chỉ dùng điện thoại cấu hình thấp, giá linh kiện rẻ mà bán giá trên trời mãi thôi.",neutral
+negative,"hãy cho tôi một chiếc điện thoại p70 và mấy lọ sơn, tôi sẽ biến nó thành một chiếc x.pr. một thợ sơn khẳng định ^^",neutral
+negative,"và rồi xperia xr được phân phối tại thị trường việt nam phiên bản 2 sim 2 sóng, kết cục của nó sẽ chết như z5 premium thôi",neutral
+negative,tôi đã gỡ từ ngày đầu tôi nhìn thấy giao diện của nó:),positive
+negative,chuẩn.quá chuẩn.ifan không thích em se.dù nghe nói mẫu iphone này là đẹp nhất của nhà táo.nhưng do e ý giống đời cũ quá nên bị ghẻ lạnh.tội.!,positive
+negative,uổng cho mình tín đồ của iphone,positive
+negative,cấu hình ổn nhưng khi sử dụng thật thất vọng. có dại mới mua,positive
+negative,"đã từng dùng con neo7, ram gì có 1gb, dùng gì mà chán kinh. tưởng đâu điện thoại giá rẻ bị vậy, bữa cầm con zenfone laser của thằng bạn lên so thì thấy màn hình điện thoại mình nó tệ kinh khủng, xài còn mướt hơn nữa chứ. mình phải bán gấp con neo7 đó đi",neutral
+negative,"ra con zen 3, asus đang ảo tưởng về giá!",positive
+negative,mua cái điện thoại 16gb màn hình fhd giá 16tr rồi tốn thêm 3tr mua cây bút nữa hả. bái bai!,neutral
 negative,bạn sai rồi vì samsung được vài tháng là cái giá lao dốc. còn hđh thì không ổn định. nhìn cứ mái mái thế nào á. fans v10 nhưng luôn vote cho apple,neutral
-negative,"6.2 inch là ngon, 6,6 inch chắc chỉ để trong nhà mà xài chứ không cho vào túi quần đem theo ra đường được.",neutral
+negative,"sao lại vẫn còn cái chữ samsam thế kia, cứ phải viết ra như vậy người ta mới biết ah, trong hình có ý là được rồi thời đại này đâu dùng trong chữ có nghĩa nữa!",neutral
+negative,"6.2 inch là ngon, 6,6 inch chắc chỉ để trong nhà mà xài chứ không cho vào túi quần đem theo ra đường được.",positive
+negative,hết hứng với bb:(( 5 năm trung thành giờ phải kết thúc:((,positive
+negative,không còn bóng dáng phần cứng của bb thì nghỉ,neutral
 negative,"ý kiến cá nhân: không nên xài sony, hđh họ làm lại chiếm không gian lưu trữ kinh quá. nếu mua phải nên mua bản trên 32gb thì có thể ok.",neutral
-negative,toi dung sony chan vai duoc hon mot nam liet camera ung so ny chet tiet không bao gio voi sony nua,neutral
+negative,"mua táo đi, sony xài dở, nếu bạn đam mê game thì sẽ thấy chất lượng của sony kém thế nào. nếu chỉ dùng để chụp hình thì đẹp nhưng quay phim thì rất nóng.",positive
+negative,"tôi dùng z3 được đúng 1 năm, vừa hết bảo hành thì lỗi cảm ứng. máy pin tốt nhưng để độ sáng màn hình cao một chút hoặc chụp ảnh là bị cảnh báo quá nhiệt.",positive
 negative,"bb chỉ có thể tung ra smartphone bảo mật thứ 3 thế thới, vị trí thứ nhất và nhì đã thuộc về bphone và bphone 2.thành thật xin lỗi bb và chúc các bạn bớt nổ lần sau.:d",neutral
-negative,vết xe đỗ của motorola và bb đã cán lên!,positive
+negative,"""xuống"" quá rồi bb ơi, anh hết muốn yêu em rồi!",positive
+negative,giá này mua luma chất lượng gấp 100 lần. khôn ngoan dùng nokia. không biết không có kinh nghiệm mới mua samsung blackberry,neutral
+negative,mất chất không đẹp gì hết.,positive
+negative,iphone 6se bạn ơi. apple cạn ý tưởng rồi:3,neutral
 negative,xong. buồn cho ifan.chờ thêm 1 năm nữa để có sản phẩm mới như bác sam mà sfan đã từng sở hữu 2-3 năm.,neutral
-negative,"cách đây mấy năm dùng qua s4 đến giờ vẫn không dám dùng ss, đúng là 1 lần bất tín vạn lần mất tin!",neutral
-negative,tui không có điều kiện và hoàn cảnh nên tui ngại dùng iphone và ghét cái iphone.,neutral
+negative,"apple mỗi lần update là mỗi lần bug, lag,.khiến ""khách hàng cũ"" phải điêu đứng.úp thì chậm lag, không úp thì sau không xài được app trên store.con đường đổi máy sẽ nhanh thôi. còn android. nói ngắn gọn là càng lên càng mượt.thích thì lên không thì xuống cực kì thoải mái.",neutral
+negative,"iphone càng ngày càng không còn sự thăng hoa nữa.- độ phân giải màn hình vẫn còn thấp, đối với màn hình 5.5 inches thì độ phân giải tối thiểu đẹp nhất là 2k- âm thanh vẫn còn dỡ, ít nhất phải có 02 loa thay vì 01 loa như hiện tại- hệ điều hành thì ngày càng chạy chậm khi bị nâng cấp lên, đáng lẽ nâng cấp thì phải chạy tốt hơn, đằng này ngược lại hoàn toàn.",positive
+negative,"mình cũng bị như bạn, nhiều khi touch id bị lỗi, còn gặp tình trạng lâu lâu hết pin là tắt máy luôn, do còn bảo hành nên được đổi mới. bạn tắt chế độ touch id rồi sử dụng xem thử như thế nào.",neutral
 negative,"đẹp quá, với lực lượng hơn 1000 nhà thiết kế tài giỏi, qua 2 năm làm việc không ngừng, họ xoá cái vạch ngang vậy là có thể tiếp tục hốt tiền.",positive
-negative,lỡ bị tai nạn thì mắt làm sao mở khóa máy để dân gọi cho người thân. mở bằng tay còn khả thi vì có tới 10 ngón ( nếu họ cài cả 10 ngón ).,neutral
-negative,nếu chỉ có vậy thì mình vẫn xài 6s vậyko có j thay đổi nhiều về kiểu dáng hjk.mong chờ em 7 không có nút hom không viền màn hình mà jo jong con 6s đang dùng hjk cung hơi hụt.,neutral
-negative,đồ trung quốc có cho tôi củng không lấy,neutral
-negative,"lấy luôn tên là oppo neo 9 đi, cần gì phải là a37, nhiều tên quá có lúc người dùng tưởng là 2 máy khác nhau.",neutral
+negative,"thế cụ đã từng bảo hành sony chưa, em dùng 90% các đời z ( z1, z1 mini, z3, z3 mini, z5), mua cho bạn bè 5 cái m4+m5, dính đạn z3, z3mini, m4,m5 ( z3 bể kiếng sau, z3 mini chắn đời tự nghỉ, m4,m5 cái không có sóng, cái không mở được camera. đem lên trung tâm sony cãi nhau đủ các lần lên. thề bỏ sony vietnam.",neutral
+negative,đồ trung quốc có cho tôi củng không lấy,positive
 negative,"không hiểu sao oppo nó định giá cái điện thoại như vậy mà vẫn có kẻ mua và thậm chí là đứng top đầu nữa chứ, mấy con dòng neo là ví dụ",neutral
-negative,mua ipad air2 cũ ngon hơn nhiều,neutral
-negative,"đâu rồi thời rim, thời qwerty. hoài niệm 1 dòng sản phẩm đình đám một thời (p/s: tôi vẫn còn 1 bộ sưu tập từ 7x - 9x). tiếc cho một thế hệ smf:(",neutral
+negative,"thà dùng apple, ss, lg, sony, bb,. chứ tôi không thích mua điện thoại tq. chưa dùng điện thoại tq, chưa biết chất lượng thế nào, cho dù tốt và rẻ cũng không mua. bản thân và gia đình đã và đang bài trừ hàng tq. ghê tởm lắm rồi.",neutral
+negative,mua ipad air2 cũ ngon hơn nhiều,positive
+negative,"con zen 2 của mình hay bị lỗi,loa rễ bị rè",positive
+negative,"sony quá tự tin với cái giá cao ngất ngưỡng,nếu xperia xa giá 5,5tr và x giá 7tr thì mới cạnh tranh đuợc với các dòng smartphone khác cùng phân khúc tầm trung",neutral
 negative,"có thiệt là note 7 màn hình cong không ra phẳng, tui không thích cong khó chịu lắm vậy xài note 5 luôn cực mê copy dữ liệu sướng vô cùng nhanh lắm",positive
-negative,minh moi mua ma không giong nhu tren. ma sao nhanh het pin lam,neutral
-negative,mình rất thích windown phone nhưng mình không mua bởi vỉ không có game mình đang chơi. đó là điều rất bất lợi của wp,neutral
-negative,"đã tung mua va dung thu meizu mx5,noi chung nhin cung dep ma xai co 4 thang hu me camara. di bao hanh phan la không co linh kien thay the.",neutral
-negative,vẫn giữ cổng hồng ngoại như các dòng trước là hoàn hảo. s7 bỏ cổng hồng ngoại thật là tiếc,positive
-negative,một sản phẩm mà tôi e rằng sẽ khó có thể bán chạy nổi. ai cần một thiết bị mà người ta không thể cầm bằng một tay như thế chứ?,positive
+negative,"lỗi do winphone ít phần mềm nghịch ngợm vui vẻ, nhìn sang androi và ios vẫn thấy gato về pokemon go, bigo live, azar",positive
+negative,mình rất thích windown phone nhưng mình không mua bởi vỉ không có game mình đang chơi. đó là điều rất bất lợi của wp,positive
+negative,đế chế của apple đã bị phế.,positive
+negative,một sản phẩm mà tôi e rằng sẽ khó có thể bán chạy nổi. ai cần một thiết bị mà người ta không thể cầm bằng một tay như thế chứ?,neutral
 negative,"cầm 2 tay còn khó nữa đó bạn. 2,7kg thì cầm 20 phút là mỏi tay ngay. tính di động không có thì cài android, một hệ điều hành di động để làm gì? máy tính để bàn thì cũng chẳng phải.",neutral
-negative,dang sai ipad pro la đã thay lon lam rồi con Samsung nay lam ra chac de nhin choi thoi ai ma mua vi su qua kho cua no,neutral
-negative,pin của surface pro 4 dùng được có 1 năm thôi á?,positive
-negative,ghét apple chỉ có mấy cái màu đó làm đi làm lại hoài.,neutral
-negative,"đây là một tính năng, ifan cần phải đứng đó canh đến 99% pin thì rút ra ngay, không nên cắm sạc qua đêm cháy nổ nhiều quá rồi.",neutral
+negative,"với mình nói thiệt chứ không bao giờ tin tưởng vào mtb của samsung nữa, vì lúc trước mình có 1 em note 10.1 2014 edition, máy ok nhưng khi gần hết bảo hành thì pin bị lỗi, đem bảo hành thì vẫn bị, rồi nhân viên bảo hành nói thay main, sau đó thay cả pin lẫn main. ngoài ra khi chơi game mà cắm sạc pin vào thì pin vào không kịp chơi được vài tiếng là máy hết pin. hiện giờ mình đã múc 1 em ipad pro và đã chuyển samsung cho con trai chơi.",neutral
+negative,pin của surface pro 4 dùng được có 1 năm thôi á?,neutral
 negative,to vậy làm gì ta? nâng cấp ipad air2 lên có phải tốt hơn không?,neutral
-negative,tầm thường như bao con 13mb khác,positive
-negative,"rất muốn sony nâng cấp cái chụp phơi sáng, từ thằng z tới thằng z5 giờ tới thằng x chưa cái nào có phơi sáng cả haizz. hơi buồn nhưng đã là fan thì vẫn dùng =) và chụp đêm cũng ok =) tiếc không có phơi sáng haizzz",positive
-negative,"ám vàng khè (950xl) chứ ở đó mà thật, riêng đám lumia chả bao giờ ra màu thật cả, 808 thì ok",positive
+negative,cái camera trước chắc ghi nhầm 1.6 thì phải. 16.mp không bằng con 5.0 của mình. ảo từ mọi thứ. tưởng bọn này phá sản rồi mà vẫn sống được ở vn với cái giá điên rồ này á.?,neutral
 negative,"đợt trước ship 1 nắp lưng lumia 930 về, gọi hỏi chất lượng ntn? phán là hàng zin của hãng, nhựa polycarbonate, ai ngờ ship về hàng đểu chưa đáng giá 50k, mất toi 400k oan uổng, gọi kêu đổi, mà trả vô đó xong không thấy tắm hơi gì luôn",neutral
-negative,nhìn hay vậy chứ mua về rồi lại ít xài tới,neutral
-negative,xài dòng zen của asus rơi xún rất dễ bể màn hình nhé. nhà mình 3 cái đều như vậy. iphone cũng rơi mấy lần mà không bị. chắc hên,neutral
-negative,đúng là 1 số trường hợp nhìn ảnh của a6300 hơi ảo ảo ấy nhỉ?!,neutral
-negative,"em không biết bác thế nào như con x-t10 của em không bao giờ em mang nó ra mưa. vì một lẽ thường tình là cao su của nó quá dở, nội mồ hôi tay dính vào thôi đã cảm thấy dinh dính tay rồi chứ đừng nói thấm nước mưa.",neutral
-negative,"sao cái a6 của mình nó không có thông báo khi có cuộc gọi đến nhỉ mặc dù vẫn để bluetooth cả ngày, khi nào mở app vidonn ra mới thấy nó đồng bộ mới có. thế này chả chán,",neutral
+negative,600k làm con camera giám sát của xiaomi ngon hơn nhiều,positive
+negative,"mất hứng với z3, dù gái đẹp",positive
+negative,xài dòng zen của asus rơi xún rất dễ bể màn hình nhé. nhà mình 3 cái đều như vậy. iphone cũng rơi mấy lần mà không bị. chắc hên,positive
+negative,"sáng nay nhận hàng em nó có 1 số chia sẽ với anh em như sau: -quay tay bật màn hình không ổn định. lúc được lúc ko, dự là do phần mềm. điên luôn với em nó. -có tiếng việt nhưng font xấu cần hoàn chỉnh về phần mềm. - đo nhịp tim sai số với con note 4 của mình, nhưng không nhiều. -app trên android thấy cùi hơn trên ios. đồng bộ bao ngu. -màn hình không sáng lắm. nhưng ít ra nắng nên không sao.",neutral
 negative,"mình dùng a6, rửa tay nhiều, cũng từng tắm mà không thấy vấn đề gì nhưng nghĩ là cũng không nên cố tình nhúng nó vào nước (của rẻ không nên ham hố ) nói chung là chỉ dùng để báo thông tin từ điện thoại là chính, nhất là lúc chạy xe máy, nên cứ về nhà là tháo vứt ra và tắt bluetooth đt. mấy cái theo dõi giấc ngủ thấy tào lao lắm, ngủ thì tháo hết ra cho khỏi vướng víu mới ngủ ngon được chứ.",neutral
-negative,đã mua và 1 nhận xét -- tào lao - vị trí mình cần bắt sóng là ở tấng 3 - cục wifi nhà mình ở tầng 1 - khi chưa có xiaomi này thì sóng bắt lúc được lúc mất còn sau khi có cục xiaomi -- thì sóng bắt căng đét -- nhưng mạng lúc được lúc mất (đỡ hơn 1 tí )-- túm lại là không phải giải pháp hay- nên mua 1 cục wifi co chức năng rp - cơ 500k ngon hơn,neutral
+negative,"chưa chắc, đã dùng tp link wr720n làm repeater, hoàn toàn không ổn định, có thể gọi là rất tệ (nguồn phát wifi là",neutral
 negative,cục xiaomi đẹp hơn! klq chứ em đang xài anker 10k mah ngon hơn nhìu! háhá.,positive
 negative,"cái giá yêu thế! ^^ cơ mà thấy nhiều bác nới giống xiao mi, vậy giờ giá không yêu nữa rồi )",neutral
+negative,"đây là cục xiaomi được asus mua rồi đóng dấu của hãng vào, chả có gì nổi bật cả. mua xiaomi ngon hơn",positive
 negative,sặc mùi pr. chưa test mà đã phán nó ngon ^_^ chính hãng cũng tùy cái chứ. thằng nào chả chính hãng:v chưa chứng minh nó hơn mấy cục sạc kia mà đã thấy cái giá chát rồi,neutral
-negative,"không hiểu sao không thấy có thiện cảm với cái tên benq lắm, vì ngày trước có cái màn benq đang xài thì bị 2 vạch dọc màn hình =))))",neutral
 negative,trả khác con oakley của em. trông còn đẹp hơn,positive
-negative,"mắc kinh, cơ mà kính đeo vào cái phá được kỷ lục olympic thì 120.000$ ngta cũng mua",neutral
 negative,"có đầy rồi bạn ơi, thiết kế kiểu không bản lề này đâu phải mới đâu.",neutral
 negative,mình dùng suface pro 3 thấy chạy tốt mà đẹp hơn con này,positive
-negative,quá sai lầm khi bỏ ra 50t đển mua con này,positive
+negative,"máy này không thực tế, microsoft ceo nên cẩn thận, chẳng ai mua cả. đi chơi thì có máy tính bảng, đi làm có laptop. cái này chẳng biết để làm gì. cổ phiếu microsoft qua nay chỉ còn nữa. microsoft thuê tôi làm giám đốc cho",neutral
 negative,laptop mà 5tr thì mua về làm cảnh,neutral
-negative,không có ổ dvd là không ổn,neutral
-negative,chưa ấn tượng lắm,positive
 negative,"đắc quá mà chì có 1 tiêu cự 28 là lãng phí. em này trước sau cũng phải hạ nhiệt,vì nhu cầu sử dụng em này không nhiều,biết tên tuổi và chất lượng ảnh không phải bàn ( nếu ai biết chơi leica }",neutral
-negative,sao bằng pentax 645z được,neutral
-negative,"4 con vít đó là một yếu tố quan trọng cho sự ra mắt. nhưng tiếc thay nhà sản xuất chọn 4 con bố trí tệ nhất cho sản phẩm mới ra mắt. tại sao nghĩ đến một sản phẩm loa bằng sứ rất sáng tạo rồi lại ụp nó gáo nước lạnh bằng 4 con vít.- giải pháp: nên thay bằng 4 con vít lục giác và cho nó ẩn bằng với mặt phẳng vặn vít, hoặc ít nhất là một mặt vít kiểu khác như 5 khe vặn, 8 khe vặn hay bằng cách nào đó khác 4 con hiện tại nó quá quen, quá tầm thường.",neutral
-negative,nhìn cũng được nhưng nhỡ nó rơi cái thì toi,neutral
 negative,dễ vở,positive
-negative,cả ngày hôm nay mình vật lộn với cái hdd samsung 250gb. công nhận thấy hdd Samsung là sợ!,positive
 negative,giá thế thì say goodbye 4ever rồi. giá thế thì cạnh tranh kiểu gì. thua vè cả chất lẫn giá cả. tầm giá đó mido tissot movado sang trọng lich lãm mà vật liệu phải gọi là nồi đồng cối đá. đã vậy anh gear s2 chình ình ra đó với giá chi 5 đến 7 triệu với thiết kệ nổi bật tính năng đảm bảo chỉ có ngang hoặc hơn chứ không thua.,neutral
 negative,"không ổn! đồng hồ này không có khả năng chống nước nên lúc rửa tay hoặc chơi đùa với nước, bé sẽ phải tháo đồng hồ ra. mà trẻ con thì vốn hiếu động, ham chơi nên khả năng thất lạc đồng hồ rất cao. không rõ bên tadi có bảo hành trong trường hợp dính nước không nhỉ?",neutral
-negative,"cái này nó rất dở khi đi ngoài trời mưa, khi rửa tay, mố hôi tay ra nhiều.nói chung là không chịu được nước.muốn nghe hay gọi điện thì phải để tay lại sát tai thì mới nghe rõ",positive
+negative,"cuối cùng thì cũng đã có cách để ifan được trải nghiệm cảm giác thoải mái như khi dùng điện thoại android, chúc mừng ifan.",neutral
+negative,nếu bán giá 900k thì sẽ không ai mua.,neutral
 negative,"đồng hồ này là không cần thiết, không có thì thèm có rồi thì thừa, trông như đồng hồ điện tử rẻ tiền vì mọi người vẫn quen với những đồng hồ cơ sang trọng mạ vàng đính hột xoàn, kim cương, đeo cái này đi đâu cũng phải giải thích của tôilà đồng hồ thông minh 9 triệu chứ không phải đồng hồ điện tử đâu nhé hừ thật vô duyên. chào cả nón",neutral
+negative,"tôi rất quan tâm công nghệ nhưng sẽ không bao giờ bỏ tiền ra mua apple watch hay gear.cho dù công nghệ có cao mấy cũng không đẹp, bền bỉ và sang trọng như đồng hồ cơ.",positive
 negative,thấy gear s ngon hơn.,positive
-negative,"mua dùng được vài giờ phải mang đi sạc,quá phiền nhiễu",positive
-negative,"som di vao lang quen thoi, không huu dung, không thuc te. deo cai thu nay vao tay de bi danh gia la la nguoi thieu hieu biet, dang cap va trinh do thap.",neutral
-negative,ai mà thèm mua con này. để mua e lai yuna s ngon hơn nhiều,positive
-negative,chỉ là hình thức thôi có 13 chấm tự sướng flash trong đêm cũng không đẹp nói chi là 2 chấm,neutral
-negative,cha co gi moi,neutral
+negative,giá quá đắt.23 triệu đồng? ai có dư tiền thì cứ việc mua.tôi chỉ muốn đeo thử vài ngày chứ có tiền cũng không mua đâu.thiếu gì việc phải làm.hơi đâu mà chạy theo mốt.,neutral
+negative,tôi không bao giờ mua đồng hồ kiểu này chỉ phí tiền vô ích.,neutral
+negative,ai mà thèm mua con này. để mua e lai yuna s ngon hơn nhiều,neutral
+negative,chỉ là hình thức thôi có 13 chấm tự sướng flash trong đêm cũng không đẹp nói chi là 2 chấm,positive
 negative,1280 vẫn ngon hơn.,positive
-negative,chắc bác ấy nghĩ nó vỏ nhựa nhưng sao đắt thế,neutral
-negative,"mấy con này được cái làm người sử dụng nhanh chán mà thôi ^_^, nhanh chán chính vì cái thiết kế đó.",neutral
 negative,"nghe nhạc từ điện thoại chỉ có 1,5h thì hơi yếu, không biết có thông báo cuộc gọi đến và tin nhắn hay không? và giá 5 triệu thì hơi chát",neutral
 negative,nhìn 2 camera của em này dị dị không đẹp chút nào,positive
-negative,thế này thì giống hai cái đèn ô tô chứ không phải là mắt ếch nữa ạh.: ),neutral
-negative,"dùng vân tay là đơn giản và hữu hiệu nhất rồi,còn bày trò làm gì.",positive
-negative,iphon bắt sóng wifi cực kémthua samsungđang dung cả hai loại,positive
-negative,máy này nên gọi là kêu ca:))). xem xong đến giá thấy ai cũng la:d,positive
+negative,nhìn sến quá. cứ để bình thường phải đẹp hơn không.,positive
+negative,say no to asus. sau 1 năm máy xuống cấp thảm hại,positive
+negative,"cảm giác xài zenfone không an tâm, mình thấy bạn mình xài trong 1 năm mà lỗi suốt phải chạy lại phần mềm mấy lần.",neutral
+negative,iphon bắt sóng wifi cực kémthua samsungđang dung cả hai loại,neutral
 negative,"tôi thấy phần mềm window phone xài rất mệt mỏi, bố trí giao diện rất khó chịu, mọi người hay đùa đây là smartphone dành cho smart users! nhiều khi phần mềm khó dùng cũng nản người mua.",positive
+negative,apple dạo này làm ăn sao bộp chộp cẩu thả quá vậy?,neutral
 negative,thật là bực mình mỗi khi update lên ios mới lại xuất hiện lỗi khác như một vòng luẩn quẩn muốn hạ xuống cũng không đwocj. giá như apple cho phép hạ cấp một số bản ios ổn định thì tốt biết mấy.,neutral
+negative,"thật sự mà nói sấu thê thảm, chắc hết ý tưởng rồi",positive
 negative,nhin cai camera noi la phat ro len rồi,positive
 negative,cạn kiệt ý tưỡng rồi. hoặc đang ém hàng bùng nổ. tôi nghỉ thế. nói gì thì nói bảo mật của apple thì miễn bàn.,neutral
-negative,android mà có ram 10gb thì cũng vất đi,neutral
+negative,"các siêu phẩm thấy cấu hình toàn tựa tựa nhau. không còn sự đột phá lớn nữa. chỉ là nâng cấp. khác nhau về kiểu dáng. htc này với giá trên thật lòng khó cạnh tranh mạnh với siêu phẩm khác, chỉ dành cho fan của họ thôi.",positive
+negative,"iphone càng ngày càng nhiều lỗi, bphone trông lạ và đẹp hơn.",positive
+negative,"htc ngày càng hào phóng về dung lượng pin, 2200ma",positive
 negative,"đã từ lâu htc luôn đưa ra cái giá ảo tưởng và rớt giá ngay sau đó. con này mới ra tầm 13,14tr là đẹp 17tr không cạnh tranh nổi s7 đâu",positive
+negative,chát quá:(,positive
+negative,"hoang tưởng giá đây rồi. một sản phẩm ""tái chế"" mà giá ngất ngưởng. giá đó mua s6e chính hãng mới 100% hợp lý, dùng sướng hơn mấy lần.",neutral
+negative,nếu thực sự như vậy thì năm nay samsung lẫn apple không có gì đột phá về thiết kế.,neutral
 negative,"thích kiểu dáng s2 và s4 sau này, giờ s7 với s6 cứ na ná nhau.chán",positive
+negative,"với giá tiền này tôi chọn pc, 40 triệu là được 1 case và 1 màn siêu khủng rồi",neutral
 negative,"vẫn đang dùng one m7, nó thật tuyệt và đẹp, không có nhu cầu nâng cấp, mẫu này không đẹp bằng",positive
-negative,mua note4 có 6tr sử dụng ngon hơn nhiều,neutral
-negative,i phone 4; 5 dung lau dai phai kham mat va deo kinh can hay vien. man hinh qua nho; moi mat. chưa ai dung man hinh nho the nua du la i phone. man hinh 5inches tro len,positive
-negative,"sao lại nói là "" bình cũ rượu mới"" nhỉ? có cái quái gì mới đâu, thậm chí là thụt lùi mà.",neutral
+negative,"tv 4k tầm 43 in mà giá 400usd thì ở mỹ có lg và sharp ở tầm giá này đầy ngập, cần gì chơi hiệu tq",neutral
+negative,mua note4 có 6tr sử dụng ngon hơn nhiều,positive
+negative,giá tầm 10 triệu thì mua con iphone 6 hàng xách tay vẫn thích hơn.,neutral
 negative,399 đô mỹ nếu mua redmi note 3 còn dư tiền đi nhậu rửa máy!,neutral
-negative,lừa đảo chắc chắc chắn là thế,neutral
+negative,"nhìn mặt trước giống s4 quá, viền trên và dưới quá dày, không đẹp chút nào.",positive
+negative,lừa đảo chắc chắc chắn là thế,positive
 negative,"nếu mua bản 16g thì bộ nhớ trong chỉ còn khoảng 11g thôi, không có thẻ nhớ là điểm yếu, nếu chụp ảnh nhiều và game nặng nên cân nhắc, theo t nên tím shop uy tín mà mua lg g3 mỹ cho lành.",neutral
 positive,"không nên mua chuột cua logitech, vì dùng nó rất khó đổi cái mới. mình nghe thằng bạn xúi mua con m325 cách đây 5 năm, dù có cơ số lần rơi rớt quăng quật mà đến giờ vẫn chưa hư. giờ đang thèm em mx anywhere 2 này mà chuột cũ chưa hư sao mua chuột mới!",neutral
 positive,"ôi. logitech chính hãng,yêu lắm,hãng này thì lấy búa đập cũng chưa chắc hư. bảo hành 3 năm cơ mà",negative
 positive,"mình không đồng tình với bài viết này ở một số điểm anywhere 2 là bản nâng cấp từ dòng anywhere m905 và m910. bản này đã nhẹ hơn bản cũ rất nhiều rồi ạ. mình dùng anywhere cũng từ con đời đầu tiên cho đến giờ đang dùng con mới nhất. các nút click cũng nhẹ hơn, giòn hơn đời cũ không thấy đề cập. bao đã xịn đi kèm dòng cũ cũng là một đặc trưng, nhưng dòng mới bị cắt giảm. tóm lại nên làm một bài so sánh với dòng cũ thì hay hơn. để thấy được sự thay đổi hơn cái cũ ở chỗ nào và dở hơn ở chỗ nào. xin cảm ơn.",neutral
+positive,anywhere phiên bản đầu xài 5 năm đã hỏng đâu mà đổi nhỉ,negative
 positive,"sưu tầm không có nghĩa là sưu tầm đồ cũ mà còn sưu tầm cái độc, cái lạ, tất tần tật các thể loại máy chơi game của nintendo bây giờ có nguời muốn chơi mấy game này trên tivi hiện đại nhưng không muốn dùng thêm các phụ kiện chắp vá không chính hãng thì chẳng phải cái này rất hợp sao",neutral
 positive,"hay, cá nhân mà có nhiều ý tưởng hay vãi",negative
 positive,"​quan trọng là đối với mình, apple watch thực sự không để thay thế smartphone. mình có quan điểm là smart watch là một phần mở rộng để giúp mình truy cập thông tin nhanh hơn, tiện hơn. nó giống như cách mobile browser giúp chúng ta không còn phải cắm mặt vào pc/laptop để xem web vậy, giờ mình có thể xem được thời tiết ngay khi ngủ dậy, chỉ cần đưa cổ tay ra là lên được máy bay (rất tiẹnkhi đang túi tắm lỉnh kỉnh). cá nhân mình tin tưởng vào tương lai của smart watch nói chung chứ không chỉ apple watch bởi vì các hãng khác cũng sẽ nhanh chóng đưa những tiẹn dụng của smart watch đến người dùng và ngay cả aw cũng cần nhiều cải tiến hơn nữa (hiện aw còn cần rất nhiều cải tiến). nếu các bạn định vị smartwatch đúng với những gì nó có thể cung cấp, các bạn sẽ có thể khai thác được nhiều hơn từ nó để cuộc sống tiện lợi hơn, nhiều thời gian cho những mối quan tâm và thú vui khác hơn trước hết, để tránh các tranh luận không tốt, mình xin được nói luôn mấy ý: - bài này mình viết về kinh nghiệm và trải nghiệm cá nhân của mình sau một thời gian dùng apple watch. nó có thể phù hợp với bạn, có thể không -> xin đừng bình luận kiểu ""tôi không cần cái đó"" - mình sống ở mỹ, chắc chắn cuộc sống khác đa số các bạn -> xin đừng nói ""chả có tác dụng ở vn"" - bài này chỉ nói về cách mình ứng dụng apple watch vào cuộc sống của mình -> xin đừng nói và tranh luận về thiết kế hay giá cả đắt rẻ - bài này chỉ nói về cách tốt nhất để tận dụng apple watch -> xin đừng so dánh với các đồng hồ khác, kể cả cổ điển lẫn smart watch ok, mình xin được bắt đầu với hình ảnh đầu tiên, apple watch trên tay mình. cái mình mua là apple watch bản stainless steel, dây milanese. mình dùng mặt đồng hồ rất nhiều thông tin vì mình đề cao productivity hơn là cố để nó nhìn giống đồng hồ thường apple watch có phân glance, là các thông tin có thể được truy cập nhanh bằng cách vuốt từ dưới lên trên. ngoài các thông tin sẵn có của apple watch như heart beat, activities, mình có đưa 1 số thông tin mình hay cần xem ra glance: - thời tiết là thứ hàng sáng mình luôn phải xem - ihearradio vì mình nghe thường xuyên - flight track, mình bay gần như hàng tuần nên rất cần cái này một trong các lý do mình dùng iphone là vì có passbook. apple watch đã giúp việc dùng passbook trở nên thuận tiện hơn trước rất nhiều - đi xem phim cuối tuần chỉ cần scan barcode trong aw vào máy soát vé là xong - đi uống starbucks, chỉ cần scan aw là cũng thanh toán nhanh chóng - boarding chuyến bay vô cùng dễ dàng vì boarding pass sẵn ngay trong aw, scan vào đầu đọc ở gate là xong - đi ăn mcdonald mà vừa quên ví vừa không có tiền mặt, đã có apple pay mình cũng thường xuyên dùng các app sau trên aw: - uber là thứ không thể thiếu với mình, giờ gọi xe quá đơn giản - theo dõi chi tiêu với mint - tra cứu password các kiểu tiện lợi với 1password - xem các đồ mình mua bao giờ được delivered với deliveries - tìm chỗ ăn uống với yelp, cái này hay đi công tác như mình rất là cần - đọc báo với flipboard - xem thông tin thẻ tín dụng - xem các công việc cần làm (to do list) - trình chiếu powerpoint cùng với iphone và aw (rất ấn tượng với khách hàng ) còn một số ứng dụng khá hay nữa nhưng mình chưa sử dụng thường xuyên nên không giới thiệu ở đây (track golf score chẳng hạn) quan trọng là đối với mình, apple watch thực sự không để thay thế smartphone. mình có quan điểm là smart watch là một phần mở rộng để giúp mình truy cập thông tin nhanh hơn, tiện hơn. nó giống như cách mobile browser giúp chúng ta không còn phải cắm mặt vào pc/laptop để xem web vậy, giờ mình có thể xem được thời tiết ngay khi ngủ dậy, chỉ cần đưa cổ tay ra là lên được máy bay (rất tiẹnkhi đang túi tắm lỉnh kỉnh). cá nhân mình tin tưởng vào tương lai của smart watch nói chung chứ không chỉ apple watch bởi vì các hãng khác cũng sẽ nhanh chóng đưa những tiẹn dụng của smart watch đến người dùng và ngay cả aw cũng cần nhiều cải tiến hơn nữa (hiện aw còn cần rất nhiều cải tiến). nếu các bạn định vị smartwatch đúng với những gì nó có thể cung cấp, các bạn sẽ có thể khai thác được nhiều hơn từ nó để cuộc sống tiện lợi hơn, nhiều thời gian cho những mối quan tâm và thú vui khác hơn",neutral
@@ -129,228 +140,282 @@ positive,"vấn đề lớn nhất là không chỉ ở việt nam mà khắp n�
 positive,"1 cảm giác rất khác bác ạ, rung nhẹ nhưng lại đủ để cảm nhận. thú vị. giá mà ứng dụng công nghệ rung này vào toy thì thôi rồi )",neutral
 positive,"những thứ khác mình không nói (khó để giải thích cho những người vẫn ra sân bay check in tại quầy lấy boarding pass cái passbook nó tiện thế nào được) nhưng về việc trình chiếu ppt thì mình giải thích thêm: với công việc của mình (của mình thôi nhé, không nhất thiết giống các bạn), mình phải dùng ppt rất nhiều và nhiều khi không được chuẩn bị trước. do vậy phone của mình thường xuyên được dùng để trình chiếu (lightning to vga hoặc to hdmi) nếu bạn đã từng đưa ppt từ phone ra máy chiếu bạn sẽ thấy ngay 1 sự bất tiện là mình luôn phải ở gần máy chiếu vì adapter video out rất ngắn. với aw thì mình có thể để phone cắm vào máy chiếu và ngồi đâu trong phòng cũng trình chiếu được. đây là thực tế công việc của mình, không phải bịa ra cho vui.",neutral
 positive,"nếu dùng apple watch thì còn khỏi cần touch id nữa cơ. thò tay vào máy là xong. apple watch sẽ bắt nhập code khi mình đeo, sau đó nó sẽ hiểu là mình vẫn đang đeo và không hỏi code nữa. nếu mình tháo ra và đeo lại thì nó sẽ biết và bắt nhập code lại. cái này khá là tiện mà vẫn an toàn.",neutral
-positive,"chả hiểu mọi người cần pin dùng lâu đến như thế nào mới đủ vì một ngày, hai ngày hay 1 tuần thì cũng vẫn cứ phải sạc. mình dùng aw từ sáng đến 8h tối vẫn còn 70% pin. nói chung khá hài lòng với những gì aw mang lại.",neutral
-positive,câu trả lời là có. vậy mới gọi là thông minh chứ,neutral
-positive,"đang dùng mi4 thấy ưng ý lắm, không muốn đổi",negative
+positive,"chả hiểu mọi người cần pin dùng lâu đến như thế nào mới đủ vì một ngày, hai ngày hay 1 tuần thì cũng vẫn cứ phải sạc. mình dùng aw từ sáng đến 8h tối vẫn còn 70% pin. nói chung khá hài lòng với những gì aw mang lại.",negative
+positive,câu trả lời là có. vậy mới gọi là thông minh chứ,negative
+positive,"yêu mi ngay từ cái nhìn đầu tiên, vẫn mong chờ cái màn hình lớn hơn 1 tí thôi soi các chi tiết em xác nhận đây không phải là tự nhiên nhé.ung thư đấy chủ thớt",neutral
+positive,"xiaomi tham gia đủ loại nhỉ. riêng vong này se ủng hộ. thích những thiết kế vậy, đơn giản, tốt, deo không sợ hư va đặt biệt la pin tốt gia mềm",negative
 positive,giá đáng nể,negative
-positive,"redmi 3 thôi dùng đã ok rồi bác ơi, chưa nói đến redmi 3 pro",negative
-positive,"thôi không mơ mộng se nữa, rước em này cho lành thôi, chờ sam việt nam bán giá bao nhiêu nữa thôi",negative
+positive,"redmi 3 thôi dùng đã ok rồi bác ơi, chưa nói đến redmi 3 pro",neutral
+positive,hàng xiaomi ai chưa dùng thì chưa thể biết được. dùng rồi mới thấy ngon bổ rẻ là như thế nào. đang dùng mi4 và cảm thấy hài lòng kinh khủng. hóng các thương gia nhập em mi band 2 này về là xúc cho 2 thứ nó giao cấu với nhau!,neutral
+positive,"thôi không mơ mộng se nữa, rước em này cho lành thôi, chờ sam việt nam bán giá bao nhiêu nữa thôi",neutral
+positive,năng lực sản xuất của samsung thật là mạnh. họ hạ được giá thành sản phẩm khiến các hãng khác cũng mệt.,negative
 positive,ước gì có em này,neutral
 positive,ngang g4 là camera của lg thuộc top rồi thánh ơi,neutral
-positive,thế thì còn gì tính bảo mật của bb nữa. tôi yêu bb.,negative
+positive,thế thì còn gì tính bảo mật của bb nữa. tôi yêu bb.,neutral
+positive,"mình vẫn mong chờ nó ra từng ngày, để cho con s7 edge nó giảm giá.:d",negative
 positive,"mình vừa đón bé se về vì em ấy không có mắt lồi, trẻ, khỏe, chỉ cái tội không bóng bẩy như 5s thôi. hehehe, mình không thich mắt lồi",negative
-positive,"đã chuẩn bị từ lâu rồi. hiện đủ tiền mua iphone 6 plus, từ giờ tới tháng 9 chắc gom được thêm ít để tậu em này.",negative
+positive,"đã chuẩn bị từ lâu rồi. hiện đủ tiền mua iphone 6 plus, từ giờ tới tháng 9 chắc gom được thêm ít để tậu em này.",neutral
 positive,1 năm trước mình mua con sony xperia sản phẩm hàng like new của nhật dùng cũng khá là ok,neutral
-positive,"lên ver 4.0 thì chuông cuôc gọi vẫn như ở bản 2.3, bạn ah. nghe nhạc thì không bị lỗi như ở bản 2.3 khi nghe bằng music gốc của máy, còn tai nghe mình không có nên chưa test được, nói chung là mọi thứ ổn định hơn.",negative
+positive,"mình cũng chẳng phải là dân buôn, chỉ tiện thì xách về được kiếm xí lãi thôi. nhưng nói chung điện thoại nhật ngon, chính sách ngày càng thoáng, chơi được thì miễn bàn",neutral
+positive,"lên ver 4.0 thì chuông cuôc gọi vẫn như ở bản 2.3, bạn ah. nghe nhạc thì không bị lỗi như ở bản 2.3 khi nghe bằng music gốc của máy, còn tai nghe mình không có nên chưa test được, nói chung là mọi thứ ổn định hơn.",neutral
+positive,"thế hóa ra, nó chả fai nhựa, chả fai kim loại, nó là sợi tổng hợp. nếu vậy thì siêu nhẹ và siêu cứng. quá ổn.",negative
 positive,nhưng công nhận thiết kế của nó đi trước thời đại.viền mỏng.màn tiết kiệm điện.vỏ sau nhựa.ừ thì nhựa đấy.so với nhựa của mấy con samsung đi.khác lắmvị trí loa mình rất ưng,negative
 positive,"sản xuất tại trung quốc là nhà máy đặt tại đó thôi bác.còn thì về dòng điện thoại nhật này bác có thể yên tâm hoàn toàn về phần cứng,chất lừ",neutral
 positive,camera chup thiếu sáng như vay la quá tuyệt vời roi.,negative
+positive,voi cau hinh khung the nay gia 14 cu la re day chu.minh dung g pro ma nhin con nay ma phat them.,negative
+positive,"nhìn thích quá, thích cái bảo mật của nó, nhưng không biết nó dùng bảo mật vân tay như thế nào, bạn nào dùng rồi cho ý kiến với! định cho note2 ra đi để cưới em này!",neutral
 positive,mình cũng dùng f06e được 1 tuần cảm thấy hài lòng. cũng muốn tắt pm của nhật lắm nhưng sợ bị ảnh hưởng tới các pm khác khi xài nên chỉ hide những icon đi thôi,neutral
 positive,"giá 9tr5 cũng không đến nỗi quá mắc, nó xứng đáng để xài hơn con f01f nhiều. pin con f05f hơi bị trâu đấy, đến giờ vẫn chưa có đối thủ.",negative
-positive,con này dùng hay phết gprs chát chít vèo vèo. ai có game nào hay post lên đây đi. mình tìm được mấy cái game nhung chơi chán quá,neutral
+positive,con này dùng hay phết gprs chát chít vèo vèo. ai có game nào hay post lên đây đi. mình tìm được mấy cái game nhung chơi chán quá,negative
 positive,"samsung number 1, lót dép hóng note 7",neutral
-positive,thay pin 400k chính hãng máy ngon như mới,negative
-positive,dung vay! nhung minh thi khac không co tien nen toan choi xiaomi ngon bo re,neutral
 positive,"zenfone 3 không làm tui thất vọng. đang trên tay, ngất ngây con gà tây!",negative
-positive,thật ra đang dùng con 5s ios7.1.2 quá ổn không có gì phàn nàn! máy nhanh mượt vậy nên apple không bán được hàng là phải! ai bảo tạo nên sản phẩm tốt quá nên người ta không có nhiu cầu nâng cấp!,neutral
-positive,"đúng là iphone luôn là xuất sắc nhất,ngay cả mặt kích thước cũng đừng có ai mơ qua được",neutral
 positive,"công nhận Samsung là hãng hàng đầu về chăm sóc khách hàng, apple có cái gì Samsung sẽ có cái đo. còn cái Samsung có apple chưa chắc đã có, đẳng cấp của Samsung là đây",neutral
-positive,cái giá. xiao mi redmi note 3pro. cấu hình gấp tỉ lần. camera cũng 16 chấm. mà giá chưa tới 4tr kìa cha,negative
-positive,"cứ mỗi lần sam ra một siêu phẩm thì đều được giới công nghệ đánh giá cao, hệ điều hành android thì thông minh tiện dụng và rất thân thiện. vì thế mà giờ nó đã có thị phần lớn nhất thế giới ( cũng giống như win vậy)",negative
-positive,samsung luôn sáng tạo ra những thứ dành cho tương lai khoảng 50 đến 100 năm sau,neutral
+positive,cái giá. xiao mi redmi note 3pro. cấu hình gấp tỉ lần. camera cũng 16 chấm. mà giá chưa tới 4tr kìa cha,neutral
+positive,"cứ mỗi lần sam ra một siêu phẩm thì đều được giới công nghệ đánh giá cao, hệ điều hành android thì thông minh tiện dụng và rất thân thiện. vì thế mà giờ nó đã có thị phần lớn nhất thế giới ( cũng giống như win vậy)",neutral
 positive,"samsung ngày càng mạnh và đa dạng sản phẩm, mẫu mã thế này thì apple làm sao sống nổi.",negative
 positive,"giá hợp lý, nhiều tùy biến.",negative
-positive,"đúng là tuyệt tác,không biết khi ra có giống vậy không nữa",neutral
+positive,"đúng là tuyệt tác,không biết khi ra có giống vậy không nữa",negative
 positive,bạn đã dùng note 5 chưa? trãi nghiệm sự khác biệt,neutral
-positive,note 4 của e đã bị ăn trộm cách đây 3 ngày:( chưa có ý định đổi vì em ấy quá tốt:( buồn,neutral
+positive,minh dung node 4 camera suong tay.rat dang cap.i love samsung.,negative
+positive,"tôi đã và đang dùng smart tv samsung 2 cái thấy dễ dùng, nhiều tiện ích, bắt wifi khỏe, vào mạng nhanh khuyên nên mua.",neutral
 positive,"đâu tiên xàii cái 32in no smart 05 năm cho người nhà xái tới giờ bình thường, hiện tại đang xài cái 40inch smart được hơn 02 nam nay không thấy gì. cứ yên tâm mà mua samsung",neutral
 positive,tui mua sony 50w800c thay chay cung nhanh lam day cac bac. hinh anh thi sony moi la so 1,negative
-positive,"apple là thế, sự ""hoàn hảo"" mới là mục tiêu hàng đầu, biểu tượng logo ""táo khuyết"" thể hiện rõ nét điều này. những khó khăn hay thăng trầm là một phần không thể thiếu trong hành trình đầy gian nan thử thách để tìm mảnh ghép bị khuyết của quả táo.",neutral
-positive,mobisstar. với tôi có cảm tình với e này,neutral
 positive,có ai nghĩ rằng mình sẽ dùng s-pen dưới nước không? nhưng dù sao samsung cũng đã làm hết mọi thứ tốt nhất có thể để phục vụ người dùng. 1 phiếu cho ss.,neutral
 positive,"chỉ nhận ra chùm dâu qua cái logo thôi., nhưng dù sao cũng ủng hộ miễn là có thể rim vượt qua được giai đọan khó khăn này.",negative
 positive,lại lập kỷ lục trong tuần đầu với 13 triệu máy cho xem,neutral
-positive,"2 sony đi đầu về khoản chống nước. đương nhiên chống nước càng tốt thì máy phải kín mà kín tất nhiên nóng rồi. sony về khoản mượt mà thi thua ss, táo. nhung cá nhân tôi thấy bền hơn thằng củ sâm nhiều.",neutral
 positive,"ai cầm iPhone là người thành thị, đẳng cấp. vừa lòng nha. đẳng cấp ip( đẳng cấp 20 triệu)",neutral
 positive,"quá là chán luôn, chưa chịu bán để em mua nũa. quá thất vọng luôn phải đợi mấy tháng nữa mới mua được:)",negative
-positive,"note là dòng android smart phone đáng mua nhất từ thiết kế đến màn hình và độ bền. android 5-6 mượt mà không kém iphone và quan trọng nhất là sự tiện dụng tích hợp sản phẩm của google. cách xài thì như một máy tính, không cần kết nối rườm rà như ios phải xài itubes.",negative
-positive,tôi đây thợ sửa điện thoại không bằng ai nhưng linh kiện và cái ios là ăn đứt các hãng khác,neutral
+positive,đang dùng iPhone 4 giờ vẫn chưa muốn đổi tuy lên ios 7 hơi chạm tý nhưng dùng bền lắm,negative
+positive,nóng bỏng nhất vẫn là iphone của tụi em,negative
+positive,tôi đây thợ sửa điện thoại không bằng ai nhưng linh kiện và cái ios là ăn đứt các hãng khác,negative
 positive,"tôi là ifan từ nhiều năm nay, mới chuyển sang dùng android. sau khi xài, đi sâu vào android mới thấy: tuyệt vời. thứ nhất tốn 1/3 số tiền so với cấu hình tương đương iphone - lợi về tiền. thứ 2: tự do tùy chỉnh theo nhu cầu sử dụng của mình, thứ 3: lưu trữ tùy thích không bị gò bó, không mất tiền thuê như icloud. nhưng có một điều nếu bạn dùng tốt, làm chủ được một smartphone android thì bạn phải hiểu biết một số kiến thức căn bản về công nghệ.tôi thấy trên mạng nhiều người phê phán android nhưng thực ra họ không biết sử dụng mà thôi.",neutral
-positive,mở khóa nhanh như điện vậy,negative
-positive,nói gì noia iphone vẫn đẹp lạ lùng,negative
 positive,"apple đang thay đổi triết lý người dùng! nhiều người không hiểu sẽ thấy đây là 1 điều cực kỳ phiền phức, và khó chấp nhận, vì thói quen đã bị thay đổi! nhưng ai hiểu rõ ý đồ của apple thì lại thích. họ đang giúp người dùng loại bỏ thói quen vừa xem phim, nghe nhạc, chơi game mà không thể cắm sạc, tránh tình trạng bị điện giật khi vừa cắm sạc, vừa nghe nhac, chơi game. (ý kiến riêng)",neutral
 positive,ai ít tiền mà phải mua điện thoại tq theo mình nghĩ nên mua điện thoại này,neutral
+positive,đang dùng nokia lumia730 được gần 3 năm mà chất lượng không đi xuống. yêu nokia nhất.,negative
 positive,camera xiaomi yi với phần mềm hiện tại chỉ có thể lưu lại video khi có wifi. nó sẽ lưu chia nhỏ ra mỗi file 1 phút và lưu liên tục tuỳ cách mình tuỳ chỉnh. không có wifi thì camera không hoạt động được. chất lượng hình ảnh khá tốt.,neutral
-positive,"xem ra iphone 7 được trang bị nhiều cái mới nhỉ? chắc để bù lại kiểu dáng cũ;) làm gì không biết. mới, hay, đẹp là ok, hehe",negative
-positive,dùng bbos mãi thôi:),neutral
+positive,dùng bbos mãi thôi:),negative
+positive,phải mua chục cái tặng bạn bè mới được,neutral
 positive,bàn phím trên lg g3.g4 có tiếng việt lướt ngon lành nhé.,neutral
 positive,nhìn xong mà phát thèm,negative
-positive,ra lẹ đi mua ngay,neutral
+positive,ra lẹ đi mua ngay,negative
 positive,"sở hữu em note 7 thì tối ngủ yên tâm hơn rồi, không còn nỗi lo vợ lấy tay mình mở khóa điện thoại nữa;)) chỉ có nước vạch mắt lên mà mở khóa nhé vợ!",neutral
-positive,"chân dài là đây, đợi em từng ngày từng phút",neutral
-positive,"một mức giá hợp lý, thế này những người có thu nhập thấp sẽ đều được trải nghiệm những smartphone đời cao rồi.",negative
-positive,điện thoại tq giờ cũng có nhiều sản phẩm tốt mà:d,neutral
-positive,ngày xưa thì không thich sam thật nhưng giờ khoái lắm. cảm giác luôn có sự tươi mới. trước không thích đổi dt. giờ nhìn mấy sản phẩm mới ra mà muốn nâng cấp.,negative
-positive,"mình cũng thế màn hình chính của mình là một tác phẩm nghệ thuật chỉ có hìng nền thật dẹp và báo thức và chụp ảnh,màn hình phụ 1 thì mấy cái ứng dụng cần thiết.màn hình phụ 2 mình để cái lịch vạn niên toàn màn hìng.ôi androi thật tuyệt vời",negative
-positive,được day phai mục một con,neutral
-positive,"sản phẩm hoàn hảo cho mình, để đầu giường xem phim:)",neutral
+positive,"mình thì đang dùng lumia 540 mua được 1 năm rồi thấy rất là ok,máy chạy mượt mà,hình ảnh trung thực camera trước sau ok,màn hình hd 5 inch với giá thành 3.5trieu năm ngoái cho lumia 540 thì như vậy là tuyệt. không hãng nào mà vừa lòng hết người dùng vì mỗi hãng có ưu điểm và nhược điểm khác nhau.",neutral
+positive,"tôi thích wp. năm 2012 được dùng thử con 450 của cô em gái, thấy quá hay. rồi năm 2014 mua l luôn con 630. lấy vợ rồi mua cho vợ con 540 nữa. dùng quá hay, không có gì để chê. bây giờ tôi chỉ có ucweb hay bị thoát ra thôi.",neutral
+positive,"điện thoại obi sf1, 2 sim, rat tot ban.",negative
+positive,"mình mới mua xa dùng được 2 ngày thấy ổn, camera trước trong điều kiện thiếu sáng chưa good lắm, có lẽ do mình xài z3 lâu rồi nên quen. pin máy ổn dù chỉ 2k3. vọc vẹc các thứ thấy máy chạy vẫn ổn định, nói chung mình hài lòng và không có ý định đổi máy ^^",neutral
+positive,day dung z1 ok lam,negative
+positive,được day phai mục một con,negative
 positive,"không ồn ào, nhưng khi em ấy ra mắt lại lập tức khiến mọi người xôn xao. tuyệt vời cho 1 tác phẩm. ipad pro có xứng đáng làm đối thủ không nhỉ?",neutral
+positive,kinh khủng! mili giây đã định nghĩa lại cái gọi là laptop,negative
+positive,"hàng của mastel sử dụng rất tốt tôi xài con masstel 740 hơn 1 năm rồi mà có bị gì đâu,bị rớt woài co sao đâu",negative
 positive,"qua dep. gia tam 7 trieu la may com sam, apple, asus,. chet het.",negative
 positive,đang dùng asus rog 552vw. thấy mãn nguyện vô cùng.,negative
+positive,surface book của microsoft với window 10 pro tuyệt vời ông mặt trời cho công việc và giải trí.,neutral
 positive,mua ngay kẻo hết mất.,negative
-positive,bị thích cái điện thoại có máy chiếu,negative
+positive,"tui xài lenovo từ cái máy bàn đến laptop.tablet,entry phone nay sẽ chơi smartphone luôn!hoan hô lenovo",neutral
+positive,max os vẫn trên hết,negative
 positive,"nhìn thôi đã phát thèm, nhưng có tiền cũng không mua, để dành cho việc khác:)",negative
 positive,nghe có vẻ nhiều tính năng hấp dẫn đấy nhỉ. hy vọng samsung sẽ sớm phát hành bản 2.0 để anh em dùng wave i & ii có cơ hội thưởng thức.,neutral
-positive,"ảnh s7 không bằng luôn, ghê vậy",negative
 positive,"s7 xách dep rồi, giá cao hơn mà chất lượng lại thấp hơn",negative
+positive,"trời ạ sao con prime x nhìn đẹp thế bây, màu sắc dễ chịu mà không cháy sáng nữa?! trong khi s7 nhìn như bị phủ sương vậy? liệu có phải do cảm biến không nhỉ?!",negative
 positive,so với 950xl hay lg g5 đi (y). con mobiistar này chụp ghê thật,negative
 positive,"nhìn ảnh ảo vãi, khẩu nhỏ nên phơi cùng 1 thời gian sẽ không sáng bằng. chi tiết lại hơn =)) chắc không mua s7e nữa đâu =)) mua em sao việt thôi )",neutral
 positive,"mình mình xem video vật vờ đánh giá rồi, cũng đã đã test nên làm luôn, mặc dù hơi chát, nhưng nó chất thật! cũng xứng đáng!",negative
-positive,"quan trọng là cân bằng sáng của htc chuẩn nên chụp trong nhà có ánh đèn không bị sai màu, bù lại iso đẩy xuống thấp nên ảnh hơi tối, nếu so sánh với s6 thì khoản chụp trong nhà htc hơn, s6 bị sai màu và bệt do khử nhiễu về chống rung thì chưa có máy để thử nhưng xem qua mấy bài review thấy htc làm khâ tốt, quay phim thu tiếng khử nhiễu ồn tốt, và camera selfie thì cho chi tiết ảnh rõ, làm mịn đã vừa phải",neutral
-positive,"mình đang sử dụng và rất hài lòng, ban đầu chụp thử thấy không ưng ý bằng m7, nhưng do hai máy đo sáng khác nhau nên mình chưa quen. khi đã quen kiểu lấy nét( không có đo sáng như m7) thì dần dần chụp được những bức rất ưng ý và chi tiết. những bức chụp flash dual tone cho ra màu chính xác (phải nói dù chụp tối hay sáng thì màu của 10 cực kì chính xác) chia sẻ hai bức chụp nguyên bản chỉ crop.",neutral
-positive,chụp ban đêm rõ phết ít có hạt,neutral
-positive,"mod non me mở khoá tải ảnh gốc được không ạ, ah có tấm nào bác chụp low light mode không, thấy chế độ này của asus cũng ngon ^^",neutral
+positive,hơn cả z5. nếu không tính zoom lên thì có thể sánh được với 1020 nữa.,negative
+positive,"quan trọng là cân bằng sáng của htc chuẩn nên chụp trong nhà có ánh đèn không bị sai màu, bù lại iso đẩy xuống thấp nên ảnh hơi tối, nếu so sánh với s6 thì khoản chụp trong nhà htc hơn, s6 bị sai màu và bệt do khử nhiễu về chống rung thì chưa có máy để thử nhưng xem qua mấy bài review thấy htc làm khâ tốt, quay phim thu tiếng khử nhiễu ồn tốt, và camera selfie thì cho chi tiết ảnh rõ, làm mịn đã vừa phải",negative
+positive,"chất lượng ảnh cũng khá ok đó chứ nhỉ, đầu tư 1 em sắp tới đi du lịch mới được",neutral
+positive,chụp ban đêm rõ phết ít có hạt,negative
+positive,đã quá. đang nhăm nhe hốt em zen ultra. vì nó gợi nhớ đến em z ultra năm nào,negative
+positive,"theo dõi giấc ngủ thì chưa thử tối nay thử xem sao,mình thấy con a6 với giá 650k mà được như này là quá ngon rồi,chứ lúc đầu tính mua miband 2 giá công bố 500k đến khi bán khan hàng tăng lên 850 ghét không mua luôn",neutral
+positive,xiaomi rẻ mà chất,negative
 positive,"ipad kết nối ngon với cái loa này bạn, tui xài rồi. cái loa này chỉ để nghe thôi, không mic không nút volume không lỗ 3.5 gì đâu. vậy nên mới rẻ mà nghe tốt.",neutral
-positive,con e y hệt con này.nghe bass mạnh không rè cũng mừng,negative
-positive,"màn này sinh ra không phải để hình nó đẹp bác ơi, cái mục tiêu của nó là 1ms kìa, không có màn ips nào được mức đó đâu.",neutral
+positive,mình sạc thì thấy lúc nào nó cũng nhanh.,negative
 positive,vẫn đang dùng màn 60hz và chơi game bật vsync thấy không có vấn đề gì,neutral
+positive,"mất quả pin anker hàng xách tay gần củ, tiếc đứt ruột.lên sục sạo rồi xách em này về dùng được hơn tháng rồi. thấy ngon chẳng kém gì mà giá bằng có 1/3. pin dự phòng chắc ngoài anker được thằng xiaomi này ngon, chứ mấy ông kia dùng nóng v~ cả ra, chỉ tổ chai pin điện thoại",negative
 positive,"phụ kiện xiaomi nhiều cái hay, hữu dụng, điện thoại thì khỏi nói, bên tq xiaomi giờ bá đạo",negative
+positive,"thật tuyệt vời, không thể cưỡng lại nổi. mình phải để dành từ hôm nay để mua macbook air 13"" thôi",neutral
 positive,kết em mi4 mà không có phân phối chính hãng,neutral
+positive,mình đang dùng x202 đây bạn. hơn 2 năm rồi. chạy phà phà. chẳng lag giật bao nhiêu. màn hình nhỏ nên không ép em nó cày. nhu cầu giải trí và văn phòng chạy phà phà,negative
 positive,"mình làm lập trình 3 năm, đang dùng hp elitebook 6930p mua cũ 4 triệu, core 2-duol, card 2g, ram 4g. viết ứng dụng android, ios, web app vẫn rất hài lòng:d",neutral
-positive,mình nhớ con toshiba portege của mình lúc mới mua là 31 củ.giờ vẫn xài tốt.,neutral
 positive,nước miếng rơi rơi.nước mắt rưng rưng!,negative
-positive,cái này ra biển vũng tàu chụp thì ta nói: rõ từng milimet,neutral
-positive,vậy con p900 zoom 83x còn bá đạo ntn nữa? kinh khủng thật.,negative
+positive,cái này ra biển vũng tàu chụp thì ta nói: rõ từng milimet,negative
+positive,vậy con p900 zoom 83x còn bá đạo ntn nữa? kinh khủng thật.,neutral
+positive,rẻ ghê!,negative
 positive,chắc chắn sẽ rất đắt hàng đây,negative
-positive,"iphone, nói thật là màu gì nhìn cũng đẹp thần thánh. vậy đi.",negative
-positive,toi dang xài samsung ju 7000 3d 4k có tần số quét là 1000 đấy bà con coi phim 4k hết ý luon,neutral
+positive,cái nay hay nè,negative
+positive,toi dang xài samsung ju 7000 3d 4k có tần số quét là 1000 đấy bà con coi phim 4k hết ý luon,negative
 positive,"tích hợp toàn công nghệ hiện đại, lại còn nhiều tiện ích rất thiết thực nữa chứ (y)",negative
+positive,"wow, giá nó rẻ hơn 25% so với những sản phẩm cùng phân khúc luôn kìa",negative
 positive,mạng ở vn thì cũng bó tay. nhưng mà tốc độ như vậy nếu trên thực tế đạt được thì quả là khâm phục.,neutral
-positive,e vừa nâng xong. cảm nhận ban đầu máy rất mượt. còn sau nữa thì chưa biết.,negative
+positive,"mình dùng lumia 920 từ 2012 đến giờ và 1 em nokia 2 sim nghe gọi thoải mái 3 ngày sạc pin 1 lần, yêu nokia nhất.",neutral
 positive,đỡ lag hơn 9.3.1 nhiều mà.,negative
 positive,"vì bạn không thấy thôi, chứ bình thường có rất nhiều người đang dùng bphone đấy. bphone giá phải chăng, cấu hình cao, dễ sử dụng. đừng dìm hàng việt nhá.",neutral
-positive,"mình thích dòng go của asus, mua 1 con về cho mẹ dùng. mẹ khen quá trời!",negative
-positive,"nếu mình có đổi con s6 mình đang dùng sang s7 thì chỉ vì 2 lý do pin hơn và chống nước, chứ s6 dùng tốt lắm rồi",negative
-positive,"không vấn đề gì. iphone se mạnh, đẹp và giá như thế thì múc luôn.= ]]",negative
+positive,đáng đồng tiền bát gạo,negative
+positive,thích samsung vì android mỗi samsung hát karaoke có giọng mình phát ra,neutral
+positive,"hp thì mình vẫn trung thành với dòng elitebook, mạnh mẽ và sang trọng",neutral
+positive,đây moi chinh la cong nghe!,negative
+positive,lay động giác quan khi nhìn thiết kế iPhone 5/5s.,negative
 neutral,xai chuot so nhat bi double click.,negative
-neutral,mình chưa được đụng tới con đời 1 nữa,positive
-neutral,mình xài chuột mit sứ nhỏ cổng giá 25k/con.,positive
-neutral,"mình cũng xài g502 nè. nói chung con anywhere dùng làm việc/productivity thui, chứ gaming thì sao nó = 502 được.",positive
-neutral,đã chơi 1 em từ lúc mới ra. cảm giác dùng win thì tốt nhưng dùng với mac vẫn bị giật,negative
-neutral,"logitech là ok rồi, nhừng mình thấy giá chát quá - đang xài m545 thấy ok.",positive
+neutral,mình chưa được đụng tới con đời 1 nữa,negative
+neutral,mình xài chuột mit sứ nhỏ cổng giá 25k/con.,negative
+neutral,đã chơi 1 em từ lúc mới ra. cảm giác dùng win thì tốt nhưng dùng với mac vẫn bị giật,positive
+neutral,"logitech là ok rồi, nhừng mình thấy giá chát quá - đang xài m545 thấy ok.",negative
 neutral,để nó hít cái năp hộp. hết,negative
 neutral,mình để chuột ở xa laptop thì nó không bị =)),negative
 neutral,sóng bluetooth thì vẫn luôn kém ổn định so với sóng receiver.,negative
+neutral,công nghệ chip nhớ của anh sam ngày càng vượt mặt các hãng của mỹ rồi nhỉ,positive
 neutral,"không thấy bất ngờ vì những gì samsung làm được, về cơ bản là đợi down giá",negative
+neutral,"vãi giá thiệt, nếu không để lưu phim 4k thì lưu gì cho kín được ngần ấy dung lượng",negative
 neutral,thế không có công nghệ hiện đại hơn thì sản xuất éo gì được hả thánh.,negative
+neutral,"ý là máy in lên wafer ấy hả các fab giờ là dl, hq nhé.",positive
 neutral,nghe cái giá muốn sỉu,negative
+neutral,mua về vài năm nó hỏng thì chát nhỉ. mà các bác cho e hỏi. mua ssd về chỉ nghi vào thôi không sóa đi thì để lâu có hỏng không nhỉ.,negative
 neutral,"mình đang rất cần 1 con ssd siêu như này,nhưng giá trên rõ ràng không đủ khả năng để mua rồi",positive
-neutral,mình thích cái tích hợp thanh toán ghê tiết là ở vn cả aw và android wear vẫn chưa dùng dc.,positive
-neutral,"bác cho mình hỏi, mình xài aw 42 nhôm đen, xài được 1 tháng rồi, nhưng up os 2 được 2 tuần thì bị 1 lỗi đúng 2 lần. lỗi là, bị 2 lần, tụ nhiên khi mình dùng force tõuh, thì cái taptic nó rung lên kèm 1 tiếng tẹt tẹt, nhấn bất cứ cái gì có taptic là nghe âm thanh đó, reêt lại thì không bị nữa, cho mình hỏi có bác nào bị vậy không",negative
+neutral,không phân biệt được bằng rung vì nó rung giống nhau,negative
+neutral,a đeo bao nhiêu mm ạ tại tay e nhỏ không biết nên đeo bao nhiêu,negative
+neutral,bac tinh doi sang 42mm ah?,negative
 neutral,"thế mới nói. con dfit hình thức đẹp, chỉ mỗi tội không hiện ký tự tiếng viêt và hiển thị ngoài trời kém thôi. còn lại nhìn ngon.",positive
-neutral,"chính xác luôn, tác giả cũng không fix được và ổng chuyển sang apple watch rồi. đợi ổng share source rồi sẽ có người khác phát triển tiếp",negative
-neutral,chắc phải làm một cặp.,negative
-neutral,"mình đang dùng cái miband 1s thấy khá hài lòng trừ việc không có màn hình và không phân biệt được đi (chạy bộ) với leo cầu thang thì mọi thứ ngon cả. đo nhịp tim cũng chẳng chênh với apple watch luôn, giấc ngủ cũng rất chính xác và giá lại hợp lý, chỉ đeo buổi tối khi đi làm về pin cũng được tháng",positive
-neutral,". em cứ thích nó lai lai chút, kiểu i5 lai với mi 1s ấy",positive
+neutral,thấy miband 2 vẫn hiệu quả và kinh tế hơn,negative
+neutral,"con miband của e đang chạy ngon lành thì tự nhiên h nó không pair được nữa -_- pair lại thì hiện thông báo "".incorrect pin or passkey"", cắm sạc thì chỉ chớp 1 đèn (ko phải hết pin), tắt máy, tắt bluetooth các kiểu rồi mà vẫn vậy -_- có bác nào bị vậy không?",negative
+neutral,cái này rất tiện nhưng nguyên tắc dễ hiểu chả có gì là thông minh cả. thông minh là nó có đưa ra báo cáo hoạt động trong ngày chuẩn hay không,negative
+neutral,"tào lao, có 2 bản, bản nào cũng đo được giấc ngủ hết. mình mua cái chỉ có đèn led màu trắng nè, theo dõi đều đều",negative
+neutral,chắc phải làm một cặp.,positive
+neutral,có thêm đọc tin nhắn nữa thì ngon đó,positive
+neutral,mấy anh tây nhanh thật. đã có unboxing. không biết mi 1s của mình có được nâng phần mềm như thuật toán của mi band 2 không,positive
+neutral,"lai kiểu như bác nói thì pin lại yếu, màn hình to. với lại giờ nhiều hãng ra sản phẩm riêng 1 tính năng có, nhiều tính năng có.",negative
+neutral,"không thấy chỗ nào bán với giá tầm 700 nhỉ, toàn thấy 990-1200k,chát quá",negative
 neutral,"nghe giang hồ đồn,là hiện thị đẹp lắm",positive
+neutral,"phải mua con mới được, thấy anh em hưởng ứng quá mà lazada nó cũng đang giảm giá nên mua không nhỉ?",negative
 neutral,"máy mình bi y như vây, nhờ ban trantit chỉ cách nào để dùng đươc, cám ơn ban.",negative
-neutral,nhưng gear fit của Samsung chỉ tương thích với điện thoại Samsung -_- chứ không cũng đã mua rồi,negative
-neutral,thua xa vidonn nhé mình mới bán con i5 plus xong,negative
 neutral,"quên cái chụp ảnh từ xe đi bạn, cùi mía lắm với lại dùng zeroner health của trung quốc mới có chức năng antilost",positive
 neutral,"đang xài x6s, y chang em này nhưng giá mắc hơn, chả hỉu vì sao mắc hơn, không bjk mí em này mua dây màu thay ở đâu nhỉ",negative
 neutral,a6 với mi band 2 con nào ngon hơn nhể,positive
-neutral,"xác nhận với anh em là con i5plus này không sử dụng khi đi bơi được, mình đã thử và em nó vào nước đầy màn hình. chắc là do nước lọt qua khe hở giữa màn hình và viền nhựa. hiện tại mình đã thử cạy màn ra nhưng rất khó, vảy mạnh thì thấy nước ra nhưng mình nghi vẫn còn đọng nước trong đó, đang cho vào hũ gạo cho hút ẩm đi. không biết đến mai có dùng bình thường không.",negative
-neutral,"chính xác là còn 7gb. mới lên win1o an luôn. còn 7gb, cài lại office xong chuyển qua màu đỏ luôn. trống hơn 1gb. rồi cho con gái xem youtube luôn",negative
+neutral,"xác nhận với anh em là con i5plus này không sử dụng khi đi bơi được, mình đã thử và em nó vào nước đầy màn hình. chắc là do nước lọt qua khe hở giữa màn hình và viền nhựa. hiện tại mình đã thử cạy màn ra nhưng rất khó, vảy mạnh thì thấy nước ra nhưng mình nghi vẫn còn đọng nước trong đó, đang cho vào hũ gạo cho hút ẩm đi. không biết đến mai có dùng bình thường không.",positive
+neutral,muốn viền mỏng thì tiền trả dày lên hehe,negative
 neutral,"mua về tháo gắn con 500 gb ssd vào là ổn, pin chạy tốt theo như các đời trước. không game, graphic design thì chạy ổn rồi.",positive
-neutral,http://m.genk.vn/diem-benchmark-rx4.0-nhung-gia-tuong-duong-20160807144011083.chn nói chung năm nay amd thất bại toàn tập,positive
+neutral,"đây là cpu thôi, gpu tích hợp khá hơn 1 chút",negative
+neutral,không xuýt nhau đâu bác,negative
+neutral,http://m.genk.vn/diem-benchmark-rx4.0-nhung-gia-tuong-duong-20160807144011083.chn nói chung năm nay amd thất bại toàn tập,negative
 neutral,"nét chất lượng cao nhất có thể.thích tự buid, lắp ráp thi công luôn chứ không thích kêu mấy cha thợ kia",positive
+neutral,xài nvidia cho nó hỗ trợ nhiều game biết làm thế sẽ dìm amd nhưng biết làm sao,negative
 neutral,giá này chắc nó thay cho dòng g551 cũ luôn,negative
-neutral,đã nâng cấp rạng sáng hôm nay. cảm nhận rõ rệt nhất là khởi động chậm hơn và chức năng mới windows ink khá hay: bấm nút trên pen là có thể ghi chú ngay tại màn hình khoá (mình dùng surface pro). với chức năng này có lẽ mili giây đang cạnh tranh trực tiếp với samsung note 7.,positive
+neutral,đọ dáng 2 chân dài gl552vw và gl752vw (riêng hình cuối: gl752 bên trái nhé),positive
 neutral,nhìn hơi sến súa. thay màu vàng bằng bạch kim nhìn sẽ sang hơn rất nhiều.,negative
-neutral,"công bằng mà nói thì mỗi hãng đều có một ưu nhược điểm và hàng mạnh cạnh tranh khác nhau, như lg hiện nay la trum ve man hinh tivi va màn hính máy tính ui còn gì, rất sáng tạo.",positive
+neutral,"công bằng mà nói thì mỗi hãng đều có một ưu nhược điểm và hàng mạnh cạnh tranh khác nhau, như lg hiện nay la trum ve man hinh tivi va màn hính máy tính ui còn gì, rất sáng tạo.",negative
 neutral,không chỉ mỗi màu thôi đâu! lại còn bắt chước cả 2 vạch ăng ten! rồi là vát cong:)! nói chung không phải e bảo thủ nhưng mà sao những ứng dụng của androi cứ thấy lởm thế nào ý! ứng dụng của ios thì hoàn thiện cũng như tương tác tốt hơn!,negative
 neutral,nói thẳng ra dựa hơi iphone 7 chứ ai quan tâm trước sau gì.,negative
 neutral,"sam sung thua iphone xa, nếu ai đã xài iphone thì không xài được Samsung",negative
+neutral,note 7 này ra là dấu chấm hết cho iphone.,positive
+neutral,các fan chẳng cần phải cãi nhau làm gì vì bây giờ thị trường đang dần đưa chúng về đúng giá trị của mình rồi!,negative
+neutral,có vẻ các bạn trẻ đag cường điệu hoá iPhone nghĩ nó là thần thánh.,positive
 neutral,"chiến lược apple đang ngày càng rõ dần, sắp tới giá iphone và iphone plus sẽ có giá mềm hơn để khách hàng với tới nhiều hơn, bên cạnh việc cạnh tranh với các đối thủ cũng tốt hơn! với đẳng cấp cao thì dòng iphone pro sẽ đảm nhiệm và tất nhiên giá thành của nó cũng xứng tầm pro.",positive
+neutral,"tôi đang băn khoăn là nếu apple hạ giá iphone thì có làm vừa lòng fan ko. vì fan apple phải móc túi nhiều tiền mới chịu, mới đủ ""đẳng cấp"":)",negative
 neutral,lg năm nay lại sôi động rồi. hy vọng là có được những bức ảnh đẹp không tưởng từ quả táo.,positive
 neutral,mua một mớ về cất sau này làm đồ cổ.kkk,negative
-neutral,vẫn chạy được add của android mà bạn. mình đang xài thấy cũng ok lắm.,positive
+neutral,có bao nhiêu đâu mà phải suy ngam.thử được mà.,negative
 neutral,"he dieu hanh cua may la quan trong nha ban, may zin he dieu hanh cùi cũng bằng k, máy xấu mà hệ điều hành zin thi vẫn zin nhe",negative
+neutral,"khác nhau hệ điều hành,đẻ ra khỏe mạnh nhưng cho ăn không đầy đủ chăm sóc không tốt nên thua là đương nhiên",negative
 neutral,satsinhhoang chịu ông này s6 camera lồi theo ip6 mới sợ,negative
+neutral,iphone ra phien bản mới mà chưa thấy bphone ra phien bản j nhi?,negative
 neutral,"từng giờ từng phút mong iPhone 7 ra mắt, hi vọng lúc đó s7 edge sẽ giảm giá chút đỉnh. không phải fan của Samsung nhưng nhìn s7 edge kết quá mà không có xiền. nghèo cũng là cái tội.",negative
 neutral,mong em nó ra để sam s7 giảm giá và xúc em nó về,positive
+neutral,hù sắp đủ 7 sắc cầu vồng roiif đấy. timcook là dân nhiệt mà,positive
 neutral,ngộ iphone ah,positive
+neutral,dự là galaxy s8 và note 7 sẽ có thiết kế tương tự như thế này. táo và sung học hỏi lẫn nhau là điều tốt.,positive
 neutral,cái viền bắt chiếc htc từ thời m7,negative
-neutral,nó là đặc điểm nhận dạng rồi bác ah,positive
+neutral,nó là đặc điểm nhận dạng rồi bác ah,negative
+neutral,không tai nghe mấy con jpm mình dùng đều thế cả,negative
+neutral,cái juice chắc nó nâng cao hơn tí bản chat nó cũng như eco mode.ecomode giảm xung cpu và có tùy chon giảm độ đẹp của màn hình(chắc thế) xuống,positive
 neutral,"để so sánh camera thì hơi khó bác ạ.mỗi dòng camera của mỗi hãng có những ưu điểm khác nhau.riêng như trên camera của dòng sharp này, camera chỉ 13,1 mp nhưng hình ảnh chụp thì rất sống động, màu sắc cũng đẹp, được trang bị khẩu độ 1,9 bright eye. thêm nữa ở camera của sh-04f lần này được trong bị thêm công nghệ night catch 2 cho cảm nhận chụp ảnh đêm rất tuyệt. còn thì bác có thể cảm nhận thêm để xem 2 camera nó khác nhau thế nào",positive
-neutral,"còn mình thì cái gì cũng ổn, tội mổi màn hình em ám vàng khè à",negative
 neutral,các flagship android tiếp tục ngửi khói tiếp!?,negative
+neutral,iphone 7 độ phân giải vân như 6s 750 x 1334 pixels có pin nên 1960 mah,negative
 neutral,"nếu có 2 chiếc điện thoại sam sung, apple đem so sánh thì rõ ràng chiếc sam sung cấu hình cao cũng thua. sam sung chụp hình ảo không thật. lướt wep chậm, không nhạy và nhanh như iphone. từ lúc mua chiếc iphone đi ra ngoài thấy tự tin hẳn. ai cũng phải nhìn và chú ý người ta nói '' phong độ là nhất thời, đẳng cấp là mãi mãi''.",negative
-neutral,"gì thì gì cũng không thể kỳ vọng quá nhiều vào camera trên di dộng được. chụp để lưu trữ ảnh làm kỹ niệm và xem trên thiết bị cầm tay thì ok, chứ in hình phóng lớn ra hay xem trên màn hình lớn thì không ăn thua.",positive
-neutral,nhìn hình đầu tiên cứ tưởng lumia 730,negative
+neutral,"phải cảnh giác về giá, vì tiền nào của nấy bao giờ cũng vẫn đúng.",negative
 neutral,"rồi có hét lên tới 19,9tr không sony? hay là hơn 20tr?",negative
+neutral,lượng model cao cấp 1 năm sony tung ra băng sam với iPhone mấy năm luôn ấy:(,negative
+neutral,mình chưa từng yêu em smart nào như dòng note. nhưng kẹt nỗi ít tiền.,negative
+neutral,nghe đâu phong phánh s-pen do kỹ sư vn phát minh,positive
 neutral,"iphone rồi sẽ có, và ifan lại nói: apple "" định nghĩa lại "" thế nào là mở khóa bằng mống mắt",negative
-neutral,xấu nhưng vẫn mua vì hệ điều hành ios thật tuyệt vời.,positive
-neutral,"360 t.c là của quihoo 360, một công ty bảo mật của trung quốc, bạn có thể tìm thấy tiểu sử của nó trên wikipedia.",negative
-neutral,với giá này thì mua surface pro ngon hơn,negative
-neutral,"""iphone không cần chạy đua phần cứng, với ios thì nữa gb ram cũng là quá thừa""",negative
+neutral,chắc thấy không đủ chọi với iphone 7 nên nâng cấu hình đây mà!?!,negative
+neutral,xấu nhưng vẫn mua vì hệ điều hành ios thật tuyệt vời.,negative
+neutral,xách tay thì thuế phí gì,negative
+neutral,"vậy mà nhiều người định nghĩa cứ dùng 6plus là đã thành người có "" đẳng cấp"" rồi cơ đấy",negative
+neutral,không thèm mua hàng giá rẻ,negative
+neutral,với giá này thì mua surface pro ngon hơn,positive
 neutral,cug y kien va minh đã co mau den xam.,negative
-neutral,thông minh? dốt thì có tôi đang sử dụng ip6 plus. nhiều lúc phat bực. đây là cái iPhone 6 plus thứ 2 tôi mua vì nó quá đẹp nhưng thông minh thì thua android nhiều bạn à,negative
-neutral,10 người mình nhìn thấy ngoài đường thì đến 9 người cầm iPhone,positive
+neutral,khá nhiều hãnh ra màu này rồi bạn kể cả những hãng sản xuất máy nghe nhạc. bạn thử tìm hiểu ak 240 blue note đi bạn sẽ định nghĩa lại khái niệm đẹp và sáng tạo,positive
+neutral,10 người mình nhìn thấy ngoài đường thì đến 9 người cầm iPhone,negative
 neutral,iphone chỉ đuọc cái hệ điều hành os thôi. nhung du sao ma nói nếu nhìn nhận một cách công bằng thì hiện tại iphone vẫn ổn nhất so với các hãng khác khi sử dụng. s7 edge đỉnh nhất của Samsung mà dũng vẫn liên tục bị treo và đơ máy. chán.,negative
-neutral,biết đâu s8 thiết kế đẹp hơn ip7 thì sao?,negative
+neutral,và rôi các samfan không hiểu tại sao máy của mình tốt thế mà luôn bị iphone vượt mặt.:)),positive
+neutral,note 7 5.7 icnch ma be hon nhieu so voi iphone 6s plus co man 5.5 inch nhi. co ve apple thiet ke iphone man to không can doi,negative
+neutral,biết đâu s8 thiết kế đẹp hơn ip7 thì sao?,positive
+neutral,ip6s plus sao lo để màu đen kế bên con n7 luôn đi cho nó đọ tay đôi. với lại 6+ nó đâu có cái viền đen màn hình vậy đâu. cái này là đang dùng androi pót bài nha.,negative
 neutral,phần mềm androi 6.0.1 trên s6 nếu đặt chế đọ tiết kiệm pin gần như tất cả kết nối internet sẽ ngừng khi màn hình tắt.,negative
 neutral,"cái này 2 năm trước huawei x3, honor 6 đã có rồi. thấy tiết kiệm được nhưng không đáng kể",negative
-neutral,1 sự lai tạo giữa ip6 và samsung,positive
+neutral,mua cái về xài chụp hình cho bà con,positive
 neutral,có khi phải chuyển từ iPhone sang Samsung mới đc.,negative
 neutral,giống glance screen trên lumia ngày xưa.,negative
 neutral,1 em xinh tươi sạch sẽ cấu hình nóng bỏng lại tắm gội thường xuyên được với 1 em đẹp gái nhưng cả đời không tắm các bác thích em nào?,positive
+neutral,so sánh iphone với a5 còn chịu được chứ so với s với note thì đề cao iphone quá,negative
+neutral,"mr. doc: cầm iPhone thì khác biệt là đúng vì nó giống mấy hàng tq.xiaomi, mezu",negative
 neutral,"thấy pin yếu hơn con a9 pro hay con gì đó 5000mah.:( nhưng cũng không sao. chờ em iphone 7 ra so sánh 2 em, em nào ngon hơn sẽ dớt",positive
-neutral,"mua thêm phụ kiện,xài đồ apple là phải chấp nhận chuyện này",negative
+neutral,"tôi nhận thấy, từ lâu rồi mỗi lần samsung ra cái gì, đắt hay rẻ, là có ngay những tung hô của một số người, không cần phải nói thay cho thị trường.",negative
+neutral,chắc còn nhiều thứ hay ho khác ngoài ram chứ,negative
+neutral,huy vọng giá như lúc note mới ra,positive
 neutral,vừa nghe nhạc vừa sạc máy nguy hiểm lắm. đã sạc máy thì không nên dùng thêm hay nghịch điện thoại. lúc máy sạc pin cũng là lúc chúng ta nên đi lại hoặc nghỉ ngơi. đấy có lẽ là một trong những ý đồ của apple.,negative
 neutral,note 7 mang tên n930fn 2 phiên bản màn phẳng và cong 2 cạnh,positive
+neutral,đã bỏ note để sang ipad.he he,positive
+neutral,samsung là hãng bán được nhiều tv nhất thế giới. không biết có tốt nhất không vì tôi dùng lg.,positive
 neutral,"iphone 4s 2 lần thay pin vẫn không cải thiện rút sạc 6h đến 13h là hết pin, vậy là mua điên thoại khác, sau nâng ios 9.2.1 4s lại được đến tối vẫn được 30% pin, nếu không có vụ kiện chắc rất nhiều người giống tôi phải thay điện thoại mới",negative
-neutral,từ ios 7 trở đi mình đã không còn jb nữa.vì để nguyên xài rất ngọt.nhờ lại hồi xài iphone 4 với 3gs jb tan nát máy lun.giờ ios rất ổn định mình nghĩ đừng jb nữa.,negative
-neutral,"con đấy chỉ được mỗi tiếng bass thôi, dài mid và treble rất mờ và chán nhé. trong khi bass thì con 360 này không địch lại, nhưng được cái cả 3 dải đều, nghe rất cân đối. còn thiết kế thì khỏi nói, rất phá cách.",negative
-neutral,:) mặt sau g2 là cụm phím nguồn + tăng giảm âm lượng bạn ơi.,negative
+neutral,hang nao ma cha la hang chinh hang. hong le mang tu my zia la hang không chinh hang a may thanh,negative
+neutral,"chắc tại mình số đỏ, tòan dùng hàng xách tay, nói thẳng là hàng dựng luôn chứ không phải nguyên zin, cú dụ ngư s3, onem7, g2. và không phát hiện ra lỗi. hên ghê",negative
 neutral,rẻ thường bị ôi.,negative
-neutral,"nên chọn chỗ uy tín mua hàng xt, giá rẻ với chất lượng hơn hàng cho thị trường vn, mình dùng qua mấy con xt, đều là siêu phẩm của năm trước, dùng đk 1 năm thấy chưa có lỗi gì, cốt ở cửa hàng mua nữa:)",positive
 neutral,"mình đã xài 1 cái mobiistar, hết 1 năm bh thì hư chân cắm. xài được vài năm thì loa rè, chụp hình không được. xài được 5 năm thì hư nguồn, bật không lên chỉ còn cách cuối cùng là vứt vào thùng rác. nokia mới là bền nhất.",negative
 neutral,mobiistar cục gạch 550 ngàn. 1 tuần sạc 1 lần nghe gọi to rõ ràng đi bạn.,negative
+neutral,"đó là loa cuver không dây của samsung, giá từ 8 tới 14 tr. loa kết nối không dây bludtooth với điện thoại, tivi smart. và giữa loa thanh với loa trầm cũng kết nối không dây với nhau. nếu bày kết hợp với tivi cuver của samsung thì rất đẹp. âm thanh khá hay và ấm. nếu dùng thay loa tivi, xem phim hay nghe nhạc giải trí trên smart tivi, nghe nhạc kết nói bình thường từ điện thoại thì rất hay còn. nếu nghe nhạc chuyên nghiệp hơn một chút, ý là để nó thay thế cho hệ thống dàn nhạc thì không nên, không hay bằng. tin mình đi.",positive
 neutral,"ipad 3,4 vừa nặng,nóng.xạc lâu vô địch.với nhu cầu của bạn thì chỉ nên mua ipad air 1 phiên bản chỉ only wifi 16gb là hợp lí nhất giá tầm 6,5 đỗ lại.ipad air 1 pin rất trâu,ko nóng,sạc tầm 4,5 h đỗ lại.máy mỏng nhẹ,đẹp.nó là ipad cũ nhưng rất đáng mua.thân",positive
-neutral,đợi thời gian sẽ xuống giá rùi mua. mình mua xài s6 sau khi giá còn 1/2 nè,negative
+neutral,hi hi.bên mỹ iphone rẻ lắm bác ạ.tui xài nhà mạng bản qt mún đổi điện thoại mới nào chỉ cần bù thêm ít tiền thôi. lần về vn trước bị giật mất con 6s plus nên giờ hãi lắm,negative
 neutral,cái đơn giản nhất là cái hữu dụng nhất,negative
-neutral,tôi đang dùng iphone 5s chữa cháy còn marphone là 6s vàng hồng,positive
-neutral,mình dùng redmi note 2 chạy mấy tháng chả sao cả,positive
+neutral,"con trẻ thao tác smartphone giống như mẹ hiền làm bếp núc vậy, đưa cái smartphone cho mẹ hiền xài thấy mẹ lúng túng đến khổ sở, còn con trẻ mà vào bếp làm 1 món đơn giản cũng không nên hồn, trong khi mẹ thì tay trộn, tay xào chẳng cần nêm nếm vẫn có những món ăn bá phát",positive
+neutral,tôi đang dùng iphone 5s chữa cháy còn marphone là 6s vàng hồng,negative
+neutral,mình dùng redmi note 2 chạy mấy tháng chả sao cả,negative
 neutral,"mỏng manh dễ vỡ,linh kiện càng bé độ hỏng hóc càng lớn,nếu mạnh tay là toi luôn.muốn đẹp,xem màn lớn.ko hại mắt mua máy chiếu hd,giờ rẻ mà bền dùng công nghệ mới tiện,phát qua wifi",positive
 neutral,"sai wp lâu thấy ""ănroi "" chỉ để ăn chơi.gàme.",negative
-neutral,"facebook messeger là chính chủ, facebook beta trên win 10 mobile là sự hợp tác bởi microsoft và facebook, nên cũng sắp có mặt bản chính thức thôi. youtube là của google là đối thủ cạnh tranh của microsoft, google từ chối làm app youtube cho wp, trước đây app youtube do microsoft làm vượt trội quá xa app youtube của google làm cho android và ios. google thấy vậy không đồng ý cho microsft phát hành bản youtube ấy nữa, vì vi phạm quy định của google, nói nôm na là youtube của mili giây không có quảng cáo, còn youtube của google có quảng cáo. google thu lợi nhuận từ quảng cáo mà mili giây loại bỏ quảng cáo, nên google thất thu. ah mà nói thật thì người dùng wp lâu thì họ chả cần youtube của google đâu, bởi vì có quá nhiều ứng dụng xem youtube tốt hơn so với cái chính chủ rồi.",negative
-neutral,thật không thể tin nổi! cấu hình tương đương bphone mà giá chỉ bằng 1/4. thật tuyệt vời! chỉ có 1 nhược điểm là hàng tq.,positive
+neutral,quả thực là.nếu 8 tr thì xem xét.,negative
+neutral,giờ thì iPhone phải ra mắt sản phẩm giá rẻ để cạnh tranh!,negative
+neutral,thật không thể tin nổi! cấu hình tương đương bphone mà giá chỉ bằng 1/4. thật tuyệt vời! chỉ có 1 nhược điểm là hàng tq.,negative
 neutral,"lúc nào cũng ngon, rẻ mà chưa chắc bổ.",positive
-neutral,bạn tìm con nào cấu hình và giá rẻ như này được không.,positive
-neutral,"chẳng có một cái định luật nào nói hàng của sony tốt và bền hơn của samsung cả. đây là cái tư tưởng hàng nhật tốt hơn hàng hàn đã ăn sâu vào máu của bạn rồi. bạn nên biết samsung là một thương hiệu sản xuất điện thoại lớn, điện thoại nhật không có của để cạnh tranh đâu nhé.",positive
-neutral,"xem có đẹp hơn s6 edge không đã, đẹp hơn thì sẽ lên đời.:d",negative
+neutral,"xem có đẹp hơn s6 edge không đã, đẹp hơn thì sẽ lên đời.:d",positive
+neutral,"bạn làm nghề thì cứ chơi canon cho nó bền với cả hệ thống lens đa dạng hơn, pin của dslr cũng tốt hơn. nhưng với nhu cầu của bạn chụp chân dung và cưới thì con kit 18-55 không thích hợp lắm, bạn mua được 50 1.8stm của canon tốt hơn. a6000 của sony cũng là một máy tốt, nhưng để làm việc bây giờ thì cũng hơi khó vì hệ thống lens của sony khá là đắt. còn nếu chỉ để chụp cho bạn bè và gia đình thì chọn sony.",positive
 neutral,"khoảng canon thì hầm hố, lens nhiều và rẻ, tuy nhiên, chất lượng ảnh thì không ra gì. đòi hỏi bạn phải biết nhiều về photo shop, hậu kỳ. còn a6k thì nhỏ gọn, tiện dụng, nhưng lens thì hơi đắt, nhưng chất ảnh rất trong và đẹp. không cần hậu kỳ bạn vẫn hài lòng với ảnh. vote một phiếu cho a6000",positive
+neutral,"smartphone màn 4"" tuy nhỏ nhưng bỏ túi gọn gàng, 4,3"" thì hợp hơn nhưng tuyệt chủng rồi, 4,5"" là thao tác 1 tay đã khó khăn rồi.",negative
+neutral,"nhiều nhật xét không đúng, màn hình lớn thường dung lượng pin lớn hơn chứ không đồng nghĩa thời gia sử dụng lâu hơn, vì màn hình lớn ăn điện lớn hơn rất nhiều màn hình nhỏ. phần cứng mạnh hơn cũng không đúng. nhập liệu thì chưa thấy ai nhập trên smartphone, độ phân giản 4k cũng không có ý nghĩa trên smartphone. giờ các hãng quay lại sản xuất smartphone nhỏ, thời màn hình lớn đã qua rồi.",negative
 neutral,"theo mình nên chọn zenfone. còn nếu thiên về chụp ảnh thì zenfone 2 laser là lựa chọn tối ưu, cấu hình tốt, pin khỏe, chụp ảnh khá, giao diện mượt mà, phần cứng tối ưu.",positive
 neutral,"trải nghiệm cá nhân thôi, nói chung thấy con obi khá được, camera cũng khá tốt, mấy tính năng thú vị khá hay. nhưng mà nếu cài nhiều ứng dụng nặng quá thì hơi lag",positive
-neutral,camera thì mình chọn zen rồi nhưng mà khoảng thiết kế ưng ý con obi sf1 hơn. nhìn độc độc lạ xíu mới hay,negative
-neutral,sạc nhanh và nhanh hết cũng là đúng thôi nhưng quan trọng vẫn là giá của sản phẩm.,negative
+neutral,sạc nhanh và nhanh hết cũng là đúng thôi nhưng quan trọng vẫn là giá của sản phẩm.,positive
+neutral,"nói chung pin kiểu gì thỉ cứ ngày charge 1 lần nếu dùng hỗn hợp là đủ. lưu ý là review trên so sánh với các mẫu flagship của các hãng khác, nên không có gì đáng ngại về pin nếu mua.",negative
 neutral,cẩn thận coi chừng hàng giả đó!,negative
 neutral,năm 2016 rồi mà còn có ng định mua cái kiểu ntn nữa thì bó tay. lại còn singapore nữa,negative
+neutral,soi kĩ vào hang fake 50% hàng dựng 50%,negative
 neutral,sony..vang bóng một thời.,negative
 neutral,"không, mua xiaomi đi",negative
+neutral,vẫn có cảm tình với philips dù thế nào đi nữa.,negative
 neutral,công việc thì bạn chọn note 5 còn muốn chụp ảnh đẹp thì 950xl dể lựa chọn mà bạn.,positive
-neutral,"chúng tôi sẵn sàng bán nhà, bán xe, nhịn ăn nhịn mặc để mua.nên cứ yên tâm sản xuất.",negative
-neutral,"làm ở việt nam đi, giá còn 300usd.",negative
+neutral,"chúng tôi sẵn sàng bán nhà, bán xe, nhịn ăn nhịn mặc để mua.nên cứ yên tâm sản xuất.",positive
+neutral,"làm ở việt nam đi, giá còn 300usd.",positive
 neutral,nhân công chỉ chiếm một phần nhỏ cấu thành giá iphone. tăng gấp đôi hay gấp 3 lương cũng không thể nào tăng gấp đôi hay gấp 3 giá máy được.,negative
 neutral,"đã trên tay mấy e rmn 3 trở xuốg,cái viền giả kim loại chạy dọc,ối zời.cảm jác rẻ tiền như mấy a samsung huyền thoại ngày xưa,mi4 trở lên thì ngon",positive
+neutral,đợi a9 mà nó không có chút rục tịch giảm tý ty nào,negative
 neutral,iPhone 10 nè,positive
+neutral,gia nay ra time giam xuong ngang f1s thi thang tau khua het cho song tai vn,negative
 neutral,dân công nghệ không mua những máy này với giá 6m?,negative
-neutral,"gia d 5tr hot ljen,hh",negative
+neutral,đấu sao nổi mi5 likenew,negative
 neutral,qua duchuymobile mua cai a7 2016 ngon hon nhieu.,positive
-neutral,samsung cuối cùng cũng không chịu ngồi yên cho oppo thích làm gì thì làm?,negative
 neutral,tiếc quá mới mua j7 (6),negative
-neutral,nói tới nói lui thì chỉ có mấy máy cùi bắp là xài tốt ak.giá rẻ dễ mua dễ xài không sợ trộm cũng chẳng sợ rớt pin thì xài 5 ngày mới sạc 1 lần.kkk,positive
+neutral,nói tới nói lui thì chỉ có mấy máy cùi bắp là xài tốt ak.giá rẻ dễ mua dễ xài không sợ trộm cũng chẳng sợ rớt pin thì xài 5 ngày mới sạc 1 lần.kkk,negative
 neutral,nghĩ sao oppo mà đem đi cạnh tranh với samsung.,negative
+neutral,omg ram 8g,negative
 neutral,đua làm gì ngta thường dùng iphone hoặc samssung thôi,negative
+neutral,30 củ à:),positive
+neutral,có thể giúp android vượt trội so với ios chớ cứu hệ sinh thái android thỳ hơi quá,negative
 neutral,tùng minh nguyễn điện thoại của vk bị như này này =))) thế nào may nó lại khỏi cảm ứng,negative
