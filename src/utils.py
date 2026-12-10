@@ -27,7 +27,7 @@ def result_dir(model_type=None):
         dir = root() / "data" / "results"
     else:
         dir = root() / "data" / "results" / model_type
-        
+
     if not dir.exists():
         dir.mkdir(parents=True, exist_ok=True)
 
@@ -198,3 +198,7 @@ TEENCODE = {
     "đc": "được",
     "đt": "điện thoại",
 }
+
+VEC_PATH = root() / "word2vec_vi_syllables_100dims.txt"
+VEC_DIM = 100
+FREEZE_EMB = True

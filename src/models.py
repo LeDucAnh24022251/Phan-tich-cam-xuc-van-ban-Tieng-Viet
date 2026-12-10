@@ -7,7 +7,14 @@ import torch
 from torch import nn
 from torch.utils.data import Dataset
 
-from src.utils import model_dir, normalize_text, vietnam_tokenizer
+from src.utils import (
+    FREEZE_EMB,
+    VEC_DIM,
+    VEC_PATH,
+    model_dir,
+    normalize_text,
+    vietnam_tokenizer,
+)
 
 
 class Vocabulary:
@@ -202,6 +209,9 @@ def load_bilstm_bundle(dataset_name, device=None):
     if not path.exists():
         raise FileNotFoundError(f"Không tìm thấy mô hình: {path}")
 
+    if not VEC_PATH.exists():
+        raise FileNotFoundError(f"Không tìm thấy file: {VEC_PATH}")
+
     if device is None:
         device = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -220,6 +230,8 @@ def load_bilstm_bundle(dataset_name, device=None):
         embed_dim=config["embed_dim"],
         hidden_dim=config["hidden_dim"],
         dropout=config["dropout"],
+        pretrained_weights=load_pretrained_embeddings(vocab, VEC_PATH, VEC_DIM),
+        freeze_emb=FREEZE_EMB,
     ).to(device)
 
     model.load_state_dict(ckpt["model_state_dict"])
