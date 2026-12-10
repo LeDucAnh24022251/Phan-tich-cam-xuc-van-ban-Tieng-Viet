@@ -1,2 +1,2 @@
 ﻿model,text_column,embed_dim,hidden_dim,dropout,lr,max_len,test_accuracy,test_macro_f1,n_test,model_path
-BiLSTM,sentence,128,128,0.3,0.001,64,0.8736576121288693,0.7574997577106081,3166,H:\Phan-tich-cam-xuc-van-ban-Tieng-Viet\data\models\bilstm\UIT-VSFC.pt
+BiLSTM,sentence,128,128,0.3,0.001,64,0.8736576121288693,0.7574997577106081,3166,data\models\bilstm\UIT-VSFC.pt
