@@ -20,5 +20,3 @@ data/models/phobert/
 .DS_Store
 Thumbs.db
 .env
-
-word2vec_vi_syllables_100dims.txt
