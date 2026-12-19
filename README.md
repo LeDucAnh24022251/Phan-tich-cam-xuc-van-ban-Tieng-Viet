@@ -191,7 +191,6 @@ Sau khi đã có các file mô hình trong `data/models/`, khởi chạy giao di
 
 ```
 streamlit run app.py
-
 ```
 
 Ứng dụng gồm 3 tab chính:
