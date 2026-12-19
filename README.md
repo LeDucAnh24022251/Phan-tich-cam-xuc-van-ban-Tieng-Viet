@@ -25,7 +25,6 @@ Emotion-analysis/
     ├── models.py                         # Kiến trúc BiLSTM, nạp Word2Vec & dự đoán
     ├── phobert_inference.py              # Nạp checkpoint PhoBERT và suy luận cho app
     └── train_phobert.py                  # Huấn luyện, chọn checkpoint và đánh giá PhoBERT
-
 ```
 
 ## 2. Hướng dẫn cài đặt
@@ -39,14 +38,12 @@ python -m venv .venv
 
 # 2. Cài đặt các thư viện cần thiết
 pip install -r requirements.txt
-
 ```
 
 > **Lưu ý về PyTorch/GPU:** Với GPU NVIDIA, khuyến khích cài bản PyTorch CUDA phù hợp trước khi cài `requirements.txt`. Ví dụ cho CUDA 13.0 trên Windows (giữ Torch và TorchVision cùng phiên bản tương thích):
 >
 > ```
 > python -m pip install torch==2.14.1 torchvision --index-url https://download.pytorch.org/whl/cu130
-> 
 > ```
 
 ## 3. Hướng dẫn tải và chuẩn bị dữ liệu
@@ -86,7 +83,6 @@ data/raw/
     ├── train.csv
     ├── validation.csv
     └── test.csv
-
 ```
 
 ## 4. Hướng dẫn tiền xử lý & Huấn luyện mô hình
