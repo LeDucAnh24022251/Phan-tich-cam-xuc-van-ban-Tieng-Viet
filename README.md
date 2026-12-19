@@ -11,7 +11,7 @@ Emotion-analysis/
 ├── word2vec_vi_syllables_100dims.txt     # Pre-trained Word2Vec tiếng Việt (PhoW2V, 100 chiều)
 ├── data/
 │   ├── raw/                              # Dữ liệu gốc (UIT-VSFC, VLSP, UIT-ViSFD)
-│   ├── processed/                      # Dữ liệu sau tiền xử lý (tạo bởi notebook 01)
+│   ├── processed/                        # Dữ liệu sau tiền xử lý (tạo bởi notebook 01)
 │   ├── models/                           # Trọng số mô hình (.joblib, .pt)
 │   └── results/                          # Kết quả đánh giá, confusion matrix, errors.csv
 ├── notebooks/
@@ -19,7 +19,7 @@ Emotion-analysis/
 │   ├── 02_baseline_tfidf_lr.ipynb        # Huấn luyện & đánh giá Baseline (TF-IDF + LR)
 │   ├── 03_bilstm.ipynb                   # Huấn luyện & đánh giá BiLSTM + Word2Vec (PyTorch)
 │   ├── 04_phobert.ipynb                  # Fine-tune và đánh giá PhoBERT
-│   └── 05_error_analysis.ipynb         # Tổng hợp & phân tích lỗi
+│   └── 05_error_analysis.ipynb           # Tổng hợp & phân tích lỗi
 └── src/
     ├── utils.py                          # Đọc/lưu CSV, chuẩn hóa văn bản, tách từ PyVi
     ├── models.py                         # Kiến trúc BiLSTM, nạp Word2Vec & dự đoán
